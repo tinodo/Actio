@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actio: events to actions on your Windows PC</title>
+<meta name="description" content="Build when-this-then-that rules for your Windows PC. Actio reacts to hot keys, timers, files, windows, OBS Studio, Stream Deck and Microsoft Teams, and then plays sounds, speaks, shows notifications, starts programs or controls your stream.">
+<style>
+:root { color-scheme: light dark; --ink:#1b2330; --muted:#566274; --line:#d5dce6; --accent:#0f62c9; --bg:#ffffff; --soft:#f3f6fb; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e6ebf2; --muted:#a3afc0; --line:#37404f; --accent:#6cb0ff; --bg:#161b24; --soft:#1e2531; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+a { color: var(--accent); }
+header, main, footer { max-width: 900px; margin: 0 auto; padding: 0 22px; }
+header { padding-top: 44px; }
+h1 { font-size: 40px; line-height: 1.15; margin: 0 0 6px; } h2 { font-size: 24px; margin: 40px 0 8px; } h3 { font-size: 19px; margin: 26px 0 4px; }
+.tag { font-size: 22px; color: var(--muted); margin: 0 0 18px; } .lead { font-size: 19px; }
+nav a { margin-right: 18px; }
+figure { margin: 26px 0; } figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; display: block; }
+figcaption { color: var(--muted); font-size: 15px; margin-top: 6px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 16px; } th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; } th { background: var(--soft); }
+code { font-family: Consolas, monospace; font-size: 15px; background: var(--soft); padding: 1px 5px; border-radius: 4px; }
+ul { padding-left: 22px; } li { margin: 4px 0; }
+footer { padding-top: 36px; padding-bottom: 60px; color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); margin-top: 48px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Actio</h1>
+<p class="tag">Events to actions on your Windows PC.</p>
+<nav><a href="./">Actio</a> <a href="privacy.html">Privacy policy</a> <a href="https://github.com/tinodo/Actio/issues">Questions</a></nav>
+</header>
+<main>
+<p class="lead">Build when-this-then-that rules for your Windows PC. Actio reacts to hot keys, timers, files, windows, OBS Studio, Stream Deck and Microsoft Teams, and then plays sounds, speaks, shows notifications, starts programs or controls your stream.</p>
+<h2>About Actio</h2>
+<p>Actio connects what happens on your Windows PC to what you want to happen next.</p>
+<p>You build rules as a simple tree: when this happens, do that. Actio runs them in the background for as long as you like. A rule can react to a hot key, a timer, a file that appears, a window that opens, the PC locking or sleeping, a message in Microsoft Teams, a scene change in OBS Studio, a button on a Stream Deck or in Touch Portal, a spoken phrase, the clipboard, or a message from your own program over a local WebSocket. It can then play a sound, read a text aloud, show a notification, start a program, press keys, change the colour of a Yeelight lamp, control OBS Studio, send a chat message, wait, branch with if/then/else, or run C# code that you write yourself.</p>
+<p>Made for people who present, stream and run online meetings. Actio can show countdowns, chat, polls, quizzes, a wheel, raised hands and effects on an overlay in OBS Studio, quiet the notifications while you present, keep a talk on time with a time box, arrange your windows, and spotlight or magnify the mouse pointer.</p>
+<h3>How a rule is built</h3>
+<ul><li>An event source watches for something and raises events.</li><li>A trigger filters: only when the event looks like this.</li><li>An action does something.</li><li>Variables carry information between rules, and the data of the event can be used in every action.</li><li>A gallery of ready-made recipes gives you a start, the command palette finds any action, and undo takes back a mistake.</li></ul>
+<h3>Your data stays on your PC</h3>
+<p>Actio has no account, no cloud service of its own and no telemetry. Your rules, variables, settings and logs are stored on your PC, and secrets are encrypted for your Windows user. Actio connects to another service only when you set up a rule that uses it, for example Microsoft Teams, Azure AI Speech or OBS Studio.</p>
+<h3>For AI assistants (optional, off by default)</h3>
+<p>Actio can run a local MCP server so that an AI assistant on your PC can read your rules and, only if you allow it, help you write them. It accepts local connections only, with a secret key, and an assistant cannot change anything until you switch that on in Settings.</p>
+<h3>Good to know</h3>
+<p>Actio can start programs, press keys and run code, because that is what automation is. Use rules that you wrote or trust. Windows 11 on an x64 PC is required. The features for OBS Studio, Stream Deck, Touch Portal, Teams, Yeelight and speech need the matching program, device or service.</p>
+<h2>Features</h2>
+<ul>
+<li>Rules as a tree: when this happens, do that, with triggers that filter and actions that do the work</li>
+<li>Events from hot keys, timers, files, windows and processes, the clipboard and the PC itself (lock, sleep, power, network)</li>
+<li>Works with OBS Studio, Stream Deck, Touch Portal and Microsoft Teams (chat, roster, presence, meetings)</li>
+<li>Actions: play sounds, read text aloud, show notifications, start programs, press keys, change Yeelight lamps</li>
+<li>If/then/else, switch, wait and variables, with the data of the event available in every action</li>
+<li>Run your own C# code as an action when a rule needs more</li>
+<li>Overlay for OBS Studio: countdowns, chat, polls, quizzes, a wheel, raised hands and effects</li>
+<li>Presenter tools: presenter mode, time box, window layouts, pointer spotlight and magnifier</li>
+<li>Ready-made recipes to start from, and a command palette (Ctrl+K) to find any action fast</li>
+<li>Undo, drag and drop, and a log that shows what every rule did</li>
+<li>Keeps everything on your PC: no account, no cloud service of its own and no telemetry</li>
+<li>Optional local MCP server so an AI assistant can read, and with your consent help write, your rules (off by default)</li>
+<li>Light, dark and high contrast themes, and keyboard access</li>
+</ul>
+<h2>See it</h2>
+<p>Real windows of Actio, taken on a test PC with sample rules.</p>
+<figure><img src="screenshots/sources.png" alt="The menu to add a source in Actio: audio devices, computer events, hot keys, OBS Studio, PowerPoint, speech recognition, Stream Deck, Teams, timers, windows and processes, Touch Portal, web endpoints and a WebSocket server" width="1920" height="1080" loading="lazy"><figcaption>Add a source: hot keys, files, windows, timers, OBS Studio, Stream Deck, Microsoft Teams, speech and more.</figcaption></figure>
+<figure><img src="screenshots/palette.png" alt="The command palette of Actio, searching for &quot;obs sc&quot; and listing OBS Studio actions such as Change scene" width="1920" height="1080" loading="lazy"><figcaption>The command palette (Ctrl+K) finds sources, triggers and actions while you type, here the OBS Studio actions.</figcaption></figure>
+<figure><img src="screenshots/recipes.png" alt="The Add a recipe dialog of Actio: a list of ready-made recipes, with what each one needs and a switch to turn the new rules on" width="1920" height="1080" loading="lazy"><figcaption>Recipes: ready-made rules for one job, added switched off so that you can check them first, with a preview of what they add.</figcaption></figure>
+<figure><img src="screenshots/presenter.png" alt="The Start or stop presenting action of Actio, with switches for hiding the desktop icons, turning off notification pop-ups and setting the screens and the wallpaper" width="1920" height="1080" loading="lazy"><figcaption>Presenter mode: hide the desktop icons, turn off notification pop-ups, set the screens and the wallpaper for a talk, and put it all back at the end.</figcaption></figure>
+<h2>Requirements</h2>
+<p>Windows 11 (build 22000 or later) on an x64 PC. The features for OBS Studio, Stream Deck, Touch Portal, Microsoft Teams, Yeelight and speech need the matching program, device or service.</p>
+<h2>Private by design</h2>
+<p>Actio works on your own computer. It has no accounts, shows no advertising and collects no analytics or telemetry. The author runs no server for it and receives nothing from the app.</p>
+<p><a href="privacy.html">Read the privacy policy</a></p>
+<h2>Questions</h2>
+<p>Questions can be raised as an issue at <a href="https://github.com/tinodo/Actio/issues">github.com/tinodo/Actio/issues</a>. Issues are public: do not attach private rules, credentials or personal information to them, and ask there for a private way to get in touch before sharing anything sensitive.</p>
+</main>
+<footer>Publisher and maintainer: Tino Donderwinkel. This site holds public information about Actio only; it has no source code.</footer>
+</body>
+</html>

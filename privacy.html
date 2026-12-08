@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actio privacy policy</title>
+<meta name="description" content="The privacy policy of Actio for Windows.">
+<style>
+:root { color-scheme: light dark; --ink:#1b2330; --muted:#566274; --line:#d5dce6; --accent:#0f62c9; --bg:#ffffff; --soft:#f3f6fb; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e6ebf2; --muted:#a3afc0; --line:#37404f; --accent:#6cb0ff; --bg:#161b24; --soft:#1e2531; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+a { color: var(--accent); }
+header, main, footer { max-width: 900px; margin: 0 auto; padding: 0 22px; }
+header { padding-top: 44px; }
+h1 { font-size: 40px; line-height: 1.15; margin: 0 0 6px; } h2 { font-size: 24px; margin: 40px 0 8px; } h3 { font-size: 19px; margin: 26px 0 4px; }
+.tag { font-size: 22px; color: var(--muted); margin: 0 0 18px; } .lead { font-size: 19px; }
+nav a { margin-right: 18px; }
+figure { margin: 26px 0; } figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; display: block; }
+figcaption { color: var(--muted); font-size: 15px; margin-top: 6px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 16px; } th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; } th { background: var(--soft); }
+code { font-family: Consolas, monospace; font-size: 15px; background: var(--soft); padding: 1px 5px; border-radius: 4px; }
+ul { padding-left: 22px; } li { margin: 4px 0; }
+footer { padding-top: 36px; padding-bottom: 60px; color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); margin-top: 48px; }
+</style>
+</head>
+<body>
+<header><nav><a href="./">Actio</a> <a href="privacy.html">Privacy policy</a> <a href="https://github.com/tinodo/Actio/issues">Questions</a></nav></header>
+<main>
+
+<h1>Privacy policy</h1>
+<p>Applies to Actio 1.0 for Windows. Effective date: 8 December 2026. Publisher and maintainer: Tino Donderwinkel.</p>
+
+<h2>In short</h2>
+<p>Actio works on your own computer. It has no accounts, shows no advertising and collects no analytics or telemetry. The author runs no server for it and receives nothing from the app. Actio connects to another service only when you set up a rule that uses it, for example Microsoft Teams (after you sign in), Azure AI Speech or OBS Studio, and this page lists every one of those connections.</p>
+
+<h2>What Actio keeps on your computer</h2>
+<ul>
+<li><b>Your rules, variables and settings.</b> A rule holds what you typed into it: names, file names, program paths, text to say or send, addresses, and secrets such as the password of OBS Studio, the key of an Azure AI Speech resource or the key of the optional MCP server. Secrets are encrypted for your Windows user (Windows data protection, DPAPI); a rules file that is copied to another account or PC loads with its secrets empty. Actio also keeps up to five backup copies of the rules.</li>
+<li><b>A log</b> of what Actio did and what went wrong, and crash details if the app stops unexpectedly. By default the log does not contain what was said to the microphone, and the Teams diagnostics, which can record other people's text, are off; each is a setting that you can switch on.</li>
+<li><b>Your sign-in for Microsoft Teams</b>, only if you use Teams rules: the sign-in tokens, in a file that Windows data protection encrypts for your user.</li>
+</ul>
+<p>These files are in <code>%LOCALAPPDATA%\Actio</code> in your Windows user profile (the token file is <code>Actio_MSAL.cache</code>, directly in <code>%LOCALAPPDATA%</code>). They are kept outside the app package on purpose, so that uninstalling Actio does not delete your rules.</p>
+
+<h2>What Actio reads on your computer, and only when you use it</h2>
+<p>Actio reacts to things that happen on your PC, and only for the rules you made: the hot keys you chose; the names of windows and programs; files in folders you chose; the clipboard (only if you switch the clipboard monitor on); the computer itself (lock, sleep, power, network, time); and the number of Windows notifications, never what a notification says. If a rule listens for a spoken phrase, Actio gives the sound of the default microphone to the speech engine of Windows, which runs on your PC and needs nothing from the network. Actio does not record or store the sound. What other people write (for example Teams chat text) is used by your rules while they run; Actio keeps it only if one of your rules writes it to a file or the log, or if you switch on a Teams setting that saves it (the roster log, picture download or diagnostics).</p>
+
+<h2>Connections to other services</h2>
+<p>Actio makes none of these until you set up a rule that needs it.</p>
+<table>
+<tr><th>Service</th><th>When</th><th>What is sent</th></tr>
+<tr><td>Microsoft Teams and Microsoft Entra ID</td><td>You add Teams rules and sign in with your work or school account.</td><td>The sign-in goes to Microsoft Entra ID. Actio then reads chats, meetings, presence and your calendar, and acts as you (for example sends a chat message) only as your rules say, over HTTPS.</td></tr>
+<tr><td>Azure AI Speech and Translator</td><td>A rule uses those actions and you entered your own key.</td><td>The text to speak or to translate, to the Azure region of your resource.</td></tr>
+<tr><td>Acapela text to speech</td><td>A rule uses that action.</td><td>The text to speak.</td></tr>
+<tr><td>OBS Studio, Touch Portal, Stream Deck, Yeelight lamps</td><td>A rule uses them.</td><td>Commands and events, with programs on your own PC or devices on your own network. Yeelight lamps are searched for on your network only after you switch that on.</td></tr>
+<tr><td>Web addresses</td><td>A rule opens or calls an address, or receives webhooks through a tunnel that you run yourself.</td><td>What the rule says.</td></tr>
+<tr><td>AI assistants (MCP)</td><td>You switch the local MCP server on.</td><td>Nothing leaves your PC: the server accepts connections from your own PC only, with a secret key.</td></tr>
+</table>
+<p>Those services have their own privacy practices. The author receives none of this data. The only message that can reach the author is an e-mail that you may choose to prepare from Settings, with the shape of Teams events that Actio could not read (never their text); it is sent only if you send it.</p>
+
+<h2>What Actio does not do</h2>
+<p>It does not collect analytics or telemetry, send crash reports by itself, show advertising, have accounts, or sell or share data.</p>
+
+<h2>Removing your data</h2>
+<p>Delete the folder <code>%LOCALAPPDATA%\Actio</code> to remove your rules, variables, settings and logs, and delete <code>%LOCALAPPDATA%\Actio_MSAL.cache</code> to remove the Teams sign-in. Uninstalling Actio leaves them in place, on purpose. Windows asks you before the microphone or the list of notifications can be used, and you can take that permission back in Windows Settings, Privacy and security. A file that you saved or exported stays where you put it until you delete it.</p>
+
+<h2>Other parties</h2>
+<p>Windows, the Microsoft Store and GitHub have their own privacy practices for downloading, installing and updating software; those are separate from the app.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version is published on this page with a new effective date. Questions about privacy can be raised as an issue at <a href="https://github.com/tinodo/Actio/issues">github.com/tinodo/Actio/issues</a>. Issues are public: do not attach private rules, credentials or personal information to them, and ask there for a private way to get in touch before sharing anything sensitive.</p>
+
+</main>
+<footer>Publisher and maintainer: Tino Donderwinkel.</footer>
+</body>
+</html>
