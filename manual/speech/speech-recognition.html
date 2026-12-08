@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech recognition: rules that start when you say something - Actio manual</title>
+<meta name="description" content="Start rules when you say a phrase: choose the language, Dictation or Phrases and a minimum confidence, and use what was heard in your actions.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/speech/speech-recognition.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details open><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html" aria-current="page">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/speech/">Speech</a></div><h1>Speech recognition: rules that start when you say something</h1><p class="lead">Start rules when you say a phrase: choose the language, Dictation or Phrases and a minimum confidence, and use what was heard in your actions.</p><p>Speech recognition lets your voice start rules. The source <strong>Speech Recognition</strong> listens to your microphone. The trigger <strong>When I say...</strong> starts the actions below it when its phrase is in what Windows heard. A rule can look like this:</p>
+<p><code>When I say &quot;start recording&quot; -&gt; Start recording. (OBS Studio)</code></p>
+<p>On the <strong>Actions</strong> page the row of the source reads <strong>When I say...</strong>. Each trigger below it reads <strong>The phrase 'start recording'...</strong>, or <strong>Anything I say...</strong> for a rule that starts for every sentence. <a href="speech-captions.html">Live captions</a> use that.</p>
+<blockquote class="note">
+<p><strong>Note:</strong> Actio uses the speech engine of Windows Speech Recognition. Windows 11 (22H2 and later) replaced that program with voice access. The engine still works and needs nothing from the network, but nobody develops it any more.</p>
+</blockquote>
+<div class="shots"><figure><a href="../img/dialog-audio-speech-listener.png" title="Open the picture at full size"><img src="../img/dialog-audio-speech-listener.png" alt="The trigger When I say...: the phrase to listen for and the minimum confidence." width="643" height="537" loading="lazy"></a><figcaption>The trigger When I say...: the phrase to listen for and the minimum confidence.</figcaption></figure></div><h2 id="what-you-need">What you need</h2>
+<ul>
+<li>A microphone that is the <strong>default recording device</strong> of Windows (Windows Settings &gt; System &gt; Sound &gt; Input). Actio has no setting for another microphone. To use a different one, make it the default and switch the source off and on.</li>
+<li>Permission to use the microphone. Windows asks the first time that Actio listens.</li>
+<li>A speech recognizer for your language. Windows Speech Recognition has English (United States, United Kingdom, Canada, India and Australia), French, German, Japanese, Mandarin (Chinese Simplified and Chinese Traditional) and Spanish. A Windows in another language, such as Dutch, has no recognizer of its own. Actio then uses the closest one that is installed, and you say your phrases in that language. <a href="https://support.microsoft.com/en-gb/accessibility/windows/voice-access/windows-speech-recognition-commands" rel="noopener">Microsoft lists the languages</a>.</li>
+</ul>
+<h2 id="set-it-up">Set it up</h2>
+<ol>
+<li>On the <strong>Actions</strong> page, choose <strong>Add Producer</strong> (the button's word for a source) and pick <strong>Speech Recognition</strong>. It starts with the language on automatic, <strong>Dictation</strong> and no words in the log. Actio allows one such source.</li>
+<li>With the source selected, choose <strong>Add</strong> (or press <code>Ctrl+K</code>), search for <strong>When I say...</strong> and pick it. Its dialog opens.</li>
+<li>Type the <strong>Phrase</strong>, for example <code>start recording</code>, and choose <strong>Save</strong>.</li>
+<li>With the trigger selected, choose <strong>Add</strong> and pick the actions that must run.</li>
+<li>Say the phrase.</li>
+</ol>
+<p>To change the source, select it and choose <strong>Modify...</strong>. A trigger works the same way.</p>
+<h2 id="settings">Settings</h2>
+<p>The source:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Language</strong></td>
+<td>The language that you speak. <strong>Automatic</strong> (the default) uses the language of Windows, or the closest recognizer that is installed. The list holds the recognizers that are installed, such as <code>English (United States) (en-US)</code>. A change counts at once while the source listens, and at its next try (within about a minute) while it waits for a microphone.</td>
+</tr>
+<tr>
+<td><strong>What to listen for</strong></td>
+<td><strong>Dictation</strong> (the default) or <strong>Phrases</strong>. See &quot;Dictation or Phrases&quot;.</td>
+</tr>
+<tr>
+<td><strong>Write what is recognized to the log</strong></td>
+<td>Off (the default): the log says that something was recognized, with the number of words and the confidence. On: the log also shows the words.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The trigger <strong>When I say...</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phrase</strong></td>
+<td>The words to listen for. Case and punctuation do not matter. Variables do not work here.</td>
+</tr>
+<tr>
+<td><strong>Anything I say</strong></td>
+<td>Off (the default). On: the rule has no phrase and starts for every sentence that Windows recognizes. It needs <strong>Dictation</strong>, so the switch only shows while the source listens in Dictation (or when the rule is one already). In Phrases mode such a rule never starts, and the log says so once.</td>
+</tr>
+<tr>
+<td><strong>Also while I am still speaking</strong></td>
+<td>Only for <strong>Anything I say</strong>. Off (the default): the rule starts when a sentence is finished. On: it also starts for the words so far, at most once every 150 milliseconds.</td>
+</tr>
+<tr>
+<td><strong>Minimum confidence (percent)</strong></td>
+<td>From 0 to 100. The rule does not start when the recognizer is less sure than this. 0 (the default) accepts everything. 70 is a good start in Phrases mode. See &quot;Confidence&quot;.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-a-phrase-matches">How a phrase matches</h2>
+<p>A rule starts when its phrase is in what Windows recognized, as <strong>whole words, one after the other</strong>. Case, punctuation and the kind of apostrophe do not matter. <code>stop</code> is in &quot;please stop it&quot; but not in &quot;stopwatch&quot;, and <code>no</code> is not in &quot;I know&quot;. Every rule that matches starts, each with its own event data. With the rules <code>light</code> and <code>turn on the light</code>, saying &quot;turn on the light&quot; starts both.</p>
+<p>Windows can write a spoken number as a digit or as a word, and the match does not treat them as the same. Switch on <strong>Write what is recognized to the log</strong> to see what Windows wrote, and write the number the same way in your phrase.</p>
+<h2 id="dictation-or-phrases">Dictation or Phrases</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Dictation (the default)</th>
+<th>Phrases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What the engine listens for</td>
+<td>Everything the microphone picks up, turned into text. It does not know your phrases.</td>
+<td>Only the phrases of the rules that are switched on, as long as Windows accepts every one of them.</td>
+</tr>
+<tr>
+<td><strong>Anything I say</strong>, captions, <a href="speech-pace.html">speaking pace</a></td>
+<td>Work.</td>
+<td>Never start.</td>
+</tr>
+<tr>
+<td>Meant for</td>
+<td>Free speech and captions.</td>
+<td>Short commands. The engine only has to choose between a few phrases.</td>
+</tr>
+<tr>
+<td>The microphone</td>
+<td>In use while the source is on.</td>
+<td>Not used while no rule that is switched on has a phrase.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Keep these in mind for <strong>Phrases</strong>:</p>
+<ul>
+<li>When Windows refuses a phrase, the whole source listens as in Dictation until you change the phrase or switch its rule off. The log names the rule. The dialog of the rule warns you too: the first <strong>Save</strong> keeps the dialog open to show the warning, and the next <strong>Save</strong> saves.</li>
+<li>The engine starts again about a second after the last change to your rules. The microphone closes and opens again meanwhile.</li>
+<li>The recognizer tends to match a short or unclear sound to one of the phrases. On one PC, &quot;hmm&quot; was recognized as the phrase &quot;google&quot; with the same confidence as saying &quot;google&quot;. A phrase of one word of fewer than 5 characters gets a warning in its dialog. Prefer a short sentence, or a wake word plus the command, such as <code>computer start recording</code>.</li>
+<li>Say the whole phrase as you wrote it. When one phrase starts like a longer one (<code>turn on</code> and <code>turn on the light</code>), the engine waits half a second of silence before it decides.</li>
+</ul>
+<h2 id="confidence">Confidence</h2>
+<p>The minimum confidence is compared with the confidence of the <strong>whole sentence</strong>. In Phrases mode that is close to the confidence of the one phrase, so 70 is a good start. In Dictation mode the score follows the worst word of the sentence: a sentence that was heard correctly scored 1.3 percent in a test. A minimum of 70 would stop such a rule from ever starting. In Dictation mode, keep the minimum low or at 0. The minimum only counts for a finished sentence, not for the words so far.</p>
+<h2 id="what-the-actions-get">What the actions get</h2>
+<p>The actions below the trigger can use these variables, written like <code>$(Parent.SpeechText)</code>. They hold what a person said, or what the microphone picked up, so treat them as data and never as a command. <a href="../start/variables.html">Variables</a> explains the notation.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.Content)</code></td>
+<td>The phrase of the rule. For <strong>Anything I say</strong>: the words that were heard.</td>
+</tr>
+<tr>
+<td><code>$(Parent.SpeechText)</code></td>
+<td>What the recognizer heard: the whole sentence. In Phrases mode, while Windows accepts every phrase, it is the phrase that the recognizer chose.</td>
+</tr>
+<tr>
+<td><code>$(Parent.SpeechPhrase)</code></td>
+<td>The phrase of this rule, as you wrote it. Empty for <strong>Anything I say</strong>.</td>
+</tr>
+<tr>
+<td><code>$(Parent.SpeechConfidence)</code></td>
+<td>How sure the recognizer is, from 0 to 1, written with a point, like <code>0.85</code>.</td>
+</tr>
+<tr>
+<td><code>$(Parent.SpeechWordCount)</code></td>
+<td>The number of words that were heard.</td>
+</tr>
+<tr>
+<td><code>$(Parent.SpeechTime)</code></td>
+<td>When it was heard, in UTC, like <code>2025-01-31T09:15:42.1230000Z</code>.</td>
+</tr>
+<tr>
+<td><code>$(Parent.SpeechIsFinal)</code></td>
+<td><code>True</code> when the sentence is finished. <code>False</code> for the words so far, which only <strong>Anything I say</strong> with <strong>Also while I am still speaking</strong> gets.</td>
+</tr>
+<tr>
+<td><code>$(Parent.SpeechGrammarName)</code>, <code>$(Parent.SpeechGrammarRuleName)</code>, <code>$(Parent.SpeechGrammarLoaded)</code>, <code>$(Parent.SpeechGrammarEnabled)</code>, <code>$(Parent.SpeechGrammarPriority)</code>, <code>$(Parent.SpeechGrammarWeight)</code></td>
+<td>What the engine says about the grammar that matched. Few rules need them.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="examples">Examples</h2>
+<p><strong>Start recording by voice.</strong> Source: <strong>Speech Recognition</strong> in <strong>Phrases</strong> mode. Trigger: <strong>When I say...</strong> with the phrase <code>computer start recording</code> and <strong>Minimum confidence (percent)</strong> 70. Action: <strong>Start recording.</strong> (OBS Studio). The wake word <code>computer</code> keeps a stray sound from starting the recording.</p>
+<p><strong>A spoken word starts an effect.</strong> Source in <strong>Dictation</strong>. Trigger: <strong>When I say...</strong> with the phrase <code>drumroll</code>. Action: <strong>Throw confetti on the overlay.</strong> Any sentence with the word <code>drumroll</code> in it throws the confetti.</p>
+<p><strong>Captions of everything you say.</strong> Source in <strong>Dictation</strong>. Trigger: <strong>When I say...</strong> with <strong>Anything I say</strong> on. Action: <strong>Show a caption on the overlay.</strong> with <code>$(Parent.SpeechText)</code> as its text. <a href="speech-captions.html">Live captions</a> has the steps.</p>
+<h2 id="good-to-know">Good to know</h2>
+<blockquote class="warning">
+<p><strong>Warning:</strong> Anyone and anything that the microphone hears can start a rule: a colleague, a video, your speakers. Do not put an action below a phrase that you would not want a stranger to start.</p>
+</blockquote>
+<ul>
+<li>The engine works on your PC and sends nothing to the internet. For data and privacy, see the <a href="https://tinodo.github.io/Actio/privacy.html" rel="noopener">privacy policy</a>.</li>
+<li>What you say is personal, so the log holds no words unless you switch on <strong>Write what is recognized to the log</strong>. A log that you export or send then contains them.</li>
+<li>In Dictation mode the source uses the microphone as long as it is switched on, also when no rule has a phrase. Switch it off when you do not need it.</li>
+<li>Actio can start before your USB or Bluetooth headset is connected. The source waits and listens by itself when the default microphone is there.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<p>Open the <strong>Logs</strong> page. The page hides Verbose lines until you switch on its <strong>Verbose</strong> button, and several lines of this source are Verbose.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What it means and what to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Speech recognition could not start</strong> or <strong>Speech recognition stopped working</strong> on the <strong>Home</strong> page, and in the log <code>Speech Recognition could not start (...)</code> or <code>Speech Recognition stopped listening (...)</code></td>
+<td>The default microphone is gone or turned off, or no speech recognizer is installed for your language. Check both. The source tries again by itself: after 5 seconds, then 10, 20 and 40, and then about every minute. <strong>Try again</strong> on the <strong>Home</strong> page tries at once.</td>
+</tr>
+<tr>
+<td><strong>Windows is blocking Actio from the microphone</strong>, with a button <strong>Open microphone settings</strong></td>
+<td>Windows asks about the microphone once. After a No it never asks again. Choose <strong>Open microphone settings</strong>. Switch on <strong>Microphone access</strong>, <strong>Let apps access your microphone</strong> and <strong>Actio</strong> in the list (Windows Settings &gt; Privacy &amp; security &gt; Microphone). The source then listens by itself.</td>
+</tr>
+<tr>
+<td><strong>Windows blocks the microphone for apps (its main switch is off, or your organization turned it off)</strong></td>
+<td>Switch on <strong>Microphone access</strong> and <strong>Actio</strong> in the same settings. If your organization turned it off, ask your administrator.</td>
+</tr>
+<tr>
+<td><strong>Starting</strong> for a few seconds on the first start</td>
+<td>Windows is asking for the permission. The source tries twice, 2 seconds and then 5 seconds later, before it reports a problem.</td>
+</tr>
+<tr>
+<td><code>There is no speech recognizer for 'nl-NL', the language of Windows. Using '...' (en-US) instead</code> (Warning)</td>
+<td>The source works with the recognizer that it found. Say your phrases in that language. Choose that language under <strong>Language</strong> to end the warning.</td>
+</tr>
+<tr>
+<td><code>1 rule was not started because the confidence of the recognizer (60 %) is below the minimum that is set.</code> (Verbose)</td>
+<td>Lower the <strong>Minimum confidence (percent)</strong> of the rule.</td>
+</tr>
+<tr>
+<td><code>Windows cannot use the phrase of this rule in Phrases mode</code> (Warning)</td>
+<td>Windows refuses a word of the phrase. Change the phrase (numbers as words may help) or switch the rule off. Until then the source listens as in Dictation.</td>
+</tr>
+<tr>
+<td><code>A rule without a word in its phrase never starts</code> (Warning)</td>
+<td>Write at least one word in the phrase.</td>
+</tr>
+<tr>
+<td><code>Speech Recognition is waiting for a phrase</code> (Information)</td>
+<td>Phrases mode, and no rule that is switched on has a phrase. The microphone stays closed until one has.</td>
+</tr>
+<tr>
+<td><code>No signal from your Microphone</code> or <code>Audio signal is too soft</code> (Verbose)</td>
+<td>The microphone gives no sound, or too little. Check that it is connected and turned on, and speak louder.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="speech-captions.html">Live captions on the overlay</a></li>
+<li><a href="speech-pace.html">Speaking pace and filler words</a></li>
+<li><a href="../sources/microphone.html">Microphone</a>: a trigger for when your microphone hears sound, with no words</li>
+<li><a href="../start/variables.html">Variables</a></li>
+<li><a href="../start/troubleshooting.html">Troubleshooting</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="../presenting/rate-limits.html" rel="prev">&larr; Not too often: limiting how often a rule runs</a><a href="speech-captions.html" rel="next">Live captions on the overlay &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-it-up">Set it up</a></li><li><a class="l2" href="#settings">Settings</a></li><li><a class="l2" href="#how-a-phrase-matches">How a phrase matches</a></li><li><a class="l2" href="#dictation-or-phrases">Dictation or Phrases</a></li><li><a class="l2" href="#confidence">Confidence</a></li><li><a class="l2" href="#what-the-actions-get">What the actions get</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings - Actio manual</title>
+<meta name="description" content="Every setting on the Settings page, grouped as the page groups them, with what it does and its default.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/start/settings.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details open><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html" aria-current="page">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/start/">Start here</a></div><h1>Settings</h1><p class="lead">Every setting on the Settings page, grouped as the page groups them, with what it does and its default.</p><p>The Settings page holds the choices that apply to all of Actio, not to one rule. Open it from the navigation, press <code>Ctrl+5</code>, or press <code>Ctrl+K</code> and choose <strong>Go to Settings</strong>. A change counts at once and is saved by itself; there is no Save button. The page has five groups: <strong>General</strong>, <strong>Integrations</strong>, <strong>Privacy and data</strong>, <strong>Advanced</strong> and <strong>About</strong>.</p>
+<div class="shots"><figure><a href="../img/settings-wide.png" title="Open the picture at full size"><img src="../img/settings-wide.png" alt="The Settings page." width="1280" height="800" loading="lazy"></a><figcaption>The Settings page.</figcaption></figure></div><h2 id="general">General</h2>
+<p>How Actio looks and what it does with its window.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>App theme</strong></td>
+<td><strong>Light</strong>, <strong>Dark</strong> or <strong>Windows default</strong>. A restart of Actio is recommended after you change it.</td>
+<td>Windows default</td>
+</tr>
+<tr>
+<td><strong>Navigation style</strong></td>
+<td>Where the pages (Home, Actions, Variables, Logs) are listed: at the <strong>Left</strong> or at the <strong>Top</strong> of the window.</td>
+<td>Left</td>
+</tr>
+<tr>
+<td><strong>Sound</strong></td>
+<td>The controls of Actio's window make their sounds. Below it, <strong>Enable Spatial Audio</strong> (&quot;Enable 3D Sound for Actio.&quot;) works only while Sound is on.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Minimize to tray</strong></td>
+<td>Hides Actio from the taskbar when you minimize it. The tray icon brings it back.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Start minimized</strong></td>
+<td>Starts Actio hidden, in the tray only, instead of showing its window.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Start with Windows</strong></td>
+<td>Starts Actio when you sign in to Windows.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Confirm exit</strong></td>
+<td>Asks &quot;Do you want to close Actio?&quot; when you close the window.</td>
+<td>On</td>
+</tr>
+<tr>
+<td><strong>Prevent workstation lock</strong></td>
+<td>Prevents the system from being locked when idle. While it is on, Actio asks Windows to keep the display on.</td>
+<td>Off</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Start with Windows</strong> shows what Windows answers. When you turned it off in Windows (Settings, Startup, or Task Manager), the card says so; turning it on asks Windows again. When a policy of your organization forbids it, the card says that. When Windows starts Actio at sign-in, the Logs page has the line &quot;Actio was started by Windows when you signed in (Start with Windows).&quot;</p>
+<h2 id="integrations">Integrations</h2>
+<p>The services that Actio works with. How they are doing is on the Home page; what Actio does for them is on the Actions page.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Yeelight</strong></td>
+<td>Lets you control Yeelight bulbs and led strips with actions. See <a href="../devices/yeelight.html">Yeelight lights</a>.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Azure AI Services</strong></td>
+<td>The <strong>API Key</strong> and the <strong>Region</strong> (the Location/Region) of an Azure AI Speech service or a Microsoft Foundry resource: create one first, and both are shown there. The actions that use Azure AI need them. Actio keeps the key encrypted.</td>
+<td>Empty</td>
+</tr>
+<tr>
+<td><strong>Companion files</strong></td>
+<td>Five <strong>Save a copy...</strong> buttons save a file from inside Actio (see the table below).</td>
+<td>-</td>
+</tr>
+<tr>
+<td><strong>Screen overlay</strong></td>
+<td>Shows the overlay (countdown, confetti, messages, polls) in a transparent window on a monitor of this PC, for a screen share, a projector or a room, without OBS. It lets every click through. It works while the <strong>WebSocket Server</strong> source is on, and it closes 30 seconds after the last effect.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>aka.ms short links</strong></td>
+<td>A client id box, a switch for the test service and <strong>Test sign-in</strong>, for trying the sign-in to the aka.ms redirection service. The short link action is turned off for now, so this is only for trying the sign-in.</td>
+<td>Actio's own client id; real service</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Companion files</strong> are saved from inside Actio because an installed app's own folder is not one you can browse to. See <a href="../devices/stream-deck.html">Stream Deck</a>, <a href="../devices/touch-portal.html">Touch Portal</a>, <a href="../devices/icons.html">Icons for Stream Deck and Touch Portal</a> and <a href="../presenting/overlay.html">The overlay</a> for how to use them:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Card</th>
+<th>File</th>
+<th>After you save it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Stream Deck plugin</strong></td>
+<td><code>.streamDeckPlugin</code></td>
+<td>Double-click it to install it in the Stream Deck app.</td>
+</tr>
+<tr>
+<td><strong>Stream Deck icons</strong></td>
+<td><code>.streamDeckIconPack</code></td>
+<td>Double-click it to add it to the icon library of the Stream Deck app.</td>
+</tr>
+<tr>
+<td><strong>Touch Portal plugin</strong></td>
+<td><code>.tpp</code></td>
+<td>Import it in the Settings of Touch Portal, on the Plug-ins tab.</td>
+</tr>
+<tr>
+<td><strong>Touch Portal icons</strong></td>
+<td><code>.tpi</code></td>
+<td>In Touch Portal, import it as an icon pack.</td>
+</tr>
+<tr>
+<td><strong>HTML overlay files</strong></td>
+<td>a zip</td>
+<td>Unpack it, then add <code>index.html</code> in OBS Studio as a Browser Source (tick Local file).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Inside <strong>Screen overlay</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Monitors</strong></td>
+<td><strong>Primary monitor</strong>, <strong>All monitors</strong>, or one monitor. A monitor that is not connected shows nothing.</td>
+<td>Primary monitor</td>
+</tr>
+<tr>
+<td><strong>Hide from screen sharing and recordings</strong></td>
+<td>People who watch your screen share or a recording do not see the screen overlay; you do. Needs Windows 10 version 2004 or newer.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Method</strong></td>
+<td><strong>Automatic</strong> or <strong>See-through window</strong>. Both use see-through windows; when that cannot start, nothing is shown and the log says so once.</td>
+<td>Automatic</td>
+</tr>
+<tr>
+<td><strong>Test</strong></td>
+<td>Shows a yellow frame around the monitor for 20 seconds, even while the overlay is off.</td>
+<td>-</td>
+</tr>
+</tbody>
+</table></div>
+<p>See <a href="../presenting/overlay.html">The overlay</a> for the overlay itself.</p>
+<h2 id="privacy-and-data">Privacy and data</h2>
+<p>What Actio listens to and what it writes down.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Clipboard monitor</strong></td>
+<td>Captures text you copy and puts it in the variable <code>Clipboard.Text</code>. See <a href="variables.html">Variables</a>.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Teams diagnostics</strong></td>
+<td>Off: when Teams sends something Actio cannot read, only a summary is logged, and chat text is logged only for meetings Actio listens to. On: the whole event is written to the Teams log (tokens and e-mail addresses removed) and every conversation is logged.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Teams log and downloaded pictures</strong></td>
+<td>Where Actio keeps what the Teams source downloads and writes, and how long each kind stays. <strong>Open folder</strong> opens it. <strong>Folder</strong> (with <strong>Browse</strong>) changes it: empty means the default, <code>Logs\Teams</code> in the data folder. A new folder counts for a Teams source started after the change.</td>
+<td>Default folder</td>
+</tr>
+<tr>
+<td><strong>Teams events that Actio cannot read</strong></td>
+<td>A list of the kinds of Teams events that Actio could not read or does not use: names and kinds of fields, never a message, a name or an identifier. <strong>Send report</strong> saves the report, puts it on the clipboard and opens a draft e-mail. Nothing leaves your PC unless you send it. <strong>Send the report to</strong> holds the address (empty: you choose it in the draft). <strong>Copy</strong>, <strong>Open folder</strong> and <strong>Clear</strong> work on the report.</td>
+<td>A default address</td>
+</tr>
+</tbody>
+</table></div>
+<p>Under <strong>Teams log and downloaded pictures</strong>, each kind has a <strong>Keep for (days)</strong> slider and a <strong>Keep at most (MB)</strong> slider. Actio deletes older or larger files by itself, about every 6 hours.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Keep for (days)</th>
+<th>Keep at most (MB)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Message pictures</strong></td>
+<td>7 (1 to 90)</td>
+<td>256 (16 to 1024)</td>
+</tr>
+<tr>
+<td><strong>Profile pictures</strong></td>
+<td>90 (1 to 365)</td>
+<td>64 (8 to 512)</td>
+</tr>
+<tr>
+<td><strong>Roster logs</strong> (who attended which meeting, and when)</td>
+<td>90 (1 to 365)</td>
+<td>100 (8 to 1024)</td>
+</tr>
+<tr>
+<td><strong>Diagnostic log</strong></td>
+<td>7 (1 to 90)</td>
+<td>4 (1 to 32)</td>
+</tr>
+<tr>
+<td><strong>Report of events Actio cannot read</strong></td>
+<td>30 (1 to 180)</td>
+<td>4 (1 to 32)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Clean up now</strong> applies the limits at once. <strong>Delete all now</strong> (pictures, or diagnostic logs) removes them: pictures come back when they are needed again.</p>
+<h2 id="advanced">Advanced</h2>
+<p>For other programs that talk to Actio, such as AI assistants. The only setting is the <strong>MCP server</strong>; <a href="ai-assistants.html">Let an AI assistant work with Actio</a> explains it and what to think about before you switch it on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MCP server</strong></td>
+<td>Lets AI clients such as GitHub Copilot read your rules, on this PC only. A client needs the access key.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Access key</strong></td>
+<td>Actio makes a key when you first switch the server on, and keeps it encrypted. You can type or paste your own (16 characters or more); it counts when you leave the box. <strong>Copy</strong> puts it on the clipboard, <strong>Make a new key</strong> stops the old one at once.</td>
+<td>Made on first use</td>
+</tr>
+<tr>
+<td><strong>Let AI agents change rules and variables</strong></td>
+<td>Off: an agent can only read. On: it can also make, change, switch on and off, move and delete rules, set and remove variables, turn rule tracing on or off, and save or reload the rules.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Let AI agents switch on items that run code</strong></td>
+<td>Custom code, starting a program, sending keys, opening a web address, adding text to a file, switching other items on, acting for you in Teams. Off: such an item that an agent makes is saved switched off. Greyed out while the switch above is off.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><strong>Port</strong></td>
+<td>The port on 127.0.0.1 and ::1. Changing it restarts the server. 0 lets Windows choose a free port (the Logs page says which).</td>
+<td>47821</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="about">About</h2>
+<p>The <strong>Actio</strong> card shows the version. Open it to find:</p>
+<ul>
+<li>The <strong>Build</strong>.</li>
+<li><strong>Data folder</strong> and <strong>Logs folder</strong>, each with an <strong>Open</strong> button that shows the folder in File Explorer. The data folder is described in <a href="your-data.html">Where Actio keeps your rules</a>.</li>
+<li><strong>Support information</strong>: <strong>Copy support info</strong> puts a text on the clipboard: the version, your Windows, how every integration is doing and how many rules it has. It holds no keys, passwords, user names, paths or rule titles. Paste it into a message when you ask for help.</li>
+<li><strong>File a bug</strong> opens a web page where you can report a problem.</li>
+<li><strong>Dependencies &amp; references</strong> link to the libraries Actio uses, the Microsoft Services Agreement and the Microsoft Privacy Statement. For data, see also the <a href="https://tinodo.github.io/Actio/privacy.html" rel="noopener">privacy policy</a>.</li>
+</ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>The settings are in one file in the data folder. Keys and passwords in it (the Azure key, the MCP key) are encrypted for your Windows account, so a copy of the file on another PC or account loads without them: enter them again.</li>
+<li>The sound, the clipboard monitor and <strong>Prevent workstation lock</strong> are applied when Actio starts, and again when you change them. <strong>Start minimized</strong> and <strong>Start with Windows</strong> matter at the next start.</li>
+<li>Safe mode does not change the settings. It keeps the MCP server and the Yeelight search from starting: see <a href="safe-mode.html">Safe mode</a>.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<ul>
+<li><strong>Start with Windows is off after you switched it on.</strong> Look at the card: it says when Windows or a policy turned it off.</li>
+<li><strong>The MCP server does not start.</strong> The Home page shows an error with <strong>Try again</strong>. The port may be used by another program: choose another port. See <a href="ai-assistants.html">Let an AI assistant work with Actio</a>.</li>
+<li><strong>The screen overlay shows no effects.</strong> It works while the <strong>WebSocket Server</strong> source is switched on. <strong>Test</strong> shows its frame even without that; when the test says &quot;The test did not work&quot;, it tells why.</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="window-tour.html">A tour of the Actio window</a></li>
+<li><a href="safe-mode.html">Safe mode</a></li>
+<li><a href="your-data.html">Where Actio keeps your rules</a></li>
+<li><a href="start-and-stop.html">Starting, stopping and the Actio source</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="recipes.html" rel="prev">&larr; Recipes: ready-made rules</a><a href="safe-mode.html" rel="next">Safe mode &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#general">General</a></li><li><a class="l2" href="#integrations">Integrations</a></li><li><a class="l2" href="#privacy-and-data">Privacy and data</a></li><li><a class="l2" href="#advanced">Advanced</a></li><li><a class="l2" href="#about">About</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teams meeting actions - Actio manual</title>
+<meta name="description" content="Mute, admit, spotlight or remove people, lock the meeting, send a reaction and change or read meeting settings from a rule.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/teams/teams-meeting-actions.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details open><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html" aria-current="page">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/teams/">Microsoft Teams</a></div><h1>Teams meeting actions</h1><p class="lead">Mute, admit, spotlight or remove people, lock the meeting, send a reaction and change or read meeting settings from a rule.</p><p>These actions do in a Teams meeting what you do with the mouse: mute, admit or remove people, spotlight, raise your hand, lock the meeting, send a reaction, and change or read an option of the meeting. A rule with one looks like this:</p>
+<pre><code>When I press the keys -&gt; Change participant state (Lock meeting)
+</code></pre>
+<p>The actions of this page, all in the <strong>In Teams</strong> group of the Add palette:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Change participant state</strong></td>
+<td>Acts on you, one person, a group or everyone; also locks or ends the meeting.</td>
+</tr>
+<tr>
+<td><strong>Call on the first raised hand</strong></td>
+<td>Spotlights the first raised hand, allows their microphone and lowers the hand.</td>
+</tr>
+<tr>
+<td><strong>Send a reaction in a meeting</strong></td>
+<td>Sends a like, a heart, an applause, a laugh or a surprise.</td>
+</tr>
+<tr>
+<td><strong>Change a setting of a meeting</strong></td>
+<td>Changes an option of the meeting, Recap, Copilot or Facilitator.</td>
+</tr>
+<tr>
+<td><strong>Read a setting of a meeting</strong></td>
+<td>Reads one setting into variables.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>The Teams source, signed in (<a href="teams-getting-started.html">Getting started with Teams</a>).</li>
+<li>Actio has to be in the meeting. It joins your meetings by itself while the Teams source is on. If it is not in the meeting the Logs page says <code>Actio did not join meeting '&lt;id&gt;'.</code></li>
+<li>Teams decides who may do what in a meeting. Spotlight, the microphone and the hand of somebody else need the organizer or a presenter.</li>
+</ul>
+<h2 id="set-it-up">Set it up</h2>
+<ol>
+<li>On the <strong>Actions</strong> page select the trigger that should start the action (a hot key, a Stream Deck button, a Teams trigger).</li>
+<li>Press <strong>Add</strong>, type the name of the action and press Enter.</li>
+<li>Fill in the dialog and press <strong>Save</strong>. Every action starts with a <strong>Meeting ID</strong> box (Save says <strong>Provide a meeting ID.</strong> when it is empty). Right-click the box and pick <strong>The meeting I am in now</strong> (<code>$(Teams.ActiveMeetingId)</code>). Under a Teams trigger you can also pick <strong>The meeting of the event</strong> (<code>$(Parent.TeamsMeetingId)</code>).</li>
+</ol>
+<h2 id="change-participant-state">Change participant state</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Apply to</strong></td>
+<td><strong>Myself</strong>, <strong>A specific person</strong>, <strong>Matching users</strong> or <strong>Everyone but me</strong>. A new action starts with <strong>Myself</strong>. Myself can raise or lower your hand and spotlight you, but not mute you.</td>
+</tr>
+<tr>
+<td><strong>Participant ID</strong></td>
+<td>For <strong>A specific person</strong>: the Teams ID of the person, or a variable such as <code>$(Parent.TeamsParticipantId)</code> from a roster trigger.</td>
+</tr>
+<tr>
+<td><strong>Which people</strong></td>
+<td>For <strong>Matching users</strong>: a fold with <strong>Role</strong> (Organizer, Presenter, Attendee) and <strong>Organization</strong> (Member, Guest, Outside my organization). Pick at least one of each.</td>
+</tr>
+<tr>
+<td><strong>What to do</strong></td>
+<td>The choices depend on <strong>Apply to</strong>, see below. A new action starts with <strong>Lower hand</strong>.</td>
+</tr>
+<tr>
+<td><strong>Wait until Teams confirms (up to 15 seconds)</strong></td>
+<td>Only for <strong>Mute</strong>, <strong>Admit from the lobby</strong> and <strong>Kick</strong>. Off by default: the action is done as soon as Teams accepts the command, even if Teams refuses it later. On: the run waits up to 15 seconds for Teams to say whether the command was done.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Apply to</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Myself</strong></td>
+<td><strong>Raise hand</strong>, <strong>Lower hand</strong>, <strong>Start spotlight</strong>, <strong>Stop spotlight</strong>, <strong>Lock meeting</strong>, <strong>Unlock meeting</strong>, <strong>End meeting</strong>, <strong>Start recording</strong>, <strong>Stop recording</strong>, <strong>Start transcription</strong>, <strong>Stop transcription</strong>, <strong>Start closed captions</strong>, <strong>Stop closed captions</strong>, <strong>Start speaker coach</strong>, <strong>Stop speaker coach</strong></td>
+</tr>
+<tr>
+<td><strong>A specific person</strong></td>
+<td><strong>Lower hand</strong>, <strong>Mute</strong>, <strong>Enable mic</strong>, <strong>Disable mic</strong>, <strong>Enable cam</strong>, <strong>Disable cam</strong>, <strong>Kick</strong>, <strong>Admit from the lobby</strong>, <strong>Start spotlight</strong>, <strong>Stop spotlight</strong>, <strong>Make presenter</strong>, <strong>Make attendee</strong></td>
+</tr>
+<tr>
+<td><strong>Matching users</strong>, <strong>Everyone but me</strong></td>
+<td>The same, without <strong>Start spotlight</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Mute</strong> mutes the microphone of the person, the group or everyone. <strong>Enable mic</strong> lifts the restriction of a microphone so that the person can unmute themselves. <strong>Disable mic</strong> restricts it. Nobody can unmute another person in Teams. <strong>Kick</strong> removes the person. The lock, unlock and end commands act on the meeting and ignore the person.</p>
+<p>With <strong>Wait until Teams confirms</strong> on, a refusal fails the run. No answer in 15 seconds still counts as done, with a warning. The log tells the result: <code>Teams ran the command.</code>, <code>Teams accepted the command, then refused it (code 412).</code> or <code>Teams did not confirm in 15 seconds.</code></p>
+<h2 id="call-on-the-first-raised-hand">Call on the first raised hand</h2>
+<p>Takes the first hand of the meeting's queue and does what is switched on: <strong>Spotlight them</strong>, <strong>Allow their microphone</strong>, <strong>Lower their hand</strong> (all on by default) and <strong>Show their name on the overlay</strong> (off by default). The <strong>Page</strong> box picks the overlay pages that show the name (every page when empty). Nobody with a hand up is not a failure: the actions below it run with <code>$(Parent.HandRaisedFound)</code> set to <code>False</code>. The variables are <code>HandRaisedFound</code>, <code>HandRaisedName</code>, <code>HandRaisedMemberId</code>, <code>HandRaisedPosition</code> and <code>HandRaisedWaiting</code>. <a href="../presenting/hand-queue.html">The hand queue</a> has the details.</p>
+<h2 id="send-a-reaction-in-a-meeting">Send a reaction in a meeting</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reaction</strong></td>
+<td><strong>Like</strong>, <strong>Love (heart)</strong>, <strong>Applause</strong>, <strong>Laugh</strong> or <strong>Surprised</strong>. A new action starts with <strong>Like</strong>.</td>
+</tr>
+<tr>
+<td><strong>Another reaction (the word Teams uses)</strong></td>
+<td>A reaction that is not in the list, or a variable such as <code>$(Parent.TeamsReactionName)</code>. It is used instead of the list. Save says <strong>Choose a reaction.</strong> when both are empty.</td>
+</tr>
+</tbody>
+</table></div>
+<p>An action that runs under <strong>When a reaction is shown in a meeting</strong> never answers a reaction of yours: <code>$(Parent.TeamsReactionFromIsMe)</code> is <code>True</code>, so it sends nothing and writes a warning (<code>The reaction was your own, so it is not answered. Nothing was sent.</code>), which stops a rule from answering itself.</p>
+<h2 id="change-a-setting-of-a-meeting">Change a setting of a meeting</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What to change</strong></td>
+<td><strong>Another option</strong>, <strong>Recap</strong>, <strong>Copilot</strong>, <strong>Copilot live notes</strong>, <strong>Copilot speech</strong> or <strong>Facilitator</strong>. A new action starts with <strong>Another option</strong>.</td>
+</tr>
+<tr>
+<td><strong>Option name</strong></td>
+<td>Only for <strong>Another option</strong>. Pick a name or type one, for example <strong>Who can bypass the lobby (AutoAdmittedUsers)</strong>. The case does not matter.</td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>On, Off or the word of the option. A new action starts with <code>On</code>. Variables are allowed.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The list offers 21 option names that Teams listed for a meeting, with plain words for some: <code>AutoAdmittedUsers</code> (who can bypass the lobby; <code>Everyone</code>, <code>EveryoneInCompany</code>), <code>PresenterOption</code> (allow all participants to present; <code>Everyone</code>, <code>OrganizerOnly</code>), <code>AllowMeetingChat</code> (<code>Enabled</code>, <code>Disabled</code>), <code>IsCopyRestrictionEnforced</code> (prevent copy and paste of chat) and <code>AttendeeRestrictions</code> (<code>DisableAudio</code>, <code>DisableVideo</code>, <code>UnRestricted</code>, joined with commas). Any name that your meeting has works.</p>
+<p>A switch takes <code>On</code>, <code>Off</code>, <code>true</code>, <code>false</code>, <code>yes</code>, <code>no</code>, <code>1</code>, <code>0</code>, <code>Enabled</code> or <code>Disabled</code>. A list takes one of its words. Other kinds, such as a choice of people, cannot be changed yet. <strong>Copilot</strong> <code>On</code> switches the main switch on and keeps the live notes and speech as they are; <code>Off</code> switches all three off. Actio remembers what it last sent for 30 seconds. <strong>Facilitator</strong> waits up to 20 seconds to see the change. The lock of a meeting is not an option: use <strong>Change participant state</strong>.</p>
+<h2 id="read-a-setting-of-a-meeting">Read a setting of a meeting</h2>
+<p>Reads one setting and changes nothing. Put the actions that use the answer below it. <strong>Setting name</strong> is the name Teams uses (pick or type). <strong>Variable for the value</strong> (letters and digits only) also keeps the value in a variable of yours; empty keeps none.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.TeamsMeetingOptionFound)</code></td>
+<td><code>True</code> when the meeting has a setting of that name. Otherwise <code>False</code>, and the Logs list the names it has.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsMeetingOptionName)</code>, <code>$(Parent.TeamsMeetingOptionType)</code></td>
+<td>The name and the kind: <code>Boolean</code>, <code>List</code>, <code>BitMask</code> and so on.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsMeetingOptionValue)</code></td>
+<td><code>True</code> or <code>False</code> for a switch, the word for a list, words with commas for a mask. Empty for a choice of people.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsMeetingOptionNames)</code></td>
+<td>The names of all settings of the meeting, separated by commas.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><strong>Lock on a key</strong>: trigger <strong>When I press the keys</strong>, action <strong>Change participant state</strong> with <strong>Apply to</strong> <strong>Myself</strong>, <strong>What to do</strong> <strong>Lock meeting</strong>.</li>
+<li><strong>Mute people who arrive</strong>: trigger <strong>When a roster change is received</strong> for <strong>Someone else</strong> and the change <strong>Joins</strong>; action <strong>Change participant state</strong> with <strong>Apply to</strong> <strong>A specific person</strong>, <strong>Participant ID</strong> <code>$(Parent.TeamsParticipantId)</code>, <strong>Mute</strong>, <strong>Meeting ID</strong> <code>$(Parent.TeamsMeetingId)</code>.</li>
+<li><strong>Company only</strong>: action <strong>Change a setting of a meeting</strong>, <strong>Another option</strong>, name <code>AutoAdmittedUsers</code>, value <code>EveryoneInCompany</code>.</li>
+<li><strong>Next speaker</strong>: trigger <strong>I press or release a Stream Deck button</strong>, action <strong>Call on the first raised hand</strong>.</li>
+</ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>Try a new rule in a test meeting first: commands change a live meeting for other people. The dialogs have no <strong>Test</strong> button for that reason.</li>
+<li>A command is answered twice: Teams accepts it at once and says later whether it was done.</li>
+<li>A rule under <strong>When a meeting setting changes</strong> that changes a setting the trigger watches can start itself again. Let the trigger watch other settings, and do not make two rules that undo each other.</li>
+<li>Nothing that Teams sends, such as a value, is written to the log.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Log line</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Actio did not join meeting '&lt;id&gt;'.</code></td>
+<td>Actio is not in that meeting. Check the ID and the Teams source.</td>
+</tr>
+<tr>
+<td><code>Failed to perform action 'Mute' on participant '&lt;id&gt;'. The operation failed.</code></td>
+<td>Teams did not do it, for example because it refused. Check the participant ID and your role in the meeting.</td>
+</tr>
+<tr>
+<td><code>No participant id could be determined from '&lt;text&gt;'.</code></td>
+<td>The Participant ID variable has no value. The action never widens to a group.</td>
+</tr>
+<tr>
+<td><code>Teams did not accept the change. Nothing else was sent.</code></td>
+<td>Teams refused a setting.</td>
+</tr>
+<tr>
+<td><code>This meeting has no setting called 'X'. Its settings are: a, b, c.</code></td>
+<td>The name is wrong.</td>
+</tr>
+<tr>
+<td><code>The setting 'X' does not take that value. It takes: a, b, c. Nothing was sent.</code></td>
+<td>Use one of the words.</td>
+</tr>
+<tr>
+<td><code>Actio could not read the settings of this meeting. Nothing was sent.</code></td>
+<td>Teams did not give the list of options.</td>
+</tr>
+<tr>
+<td><code>Actio does not know the Copilot settings of this meeting yet. Nothing was sent.</code></td>
+<td>Switch Copilot off once with the action, which needs nothing, then try again.</td>
+</tr>
+<tr>
+<td><code>Teams accepted the switch, but Actio did not see Facilitator change within 20 seconds; it may still have changed.</code></td>
+<td>Look in Teams. The run counts as done.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="teams-meetings.html">Teams meetings</a>: triggers and the facts of a meeting.</li>
+<li><a href="teams-roster.html">Teams meeting roster</a>: who joins, leaves or is muted.</li>
+<li><a href="../presenting/hand-queue.html">The hand queue</a></li>
+<li><a href="teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li>
+<li><a href="teams-chat-actions.html">Teams chat actions</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="teams-meetings.html" rel="prev">&larr; Teams meetings: triggers and meeting data</a><a href="teams-roster.html" rel="next">Teams meeting roster: who joins, leaves or is muted &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-it-up">Set it up</a></li><li><a class="l2" href="#change-participant-state">Change participant state</a></li><li><a class="l2" href="#call-on-the-first-raised-hand">Call on the first raised hand</a></li><li><a class="l2" href="#send-a-reaction-in-a-meeting">Send a reaction in a meeting</a></li><li><a class="l2" href="#change-a-setting-of-a-meeting">Change a setting of a meeting</a></li><li><a class="l2" href="#read-a-setting-of-a-meeting">Read a setting of a meeting</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBS Studio for presenting - Actio manual</title>
+<meta name="description" content="Zoom the stream, play the last seconds again, mute an input and open or close projectors in OBS Studio from a rule.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/presenting/obs-studio-presenting.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details open><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html" aria-current="page">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/presenting/">Presenting, streaming and the screen</a></div><h1>OBS Studio for presenting</h1><p class="lead">Zoom the stream, play the last seconds again, mute an input and open or close projectors in OBS Studio from a rule.</p><p>Four actions of OBS Studio are made for people who present or stream: they do what a person at the controls would otherwise do by hand. Each one is in the Add menu under <strong>In OBS Studio...</strong>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Zoom the stream in OBS Studio...</strong></td>
+<td>Zooms the picture of a screen capture in on the pointer, a window or a box, and back. Only the stream and the virtual camera change, not your screen.</td>
+</tr>
+<tr>
+<td><strong>Play the last seconds again in OBS Studio...</strong></td>
+<td>Saves the replay buffer and plays the clip on a scene of its own: &quot;show that again&quot;.</td>
+</tr>
+<tr>
+<td><strong>Mute or unmute an input in OBS Studio...</strong></td>
+<td>Changes the mute switch of one input, such as your microphone, in OBS Studio.</td>
+</tr>
+<tr>
+<td><strong>Open or close a projector in OBS Studio...</strong></td>
+<td>Opens a projector of a scene, the program, the preview or the multiview on a monitor, or closes the fullscreen projector there.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Like every OBS action they need the OBS Studio source to be on and connected: see <a href="obs-studio.html">OBS Studio</a>. Without a connection an action fails and the log says <code>Not connected to OBS Studio.</code> None of them starts OBS Studio.</p>
+<p><code>When I press Ctrl+Alt+Z -&gt; Zoom the stream in OBS Studio... (zoom in on the mouse pointer)</code></p>
+<h2 id="zoom-the-stream">Zoom the stream</h2>
+<p>It is the ZoomIt effect for the people who watch.</p>
+<p><strong>Prepare in OBS Studio.</strong> You need a scene with a <em>Display Capture</em> source that shows <strong>one whole monitor</strong>. The source must be an item of the scene itself (not inside a group) and not rotated. A <em>Window Capture</em> that is smaller than the monitor does not work.</p>
+<p><strong>How it zooms.</strong> The action crops the source to a smaller view and scales it up, so the item keeps its place and size on the scene. The movement is smooth, about 30 steps a second, and ends exactly on the target.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What to do</strong></td>
+<td><em>Zoom in</em> (default), <em>Reset (zoom out)</em> or <em>Toggle</em>: it resets when that source is zoomed and zooms in when it is not.</td>
+</tr>
+<tr>
+<td><strong>Scene</strong></td>
+<td>Empty is the scene that is on the air now. <strong>Name the scene in a reset rule</strong>: after the stream switched to another scene, an empty scene would look at the new scene and not find the zoom.</td>
+</tr>
+<tr>
+<td><strong>Source</strong></td>
+<td>The display capture to zoom (required).</td>
+</tr>
+<tr>
+<td><strong>Zoom to</strong></td>
+<td><em>The mouse pointer</em> (default), <em>The window with the focus</em>, <em>A window by its title</em>, <em>A box on the screen</em> or <em>The middle of the monitor</em>.</td>
+</tr>
+<tr>
+<td><strong>Title of the window</strong></td>
+<td>For <em>A window by its title</em>: the first visible window whose title contains this text. The case does not matter.</td>
+</tr>
+<tr>
+<td><strong>Box, from the left (pixels)</strong>, <strong>Box, from the top (pixels)</strong>, <strong>Box, width (pixels)</strong>, <strong>Box, height (pixels)</strong></td>
+<td>For <em>A box on the screen</em>, measured from the corner of the main monitor. Position -100000 to 100000, size 1 to 100000. Defaults 0, 0, 640 and 360.</td>
+</tr>
+<tr>
+<td><strong>Monitor</strong></td>
+<td>The monitor that the source shows. <em>Automatic</em> is the monitor that has the target (the main one when none has it).</td>
+</tr>
+<tr>
+<td><strong>Zoom factor</strong></td>
+<td>1.25x to 8x, default 2x. For a window or a box it is the most that it zooms in: the whole window or box is shown.</td>
+</tr>
+<tr>
+<td><strong>Duration (milliseconds)</strong></td>
+<td>0 to 3000, default 400. 0 is at once.</td>
+</tr>
+<tr>
+<td><strong>Easing</strong></td>
+<td><em>Ease in and out</em> (default), <em>Linear</em> or <em>Ease out</em>.</td>
+</tr>
+<tr>
+<td><strong>Follow the pointer while zoomed</strong></td>
+<td>Only for <em>The mouse pointer</em>. The view follows the pointer smoothly until you reset. Default off.</td>
+</tr>
+<tr>
+<td><strong>Reset after (seconds)</strong></td>
+<td>0 to 3600. The zoom goes back by itself. 0 keeps it until a reset.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What gets put back.</strong> The first zoom of an item remembers how it was set up, and the reset gives exactly that back. When you switch the OBS Studio source off, or Actio closes, zoomed items are put back as well. <strong>Zoom out before you switch scene collections in OBS Studio.</strong> If Actio or OBS Studio crashes while a source is zoomed, the zoom can stay in that scene collection: use <em>Edit Transform</em> in OBS Studio to put the source back.</p>
+<p><strong>When it refuses.</strong> The action does nothing, writes a warning and counts as failed when the item is rotated, when its bounds type is <em>Maximum size only</em> (use <em>Scale to inner bounds</em> or no bounds), when the source is not on the scene, or when the target cannot be found (no window with that title, a minimized window, a monitor that is not there). A reset of a source that is not zoomed is a warning too.</p>
+<h2 id="play-the-last-seconds-again">Play the last seconds again</h2>
+<p><strong>Prepare in OBS Studio.</strong></p>
+<ol>
+<li>In OBS Studio open Settings, Output, <em>Replay Buffer</em>, switch it on and set how many seconds it keeps. Then press <em>Start Replay Buffer</em>. The buffer only holds the last seconds while it runs.</li>
+<li>Make a scene (for example <code>Replay</code>) with one full-screen <strong>media source</strong> (for example <code>Replay clip</code>). Any file will do, because the action sets the file every time. Switch <em>Loop</em> off. Leave <em>Restart playback when source becomes active</em> on: it is the scene going on the air that starts the clip.</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What to do</strong></td>
+<td><em>Save and play</em> (default) or <em>Save only</em>.</td>
+</tr>
+<tr>
+<td><strong>Replay scene</strong> and <strong>Media source</strong></td>
+<td>The scene and the media source that play the clip. Needed for <em>Save and play</em>.</td>
+</tr>
+<tr>
+<td><strong>Speed (percent)</strong></td>
+<td>25 to 100, default 100.</td>
+</tr>
+<tr>
+<td><strong>Play at most (seconds)</strong></td>
+<td>1 to 300, default 15. The scene is left when the clip ends or this time is up.</td>
+</tr>
+<tr>
+<td><strong>Go back afterwards</strong></td>
+<td>On by default. OBS Studio returns to the scene that was on the air. It does not when another scene is on the air by then.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the replay buffer is not running the action writes a warning that says where to switch it on and does nothing. A second press while a replay plays is ignored. The log shows the name of the saved file, never its folder.</p>
+<h2 id="mute-or-unmute-an-input">Mute or unmute an input</h2>
+<p>Choose the <strong>Input</strong> (pick it from the list or type its name, variables allowed) and the <strong>Operation</strong>: <em>Mute</em>, <em>Unmute</em> or <em>Toggle mute</em>. It changes the switch of that input in OBS Studio. It does not touch your microphone in Teams or Windows. A name that OBS Studio does not have is one error in the log, and nothing is retried.</p>
+<h2 id="open-or-close-a-projector">Open or close a projector</h2>
+<p>A projector is a view of OBS Studio on a screen: a scene, the program (what is live), the preview or the multiview, in a window or fullscreen on a monitor.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Operation</strong></td>
+<td><em>Open a projector for a scene</em>, <em>Open a projector for the program</em>, <em>Open a projector for the preview</em>, <em>Open a multiview projector</em> or <em>Close the fullscreen projector</em>.</td>
+</tr>
+<tr>
+<td><strong>Scene</strong></td>
+<td>For a scene projector: the scene that it always shows.</td>
+</tr>
+<tr>
+<td><strong>Monitor</strong></td>
+<td>To open: empty gives a projector in a window that you can share as a window; a monitor makes the projector take over that whole screen (a real monitor, or a virtual one from a driver). To close: the monitor whose projector is closed.</td>
+</tr>
+<tr>
+<td><strong>If a projector is on that monitor already</strong></td>
+<td><em>Override: replace it with a new one</em>, <em>Ignore: leave it, open nothing</em> or <em>Add: open another one</em>. Only for a fullscreen projector. A new action starts on <em>Ignore</em>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A windowed projector needs no extra monitor, but the window has to stay open and visible while you share it. A fullscreen projector needs its monitor to exist, and then nothing has to stay visible. OBS Studio keeps every projector it opens, so <em>Add</em> opens another one, unless the OBS Studio option that closes existing projectors is on (Settings, General): then <em>Add</em> works like <em>Override</em>.</p>
+<p><strong>Closing.</strong> OBS Studio has no request to close a projector, so Actio closes its window, as the close button would. It only does this for a fullscreen projector of the OBS Studio that Actio is connected to, on this PC, and never for the main window of OBS Studio. It works without a connection, so it can run for the trigger <strong>When in OBS Studio...</strong> with <em>Actio disconnects</em>. A projector in a window has its own close button. When OBS Studio runs as administrator and Actio does not, Windows refuses: one warning and a failure.</p>
+<p><strong>Open one when Actio connects.</strong> Add the trigger <strong>When in OBS Studio...</strong> with <em>Actio connects</em>, and under it <strong>Open or close a projector in OBS Studio...</strong> with <em>Open a projector for the program</em>, your monitor and <em>Ignore</em>. <em>Ignore</em> keeps the projector that OBS Studio still has when only Actio was restarted.</p>
+<p>If Actio finds no projector on a monitor, the log names the monitors that do have one, so a name that does not match is easy to see.</p>
+<h2 id="examples">Examples</h2>
+<ol>
+<li><strong>Zoom on a key.</strong> Three rules on a Stream Deck or hot keys: <em>Zoom in</em> to <em>The mouse pointer</em> with <em>Follow the pointer while zoomed</em> on, <em>Zoom in</em> to <em>The window with the focus</em>, and <em>Reset (zoom out)</em>. Name the scene in all three when your stream switches scenes. The recipe <strong>Zoom the stream</strong> does this.</li>
+<li><strong>Instant replay.</strong> <code>When I press Ctrl+Alt+R -&gt; Play the last seconds again</code> with the scene <code>Replay</code> and the media source <code>Replay clip</code>. The recipe <strong>Instant replay</strong> adds a half-speed version.</li>
+<li><strong>Panic button.</strong> One key switches to the scene <code>Be right back</code>, turns the virtual camera off, mutes the input <code>Mic/Aux</code> and shows big text on the overlay; a second key undoes it. The recipe <strong>Panic button</strong> does this. It does not mute you in Teams.</li>
+<li><strong>A projector for the stream.</strong> The rule above: when Actio connects, open the program projector on your virtual monitor.</li>
+</ol>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>The names of scenes, sources and inputs may hold variables such as <code>$(Parent.Content)</code>. What comes from an event is used as it is.</li>
+<li>A zoom whose target cannot be found changes nothing: a zoom that is on goes on.</li>
+<li>A newer zoom or reset takes over from one that is still moving.</li>
+<li>The recipes are in the gallery behind the <strong>Recipes</strong> button of the Actions page. See <a href="../start/recipes.html">Recipes</a>.</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="obs-studio.html">OBS Studio</a>, <a href="overlay.html">The overlay</a>, <a href="window-layouts.html">Window layouts</a> (move the windows off a virtual monitor)</li>
+<li><a href="presenter-mode.html">Presenter mode</a>, <a href="screen-tools.html">Screen tools</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="obs-studio.html" rel="prev">&larr; OBS Studio</a><a href="powerpoint.html" rel="next">PowerPoint &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#zoom-the-stream">Zoom the stream</a></li><li><a class="l2" href="#play-the-last-seconds-again">Play the last seconds again</a></li><li><a class="l2" href="#mute-or-unmute-an-input">Mute or unmute an input</a></li><li><a class="l2" href="#open-or-close-a-projector">Open or close a projector</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

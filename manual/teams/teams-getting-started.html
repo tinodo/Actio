@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft Teams: sign in and connect - Actio manual</title>
+<meta name="description" content="Add the Teams source, sign in, read the states of its card, set its options and see what happens when the connection to Teams drops.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/teams/teams-getting-started.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details open><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html" aria-current="page">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/teams/">Microsoft Teams</a></div><h1>Microsoft Teams: sign in and connect</h1><p class="lead">Add the Teams source, sign in, read the states of its card, set its options and see what happens when the connection to Teams drops.</p><p>The <strong>Teams</strong> source follows your Microsoft Teams chats, channels and meetings. Rules below it can react to what happens there, and can do things in Teams for you. Teams features work with your own Microsoft Teams account (work or school).</p>
+<p>A rule with it looks like this:</p>
+<p><code>When a chat message is received -&gt; Show a Teams chat message on the overlay</code></p>
+<p>The toolbar button that adds a source says <strong>Add Producer</strong>: &quot;producer&quot; is the program's word for a source.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>A Microsoft Teams account (work or school) that you can sign in with.</li>
+<li>An internet connection.</li>
+<li>Nothing else for the chat features. Actio does not have to be in a meeting to read or answer a chat. The features for meetings are in <a href="teams-meetings.html">Teams meetings</a>.</li>
+</ul>
+<h2 id="set-it-up">Set it up</h2>
+<ol>
+<li>Open the <strong>Actions</strong> page.</li>
+<li>Choose <strong>Add Producer</strong> in the toolbar, then <strong>Teams</strong>. The <strong>Add</strong> button works too: type <code>Teams</code> and press <code>Enter</code>. There can be only one Teams source.</li>
+<li>Finish the sign-in window when it appears. A new source is switched on, so it signs in at once.</li>
+<li>Look at the <strong>Teams</strong> card on the <strong>Home</strong> page. It says <strong>Starting</strong> and then <strong>Running</strong>: Actio now hears Teams.</li>
+<li>Select the Teams row and press <code>Insert</code> (or right-click it and choose <strong>Add item...</strong>). Type a few letters, such as <code>chat</code>, and press <code>Enter</code>. The dialog of that trigger opens. Add actions under a trigger the same way.</li>
+</ol>
+<p>Actio keeps your sign-in on this PC, so a sign-in window appears only when Teams needs you again. Actio shows it when you start the source or choose <strong>Try again</strong>. A quiet refresh of the sign-in never opens one. See the <a href="https://tinodo.github.io/Actio/privacy.html" rel="noopener">privacy policy</a> for what is kept.</p>
+<h2 id="the-teams-card-and-its-states">The Teams card and its states</h2>
+<p>The <strong>Home</strong> page has one card for each source. The chip on the card says what is happening. The switch on the card shows what you asked for.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Starting</strong></td>
+<td>Actio is signing in and connecting to Teams.</td>
+</tr>
+<tr>
+<td><strong>Running</strong></td>
+<td>You are signed in and Actio hears Teams. Teams triggers can run.</td>
+</tr>
+<tr>
+<td><strong>Stopping</strong></td>
+<td>The source is being switched off.</td>
+</tr>
+<tr>
+<td><strong>Stopped</strong></td>
+<td>The source is switched off.</td>
+</tr>
+<tr>
+<td><strong>Failed</strong></td>
+<td>The sign-in did not work, or Teams needs you to sign in again. The switch stays on, and Actio tries again at the next start.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A failed card shows the hint &quot;Sign in to Teams again: select Try again, and finish the sign-in window when it appears. Check that you are online.&quot; with the buttons <strong>Try again</strong> and <strong>Open logs</strong>. The tray icon menu has a check box for every source too: a failed one says <code>(failed)</code>, and a click tries it again.</p>
+<h2 id="the-settings-of-the-source">The settings of the source</h2>
+<p>Select the <strong>Teams</strong> row on the <strong>Actions</strong> page and press <code>Enter</code> (or choose <strong>Modify...</strong>). A new source has every switch off. <strong>Save</strong> changes the running source: nothing restarts.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Write a roster log of every meeting</strong></td>
+<td>Off by default. For each meeting that Actio joins it writes a spreadsheet (CSV), <code>Meeting_&lt;id&gt;_Roster.csv</code>: a line for everyone in the meeting when Actio joins, and then a line for each change of a person, such as joins, leaves and raised hands. Times are in UTC.</td>
+</tr>
+<tr>
+<td><strong>Download the profile pictures of participants</strong></td>
+<td>Off by default. Saves <code>ProfilePicture_&lt;id&gt;.jpg</code> for the people of a chat and of a meeting. The overlay shows them next to chat messages and raised hands, or shows initials without them. A picture that is already on disk is not downloaded again.</td>
+</tr>
+<tr>
+<td><strong>Download the images in chat messages</strong></td>
+<td>Off by default. Teams keeps these images behind its sign-in, so Actio saves a copy as <code>Image_&lt;id&gt;.png</code> (at most 20 images in one message). The chat variables then point to the copy.</td>
+</tr>
+<tr>
+<td><strong>Also get meeting updates over a second connection</strong> (under <strong>Advanced</strong>)</td>
+<td>Off by default. The way the Teams web page gets updates of a meeting, for the meetings that Actio joins after you save. Actio keeps asking Teams as before. The dialog says this setting is not tried much yet: try it in a test meeting first. A rule for reactions makes Actio try the second connection for the meetings that it joins while the rule is on.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three kinds of file are saved in the <code>Logs\Teams</code> folder of <code>%LOCALAPPDATA%\Actio</code>. <strong>Settings</strong>, <strong>Privacy and data</strong>, <strong>Teams log and downloaded pictures</strong> has an <strong>Open folder</strong> button and, for each kind, the sliders <strong>Keep for (days)</strong> and <strong>Keep at most (MB)</strong>. Actio tidies the folder at most every six hours, and <strong>Clean up now</strong> does it at once.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Kept by default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Roster logs</td>
+<td>90 days, or 100 MB together</td>
+</tr>
+<tr>
+<td>Profile pictures</td>
+<td>90 days, or 64 MB together</td>
+</tr>
+<tr>
+<td>Message pictures</td>
+<td>7 days, or 256 MB together</td>
+</tr>
+</tbody>
+</table></div>
+<p>The bottom of the dialog says that Actio keeps a short summary of what Teams sends and it cannot read. To keep the whole event, with what people wrote in it, switch on <strong>Teams diagnostics</strong> under <strong>Privacy and data</strong>. It is off until you switch it on. Details are in the <a href="https://tinodo.github.io/Actio/privacy.html" rel="noopener">privacy policy</a>.</p>
+<h2 id="when-the-connection-drops">When the connection drops</h2>
+<p>Every Teams trigger goes quiet while Actio does not hear Teams. When the network goes, Actio notices when its next attempt fails, which can be a few minutes later. It then tries again by itself, waiting a little longer after each failure (up to a minute), and carries on when Teams answers. Teams can also tell Actio that it dropped some updates, so something that happened in Teams may be missing.</p>
+<p>An action that needs Teams while you are offline fails, and its line in the log ends with the reason: &quot;Actio could not reach Teams&quot;. An action that runs while the source is not running says &quot;No running Teams client found.&quot;</p>
+<h3 id="when-the-connection-to-teams-changes">When the connection to Teams changes</h3>
+<p>The trigger <strong>When the connection to Teams changes</strong> lets a rule tell you, with a light, a message or a variable, that Teams went quiet. Its dialog has no meeting box: it is about Actio's own connection, the one every Teams trigger listens on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Runs when</strong></td>
+<td>Pick at least one of the four choices. <strong>The connection is lost</strong> and <strong>The connection is back</strong> are on for a new trigger.</td>
+</tr>
+<tr>
+<td><strong>The connection is lost</strong></td>
+<td>Runs when Actio notices that Teams is gone, which can take a few minutes.</td>
+</tr>
+<tr>
+<td><strong>The connection is back</strong></td>
+<td>Runs when the connection is made again after it was lost.</td>
+</tr>
+<tr>
+<td><strong>Teams dropped some updates</strong></td>
+<td>Runs when Teams says that it dropped some of its updates to Actio.</td>
+</tr>
+<tr>
+<td><strong>Teams needs a new sign-in</strong></td>
+<td>Runs when the saved sign-in cannot be used any more. Actio stops listening to Teams until you sign in again.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first connection after Actio starts is not a change, and neither is a quiet reconnect that Actio makes by itself. Variables cannot be used in this dialog.</p>
+<p>What the actions get:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.TeamsConnectionEvent)</code></td>
+<td>What happened: <code>Lost</code>, <code>Restored</code>, <code>PushesDropped</code> or <code>SignInNeeded</code>.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsConnectionReason)</code></td>
+<td>One sentence that says it, such as &quot;The connection to Teams was lost.&quot;</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsConnectionSecondsDown)</code></td>
+<td>For <code>Restored</code>: how many seconds the connection was gone. <code>0</code> for the others.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsConnectionDroppedKinds)</code></td>
+<td>For <code>PushesDropped</code>: the short words Teams uses for what it dropped, separated by commas (at most five). Empty for the others.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsConnectionTime)</code></td>
+<td>When Actio saw the change, in UTC (ISO 8601).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="variables-that-the-teams-source-keeps">Variables that the Teams source keeps</h2>
+<p>These global variables are in the group <code>Teams</code>. Read them like any variable, for example in a condition or on a Stream Deck key. See <a href="../start/variables.html">Variables</a>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Teams.IsConnected)</code></td>
+<td><code>True</code> while Actio is connected to Teams. <code>False</code> when the connection was lost, when Teams needs a new sign-in, and when Actio stopped listening. Empty until the first connection.</td>
+</tr>
+<tr>
+<td><code>$(Teams.MyUserId)</code></td>
+<td>Your own ID in Teams.</td>
+</tr>
+<tr>
+<td><code>$(Teams.ActiveMeetingId)</code> and <code>$(Teams.ActiveMeetingName)</code></td>
+<td>The ID and the name of the meeting you are in. Empty when you are in none. The picker line <strong>The meeting I am in now</strong> puts the ID in a field.</td>
+</tr>
+<tr>
+<td><code>$(Teams.AppLastMessageId)</code> and <code>$(Teams.AppLastConversationId)</code></td>
+<td>The message that Actio sent last for you, and its chat.</td>
+</tr>
+<tr>
+<td><code>$(Teams.MyLastMessageId)</code> and <code>$(Teams.MyLastConversationId)</code></td>
+<td>The last message that you sent and Actio saw, and its chat.</td>
+</tr>
+<tr>
+<td><code>$(Teams.RecentReactions)</code> and <code>$(Teams.PinnedApps)</code></td>
+<td>Lists of your own Teams, see <a href="teams-apps-and-lookups.html">Teams apps, people and lookups</a>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the meeting you are in, the source also keeps its state (locked, recording and so on) and the counts of its people. They are on <a href="teams-meetings.html">Teams meetings</a> and <a href="teams-roster.html">Teams meeting roster</a>.</p>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><strong>A message when Teams goes quiet.</strong> Source Teams, trigger <strong>When the connection to Teams changes</strong> (lost and back), action <strong>Show a notification on a screen</strong> with the text <code>Teams: $(Parent.TeamsConnectionReason)</code>. You see that Teams went quiet without looking at the <strong>Home</strong> page.</li>
+<li><strong>Sign-in alarm.</strong> The same trigger with only <strong>Teams needs a new sign-in</strong> ticked, and the action <strong>Convert text to speech using the Windows voices</strong> with the text <code>Teams needs you to sign in again</code>.</li>
+<li><strong>A key that shows the state.</strong> Trigger <strong>When a variable value changes</strong> for <code>Teams.IsConnected</code>, action <strong>Change the text of a button</strong> with the text <code>Teams: $(Parent.VariableValue)</code>. The Stream Deck key then says <code>True</code> or <code>False</code>.</li>
+</ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>One Teams source is enough: it serves every Teams trigger and action.</li>
+<li>Actio only sees what happens while it is running and connected. Several triggers compare each new state with the one before, so after the source restarts they only remember the first state of a chat or a meeting they see. Their pages say which.</li>
+<li>When you switch the source off, <code>Teams.IsConnected</code> becomes <code>False</code> and no rule runs for that.</li>
+<li>Some actions need a permission from Teams. When Teams does not give it, the action fails with &quot;Teams has not given Actio the permission that this needs&quot; and the rest keeps working.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>What it means and what to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The card says <strong>Failed</strong></td>
+<td>Choose <strong>Try again</strong>, finish the sign-in window and check that you are online. <strong>Open logs</strong> shows why: see <a href="../start/logs-page.html">The Logs page</a>.</td>
+</tr>
+<tr>
+<td>The log says &quot;Teams needs you to sign in again, so the Teams producer has stopped. Switch it off and on to sign in.&quot;</td>
+<td>The saved sign-in cannot be used, for example after a password change or when your organization asks for new verification. Switch the source off and on (the switch on its card) and finish the sign-in window.</td>
+</tr>
+<tr>
+<td>The log says &quot;Could not start the Teams Client (...). Start it again to retry.&quot;</td>
+<td>The sign-in or the connection failed at the start. Check that you are online and start the source again.</td>
+</tr>
+<tr>
+<td>The log says &quot;The Teams Client is still stopping, so the Teams producer could not start.&quot;</td>
+<td>Wait a moment and start the source again.</td>
+</tr>
+<tr>
+<td>A trigger never runs although the card says <strong>Running</strong></td>
+<td>Check its settings: a chat or meeting ID that is too narrow, or no event ticked (the tree then says &quot;No event is selected, so this never runs...&quot;). Triggers that compare with the state before only remember the first state that they see.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="teams-sent-something-that-actio-could-not-read">Teams sent something that Actio could not read</h3>
+<p>Now and then Teams sends a kind of event that Actio cannot read or does not use yet. <strong>Home</strong> then shows a bar: <strong>Teams sent something that Actio could not read or handle</strong> (a warning, a rule may have missed something) or <strong>Teams sent something that Actio does not use yet</strong> (information). The bar comes back only for a kind that is new. It has the buttons <strong>Send report</strong> and <strong>Dismiss</strong>.</p>
+<p>The report holds only the names and the kinds of the fields, never a message, a name or an identifier. <strong>Send report</strong> saves the report as <code>TeamsEventReport_&lt;date&gt;_&lt;time&gt;.txt</code> in the Teams log folder, puts it on the clipboard and opens a draft e-mail in your mail program. Nothing leaves your computer unless you send the draft. <strong>Settings</strong>, <strong>Privacy and data</strong>, <strong>Teams events that Actio cannot read</strong> lists what Actio has seen and has <strong>Send report</strong>, the address of the draft, <strong>Copy</strong>, <strong>Open folder</strong> and <strong>Clear</strong>.</p>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="teams-chat-triggers.html">Teams chat triggers</a> and <a href="teams-chat-actions.html">Teams chat actions: send, react, mark</a></li>
+<li><a href="teams-chat-variables.html">The data of a Teams chat event</a></li>
+<li><a href="teams-meetings.html">Teams meetings: triggers and meeting data</a></li>
+<li><a href="../start/settings.html">Settings</a>, <a href="../start/your-data.html">Your data</a> and <a href="../start/troubleshooting.html">Troubleshooting</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="../devices/situations.html" rel="prev">&larr; Situations: a deck that follows what you are doing</a><a href="teams-chat-triggers.html" rel="next">Teams chat triggers &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-it-up">Set it up</a></li><li><a class="l2" href="#the-teams-card-and-its-states">The Teams card and its states</a></li><li><a class="l2" href="#the-settings-of-the-source">The settings of the source</a></li><li><a class="l2" href="#when-the-connection-drops">When the connection drops</a></li><li><a class="l3" href="#when-the-connection-to-teams-changes">When the connection to Teams changes</a></li><li><a class="l2" href="#variables-that-the-teams-source-keeps">Variables that the Teams source keeps</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l3" href="#teams-sent-something-that-actio-could-not-read">Teams sent something that Actio could not read</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

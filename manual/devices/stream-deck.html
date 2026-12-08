@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stream Deck - Actio manual</title>
+<meta name="description" content="Connect an Elgato Stream Deck: start rules from its keys, and change the state, text and picture of its keys from your rules.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/devices/stream-deck.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details open><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html" aria-current="page">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/devices/">Devices and lights</a></div><h1>Stream Deck</h1><p class="lead">Connect an Elgato Stream Deck: start rules from its keys, and change the state, text and picture of its keys from your rules.</p><p>Actio works with an Elgato Stream Deck through a small plugin. You put the plugin's action <strong>Send Command</strong> on a key and type a command. A rule in Actio starts when you press that key. Rules can also change the key: switch it on or off, change its text and picture, or flash a check mark on it.</p>
+<p><code>When I press the button &quot;record&quot; -&gt; Toggle recording. (OBS Studio)</code></p>
+<p>The source <strong>Stream Deck</strong> hears the plugin. Triggers below it start rules. The actions in the group <strong>On my Stream Deck</strong> change keys and dials.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>An Elgato Stream Deck, and the Stream Deck app, version 7.1 or later, on this PC. Dials and the touch strip need a Stream Deck +: see <a href="stream-deck-dials.html">Stream Deck dials and gauges</a>.</li>
+<li>The Actio plugin, which you install below. It is a small program that needs the .NET 10 runtime on your PC. To check, run <code>dotnet --list-runtimes</code> in a terminal: the list has to hold a line that starts with <code>Microsoft.NETCore.App 10.</code>. Without the runtime, Stream Deck starts the plugin and the plugin ends at once. You can <a href="https://dotnet.microsoft.com/download/dotnet/10.0" rel="noopener">download the .NET 10 runtime</a> from Microsoft.</li>
+<li>Stream Deck and Actio started the same way: both normally, or both as administrator. Otherwise the plugin may not be able to connect.</li>
+</ul>
+<h2 id="install-the-plugin">Install the plugin</h2>
+<ol>
+<li>In Actio open <strong>Settings</strong>. Under <strong>Integrations</strong>, open <strong>Companion files</strong>. At <strong>Stream Deck plugin</strong> choose <strong>Save a copy...</strong>, pick a place and save. The file is called <code>Actio.streamDeckPlugin</code>. Actio confirms with <strong>Saved</strong>.</li>
+<li>Double-click the saved file. Stream Deck asks whether to install the plugin. After a new version of Actio you can save the plugin again and double-click it to replace the installed one.</li>
+<li>In the Stream Deck app, find the category <strong>Actio</strong> in the list of actions and drag <strong>Send Command</strong> onto a key. Fill in <strong>Command</strong> (required): any text that you choose, such as <code>record</code>. <strong>Additional Data</strong> is optional text that goes along with it.</li>
+</ol>
+<p>The key has two states, <strong>Off</strong> and <strong>On</strong>. Click one of the two small pictures at the top of the Stream Deck app to give a state its own picture and title. Pressing the key does not change its state. Your rules do.</p>
+<h2 id="set-it-up-in-actio">Set it up in Actio</h2>
+<ol>
+<li>On the <strong>Actions</strong> page, choose <strong>Add Producer</strong> (the button's word for a source) and pick <strong>Stream Deck</strong>. A row <strong>When on my Stream Deck...</strong> appears. The source has no settings, and Actio allows one.</li>
+<li>With the source selected, choose <strong>Add</strong> (or press <code>Ctrl+K</code>) and pick the trigger <strong>I press or release a button...</strong>. Type the same <strong>Command</strong>, with the same capitals. Under <strong>What happens to the button or dial</strong>, tick <strong>Pressed</strong>, <strong>Released</strong>, <strong>Turned (dial)</strong> or <strong>Appears</strong>. Choose at least one. Choose <strong>Save</strong>.</li>
+<li>With the trigger selected, choose <strong>Add</strong> and pick the actions that must run.</li>
+<li>On the <strong>Home</strong> page the card <strong>Stream Deck</strong> says <strong>Running</strong> when the plugin is connected.</li>
+</ol>
+<h2 id="the-triggers">The triggers</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Trigger</th>
+<th>Starts when</th>
+<th>Settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>I press or release a button...</strong></td>
+<td>You press or release a key, press or turn a dial, or tap the touch strip. Or a key appears.</td>
+<td><strong>Command</strong>, and <strong>Pressed</strong>, <strong>Released</strong>, <strong>Turned (dial)</strong>, <strong>Appears</strong></td>
+</tr>
+<tr>
+<td><strong>I turn a dial...</strong>, <strong>I press a dial...</strong></td>
+<td>The same trigger, filled in for a dial. See <a href="stream-deck-dials.html">Stream Deck dials and gauges</a>.</td>
+<td>The same</td>
+</tr>
+<tr>
+<td><strong>A Stream Deck connects or disconnects...</strong></td>
+<td>A Stream Deck is plugged in or unplugged.</td>
+<td><strong>Connects</strong>, <strong>Disconnects</strong>, and <strong>Stream Deck</strong>: text that the name or kind has to hold, such as <code>XL</code> or <code>Plus</code>. Empty takes every Stream Deck.</td>
+</tr>
+<tr>
+<td><strong>A Stream Deck link is received...</strong></td>
+<td>Somebody opens a <code>streamdeck://</code> link that is meant for Actio.</td>
+<td><strong>Path</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>A key <strong>appears</strong> when the Stream Deck shows it: when the app starts, when you plug in a device, and when you go to the profile or folder that has the key. Every time Actio connects to the plugin, it hears about all the keys that are shown. So a trigger with <strong>Appears</strong> runs once for every key with that command when Actio starts. That is the place to give a key its state, text and picture.</p>
+<p><strong>Connects</strong> also counts a Stream Deck that is there already when Actio starts. When you close the Stream Deck app, Actio runs no <strong>Disconnects</strong> rule, because the devices were not unplugged.</p>
+<p>A link looks like <code>streamdeck://plugins/message/com.microsoft.actio/scene?streamdeck=hidden#Fast</code>. A trigger with the path <code>/scene</code> takes <code>/scene</code> and <code>/scene/game</code>, not <code>/scenery</code>. Without <code>?streamdeck=hidden</code> the Stream Deck window comes to the front. A web page, a program, a QR code or a <strong>Website</strong> key can open a link. A link of more than 2000 characters is ignored, and a link that arrives while Actio is not running is lost.</p>
+<blockquote class="warning">
+<p><strong>Warning:</strong> Anyone who can open a link on this PC can send one, and so can a web page, although the browser usually asks first. Do not put an action below a link trigger that you would not let a stranger run. An empty <strong>Path</strong> takes every link.</p>
+</blockquote>
+<h2 id="what-the-actions-get">What the actions get</h2>
+<p>The actions below a trigger can use these variables, written like <code>$(Parent.StreamDeckCommand)</code>. <a href="../start/variables.html">Variables</a> explains the notation.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.Content)</code>, <code>$(Parent.StreamDeckCommand)</code></td>
+<td>The command of the key. For a device trigger <code>Content</code> is the name of the device, and for a link it is the path.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckData)</code></td>
+<td>The <strong>Additional Data</strong> that you typed in <strong>Send Command</strong>.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckGesture)</code></td>
+<td><code>KeyDown</code>, <code>KeyUp</code>, <code>DialDown</code>, <code>DialUp</code>, <code>DialRotate</code>, <code>TouchTap</code> or <code>Appear</code>.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckState)</code></td>
+<td><code>0</code> (off) or <code>1</code> (on): the state that the key was in. Always <code>0</code> for a dial.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckHeldMilliseconds)</code></td>
+<td>On a release: how long the key was held, in milliseconds. <code>0</code> otherwise.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckColumn)</code>, <code>$(Parent.StreamDeckRow)</code></td>
+<td>Where the key is. The first column and row are 0.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckDeviceName)</code>, <code>$(Parent.StreamDeckDeviceType)</code></td>
+<td>The name of the Stream Deck in the Stream Deck app, and its kind, such as <code>StreamDeckXL</code> or <code>StreamDeckPlus</code>.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckLinkUrl)</code>, <code>$(Parent.StreamDeckLinkPath)</code>, <code>$(Parent.StreamDeckLinkQuery)</code>, <code>$(Parent.StreamDeckLinkFragment)</code></td>
+<td>For a link: the link as it was handed over, its path, its query (after the question mark) and its fragment (after the number sign). This text comes from outside: treat it as data.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Other variables tell the kind of event (<code>StreamDeckIsKeyDownEvent</code>, <code>StreamDeckIsKeyUpEvent</code>, <code>StreamDeckIsRotateEvent</code>, <code>StreamDeckIsAppearEvent</code>, <code>StreamDeckIsConnectEvent</code> and <code>StreamDeckIsDisconnectEvent</code>, each <code>true</code> or <code>false</code>), the size of a device (<code>StreamDeckDeviceColumns</code>, <code>StreamDeckDeviceRows</code>), and a key that is an action in a multi-action (<code>StreamDeckIsInMultiAction</code>, with <code>StreamDeckDesiredState</code>). The variables for dials are on <a href="stream-deck-dials.html">Stream Deck dials and gauges</a>.</p>
+<h2 id="the-actions">The actions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Switch a button on or off.</strong></td>
+<td>Puts a key in <strong>Off</strong>, in <strong>On</strong>, in the other state (<strong>Toggle</strong>), or in the state that a text says.</td>
+</tr>
+<tr>
+<td><strong>Change the text of a button.</strong></td>
+<td>Shows other text on a key.</td>
+</tr>
+<tr>
+<td><strong>Change the picture of a button.</strong></td>
+<td>Shows a picture file or a color on a key.</td>
+</tr>
+<tr>
+<td><strong>Flash a check mark or an alert on a button.</strong></td>
+<td>Shows a check mark or a warning sign on a key for a moment.</td>
+</tr>
+<tr>
+<td><strong>Open a web address in your browser.</strong></td>
+<td>Asks the Stream Deck app to open a web address. It works under any trigger.</td>
+</tr>
+<tr>
+<td><strong>Change what a dial shows.</strong>, <strong>Show a gauge on a button...</strong>, <strong>Turn a number with a dial...</strong></td>
+<td>Dials and gauges: see <a href="stream-deck-dials.html">Stream Deck dials and gauges</a>.</td>
+</tr>
+<tr>
+<td><strong>Apply a button set...</strong>, <strong>Restore the button set...</strong></td>
+<td>Change many keys in one go: see <a href="situations.html">Situations</a>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The actions for keys have these settings:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Button</strong></td>
+<td><strong>The one that started this</strong> works under a Stream Deck trigger. <strong>Buttons with a command</strong> changes every key with that command, on every Stream Deck. A key that is not on the screen now (another profile or folder) is no failure.</td>
+</tr>
+<tr>
+<td><strong>Command</strong></td>
+<td>The command as you typed it in <strong>Send Command</strong>. Case matters, and variables work.</td>
+</tr>
+<tr>
+<td><strong>State</strong></td>
+<td><strong>Off</strong>, <strong>On</strong>, <strong>Toggle</strong> or <strong>As a text says</strong>. The text is <code>on</code>, <code>off</code>, <code>true</code>, <code>false</code>, <code>yes</code>, <code>no</code>, <code>1</code> or <code>0</code>, or a variable that holds one.</td>
+</tr>
+<tr>
+<td><strong>Text</strong></td>
+<td>Empty gives the key the text that you typed in the Stream Deck app back. At most 500 characters. Variables and line breaks work. The key only shows the text when its title is switched on in the Stream Deck app.</td>
+</tr>
+<tr>
+<td><strong>Picture</strong>, <strong>Picture file</strong>, <strong>Color</strong></td>
+<td><strong>A picture file</strong> (png, jpg, svg or webp, at most 2 MB, with <strong>Select file...</strong>), <strong>A color</strong> (written <code>#RRGGBB</code>) or <strong>The one of the Stream Deck app</strong> to give the original back. Stream Deck does not play animated pictures, and a gif or bmp may not show.</td>
+</tr>
+<tr>
+<td><strong>Shown</strong></td>
+<td>For text and picture: <strong>In both states</strong>, <strong>When the button is off</strong> or <strong>When the button is on</strong>.</td>
+</tr>
+<tr>
+<td><strong>Show</strong></td>
+<td>For the flash: <strong>A check mark</strong> or <strong>An alert</strong>.</td>
+</tr>
+<tr>
+<td><strong>Web address</strong></td>
+<td>Has to start with <code>http://</code> or <code>https://</code> and be at most 2048 characters, with no user name or password. A variable from the event, such as <code>$(Parent.Word)</code>, is escaped: it cannot add a slash or a host, so type the host yourself. The log names the site, not the address.</td>
+</tr>
+</tbody>
+</table></div>
+<p>An action with a setting that cannot be used (a color that is no color, a missing picture file, a text that is neither on nor off) fails before it sends anything, with an Error in the log. The key stays as it was.</p>
+<h2 id="icons-on-keys">Icons on keys</h2>
+<p>Actio has icon packs for Stream Deck, with an ON and an OFF picture for the tools of the overlay. <a href="icons.html">Icons for Stream Deck and Touch Portal</a> says how to get them. Give each state of <strong>Send Command</strong> its picture in the Stream Deck app, and let <strong>Switch a button on or off.</strong> change between them.</p>
+<h2 id="examples">Examples</h2>
+<p><strong>A key that switches.</strong> In the Stream Deck app, put <strong>Send Command</strong> with the command <code>record</code> on a key. In Actio, add the trigger <strong>I press or release a button...</strong> with the command <code>record</code> and <strong>Pressed</strong> ticked. Under it add <strong>Switch a button on or off.</strong> with <strong>Toggle</strong>, <strong>Change the text of a button.</strong> with the text <code>Recording</code> and <strong>Shown</strong> set to <strong>When the button is on</strong>, and <strong>Flash a check mark or an alert on a button.</strong> with <strong>A check mark</strong>. Every press switches the key between its two pictures and flashes a check mark. The key shows the text in its <strong>On</strong> state.</p>
+<p><strong>A key that comes back right.</strong> Stream Deck forgets what Actio set when a key leaves the screen. Add a second trigger for the command <code>record</code> with only <strong>Appears</strong> ticked, and put the actions that set the text and the picture under it. They then run every time the key comes back. Do not put <strong>Toggle</strong> under <strong>Appears</strong>: it would switch the key every time that it comes back.</p>
+<p><strong>A link starts a rule.</strong> Add the trigger <strong>A Stream Deck link is received...</strong> with the path <code>/scene</code>. Open <code>streamdeck://plugins/message/com.microsoft.actio/scene?streamdeck=hidden#Game</code> from a <strong>Website</strong> key or a QR code. Actions below the trigger can read <code>Game</code> as <code>$(Parent.StreamDeckLinkFragment)</code>.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>Actions below one trigger start at the same time. <a href="../actions/actions-flow.html">Conditions, switches and waiting</a> shows how to run them in order.</li>
+<li>Stream Deck ignores the picture that Actio sets when you chose a picture of your own for that key in the Stream Deck app.</li>
+<li>Stream Deck cannot tell Actio when a program starts or ends. Use the source <strong>Windows / Processes</strong>: see <a href="../sources/windows-and-processes.html">Windows and processes</a>.</li>
+<li>Actio cannot switch the Stream Deck to another profile. <a href="situations.html">Situations</a> shows what a button set does on the keys of one profile.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<ul>
+<li><strong>The card says Failed to start, or the log says &quot;The Stream Deck Plugin has not connected yet&quot;.</strong> The plugin did not connect within about ten seconds. Is the Stream Deck app running? Are the plugin and the .NET 10 runtime installed? Do both programs run the same way (normal or administrator)? Actio keeps waiting and runs as soon as the plugin connects. The plugin writes its own problems in <code>%APPDATA%\Elgato\StreamDeck\logs</code>.</li>
+<li><strong>The card says Failed.</strong> The plugin that was connected is gone, for example because you closed the Stream Deck app. It connects again by itself.</li>
+<li><strong>A key flashes an alert when you press it.</strong> The press could not reach Actio: Actio is not running or not connected.</li>
+<li><strong>A press does nothing.</strong> Switch on <strong>Verbose</strong> on the <strong>Logs</strong> page. A line <code>No listeners for the ... event with command 'x'</code> means that no trigger fits: check the command, its capitals and the ticked boxes.</li>
+<li><strong>An action does nothing.</strong> Read its lines in the log. <code>is not shown on the Stream Deck now</code> means that no key with that command is on the screen. <code>There is no button to change</code> means that a Stream Deck trigger did not start the rule: choose <strong>Buttons with a command</strong>. <code>It does not apply to a dial</code> means that a dial has no states. If the log says that the action was done and the key shows nothing new, the key has a picture of its own.</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="stream-deck-dials.html">Stream Deck dials and gauges</a></li>
+<li><a href="situations.html">Situations</a></li>
+<li><a href="icons.html">Icons for Stream Deck and Touch Portal</a></li>
+<li><a href="touch-portal.html">Touch Portal</a></li>
+<li><a href="../start/build-rules.html">Build rules</a></li>
+<li><a href="../start/variables.html">Variables</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="../speech/speech-pace.html" rel="prev">&larr; Speaking pace and filler words</a><a href="stream-deck-dials.html" rel="next">Stream Deck dials and gauges &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#install-the-plugin">Install the plugin</a></li><li><a class="l2" href="#set-it-up-in-actio">Set it up in Actio</a></li><li><a class="l2" href="#the-triggers">The triggers</a></li><li><a class="l2" href="#what-the-actions-get">What the actions get</a></li><li><a class="l2" href="#the-actions">The actions</a></li><li><a class="l2" href="#icons-on-keys">Icons on keys</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

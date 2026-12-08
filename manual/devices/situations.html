@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Situations: a deck that follows what you are doing - Actio manual</title>
+<meta name="description" content="Tell Actio what you are doing (meeting, presenting, break) so that your rules, the keys of a Stream Deck and Touch Portal can follow.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/devices/situations.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details open><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html" aria-current="page">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/devices/">Devices and lights</a></div><h1>Situations: a deck that follows what you are doing</h1><p class="lead">Tell Actio what you are doing (meeting, presenting, break) so that your rules, the keys of a Stream Deck and Touch Portal can follow.</p><p>A situation is a name for what you are doing now: <strong>Meeting</strong>, <strong>Presenting</strong>, <strong>Break</strong>, <strong>Idle</strong>, or a name of your own. The action <strong>Set the situation...</strong> stores the name in a variable, so that any rule can follow it. Another action, <strong>Apply a button set...</strong>, gives a whole set of Stream Deck keys a new text, picture and state in one go. Touch Portal can see the situation too.</p>
+<p><code>When my meeting starts -&gt; Set the situation... (Meeting)</code></p>
+<p><code>When the situation changes to Meeting -&gt; Apply a button set... (Mute, Camera)</code></p>
+<blockquote class="note">
+<p><strong>Note:</strong> Actio cannot switch your Stream Deck to another profile, and it cannot change the page of Touch Portal. What it can do is tell every rule what the situation is, re-label the keys of the profile that shows, and tell Touch Portal. This page covers that.</p>
+</blockquote>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li><strong>Set the situation...</strong> needs nothing else. It always sets the variable.</li>
+<li>A button set needs the <strong>Stream Deck</strong> source and the plugin, with the action <strong>Send Command</strong> on the keys that you want to change. See <a href="stream-deck.html">Stream Deck</a>.</li>
+<li>To tell Touch Portal, you need the <strong>Touch Portal</strong> source, started in Actio. See <a href="touch-portal.html">Touch Portal</a>.</li>
+</ul>
+<h2 id="set-the-situation">Set the situation</h2>
+<p>Add the action <strong>Set the situation...</strong> below any trigger. Its dialog has two settings:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Situation</strong></td>
+<td><code>Meeting</code>, <code>Presenting</code>, <code>Break</code>, <code>Idle</code>, or a name of your own. At most 100 characters, on one line. A variable works, such as <code>$(Parent.Content)</code>. The dialog starts with <code>Meeting</code>.</td>
+</tr>
+<tr>
+<td><strong>Tell Touch Portal</strong></td>
+<td>On (the default): also sets the Touch Portal state <code>actio_situation</code>. Nothing is sent, and nothing fails, when Touch Portal is not started in Actio.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The action does two things:</p>
+<ol>
+<li>It writes the name to the variable <code>Actio.Situation</code>. Any field of any action can read it as <code>$(Actio.Situation)</code>. The trigger <strong>When a variable value changes...</strong> starts the rules that follow the variable. Setting the name that the variable has already is no change, so no rule starts. The variable belongs to the group <code>Actio</code>, not <code>User</code>. It is not saved: after Actio restarts it is not there until the action runs again.</li>
+<li>When <strong>Tell Touch Portal</strong> is on and the Touch Portal source runs, it sets the Touch Portal state <code>actio_situation</code> to the same name. Touch Portal lists the state in the group <em>Actio</em>. When Touch Portal is started in Actio but not connected, the name is kept and sent when it connects.</li>
+</ol>
+<p>The log says <code>The situation is now 'Meeting'</code> for a name that you typed in the rule. For a name that came from a variable it only says how long it is, because that text can come from somebody else.</p>
+<h2 id="follow-the-situation-in-a-rule">Follow the situation in a rule</h2>
+<p>Under the source <strong>Variables</strong>, add the trigger <strong>When a variable value changes...</strong> with the variable <code>Actio.Situation</code>. <a href="../start/variables.html">Variables</a> explains the trigger. You have two ways to follow the situation:</p>
+<ul>
+<li><strong>One trigger for each situation.</strong> Switch on <strong>Only when the value matches</strong>, choose <strong>Is exactly case insensitive</strong> and write <code>Presenting</code> as the <strong>Text to match</strong>. Put the actions for that situation below the trigger.</li>
+<li><strong>One trigger for all.</strong> Below it add <strong>Switch statement...</strong> with the expression <code>$(Actio.Situation)</code>. Add a <strong>Case statement...</strong> for each situation, with the text to match, and put the actions below each case.</li>
+</ul>
+<h2 id="apply-a-button-set">Apply a button set</h2>
+<p><strong>Apply a button set...</strong> changes several keys in one go, so that a rule on the situation can re-label a whole row. The dialog has two settings:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What it does</strong></td>
+<td><strong>Apply the buttons</strong> gives the buttons that the lines name their text, their picture and their state. <strong>Restore the buttons</strong> takes back what the lines set.</td>
+</tr>
+<tr>
+<td><strong>Buttons</strong></td>
+<td>One button on each line. Parts are written between bars: `command</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code>record  | Recording | C:\Pictures\rec.png | on
+mute    | Muted     |                     | off
+light
+# a line that starts with a number sign is left out
+</code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>command</strong></td>
+<td>The command of the key, as typed in <strong>Send Command</strong> in the Stream Deck app. Case matters. Every key with that command changes.</td>
+</tr>
+<tr>
+<td><strong>text</strong></td>
+<td>The new text of the key.</td>
+</tr>
+<tr>
+<td><strong>picture file</strong></td>
+<td>A png, jpg, svg or webp file, with the same rules as <strong>Change the picture of a button.</strong></td>
+</tr>
+<tr>
+<td><strong>state</strong></td>
+<td><code>on</code> or <code>off</code>. <code>true</code>, <code>yes</code> and <code>1</code> also mean on, and <code>false</code>, <code>no</code> and <code>0</code> mean off.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A part that is empty or missing is left as it is. <code>-</code> and <code>keep</code> also leave the state. Every part can hold variables, such as <code>$(Actio.Situation)</code>. What a variable brings cannot add lines. A set has at most 64 lines of at most 1000 characters. A dial gets its text. It has no state, so a state is skipped for a dial.</p>
+<p>A key that is not on the screen now, because another profile or folder shows, is no failure: the log says so with the number of the line. A line that cannot be done, such as a picture file that is not there or a state that is not on or off, fails the action at the end, after the other lines were done. The log names the line, never what it said.</p>
+<p><strong>Restore the button set...</strong> is the same action in the mode <strong>Restore the buttons</strong>. It takes the same text and puts back what the lines change: the text and the picture of the Stream Deck app for a line that sets them, and the first state (off) for a line that sets a state. Write the set once and paste it into both actions.</p>
+<p>The action sends one message to the plugin for every part of every key. A set of a few dozen keys is a few dozen messages. Do not apply a set many times a second.</p>
+<h2 id="examples">Examples</h2>
+<p><strong>Keys for a talk.</strong> Under the source <strong>Variables</strong>, add the trigger <strong>When a variable value changes...</strong> for <code>Actio.Situation</code>. Below it add <strong>Switch statement...</strong> on <code>$(Actio.Situation)</code>. Add a <strong>Case statement...</strong> for <code>Presenting</code>, and below it <strong>Apply a button set...</strong> with these lines:</p>
+<pre><code>next  | Next slide | | -
+prev  | Previous   | | -
+timer | Time       | C:\Pictures\clock.png
+</code></pre>
+<p>Add a case for <code>Meeting</code> with another set, such as <code>mute | Mute | | off</code> and <code>cam | Camera | | off</code>.</p>
+<p><strong>Back to normal.</strong> A trigger such as <strong>A meeting ends...</strong> starts a rule with two actions: <strong>Restore the button set...</strong> with the lines of the meeting set, and <strong>Set the situation...</strong> with <code>Idle</code>.</p>
+<p><strong>A Touch Portal page that follows.</strong> The page changes in Touch Portal, not in Actio. In Touch Portal, on a button or an event page, add an event that reacts when a plug-in state changes. The exact words depend on your version of Touch Portal. Choose the state <em>actio_situation</em> of the group <em>Actio</em>, add a condition on its value, such as <code>Presenting</code>, and let the event go to a page with the action of Touch Portal that changes the page. Touch Portal shows a state only after the first value was sent, so run <strong>Set the situation...</strong> once.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>A key whose picture you chose in the Stream Deck app ignores the picture that a button set sets. See <a href="stream-deck.html">Stream Deck</a>.</li>
+<li>To switch a Stream Deck profile, use the Stream Deck app: the list of profiles at the top of the app, or the setting that switches a profile when a certain program is in front.</li>
+<li>The situation is only a name. Nothing happens to your PC when you set it. Your rules decide what follows.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<ul>
+<li><strong>The log says <code>The situation is empty</code>.</strong> Write a name in <strong>Situation</strong>, or check that the variable that you used has a value.</li>
+<li><strong>A rule on the situation does not start.</strong> The name is the same as before, so the variable did not change. Or <strong>Only when the value matches</strong> does not fit the name that you set.</li>
+<li><strong>A button set does nothing.</strong> The log says why. <code>There is no Stream Deck producer that is started</code> means that the <strong>Stream Deck</strong> source is off. <code>the Stream Deck plugin is not connected</code> means that the Stream Deck app or the plugin is not running. <code>Line 2: no button with that command is shown on the Stream Deck now</code> means that the key is on another profile or folder. <code>Line 3: the state is not on or off</code> means that the fourth part is not <code>on</code> or <code>off</code>.</li>
+<li><strong>The dialog says <code>Please write at least one button.</code></strong> Write a line with at least a command.</li>
+<li><strong>Touch Portal does not show the state.</strong> Check that the <strong>Touch Portal</strong> source runs, that <strong>Tell Touch Portal</strong> is on, and that the action has run once.</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="stream-deck.html">Stream Deck</a></li>
+<li><a href="stream-deck-dials.html">Stream Deck dials and gauges</a></li>
+<li><a href="touch-portal.html">Touch Portal</a></li>
+<li><a href="../start/variables.html">Variables</a></li>
+<li><a href="../actions/actions-flow.html">Conditions, switches and waiting</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="icons.html" rel="prev">&larr; Icons for Stream Deck and Touch Portal</a><a href="../teams/teams-getting-started.html" rel="next">Microsoft Teams: sign in and connect &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-the-situation">Set the situation</a></li><li><a class="l2" href="#follow-the-situation-in-a-rule">Follow the situation in a rule</a></li><li><a class="l2" href="#apply-a-button-set">Apply a button set</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

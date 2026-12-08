@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Logs page - Actio manual</title>
+<meta name="description" content="Read what Actio and your rules did: the lines of the log, search, filters, pause, details, and how to copy or save them.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/start/logs-page.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details open><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html" aria-current="page">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/start/">Start here</a></div><h1>The Logs page</h1><p class="lead">Read what Actio and your rules did: the lines of the log, search, filters, pause, details, and how to copy or save them.</p><p>The Logs page lists what Actio and your rules did: a source that started, a trigger that matched, an action that ran or failed. It is the first place to look when a rule does nothing. Open it from the navigation pane, with <code>Ctrl+4</code>, or with <strong>Open logs</strong> on Home or in the tray menu.</p>
+<h2 id="what-a-line-shows">What a line shows</h2>
+<p>A line has a coloured bar and a symbol at the left. Then comes the time (<code>12:03:07.123</code>), who wrote the line (the sender) and the severity, with the message below. Long messages wrap to three lines. A long one has a button at the right that shows all of it. Point at the time to see the date.</p>
+<p>The severity is told by the symbol and the word as well as the colour.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verbose</td>
+<td>bug</td>
+<td>Fine detail. Dimmed. Hidden until you switch it on.</td>
+</tr>
+<tr>
+<td>Information</td>
+<td>info</td>
+<td>What happened.</td>
+</tr>
+<tr>
+<td>Notification</td>
+<td>circle with a check</td>
+<td>A notice, such as a source that starts or stops.</td>
+</tr>
+<tr>
+<td>Warning</td>
+<td>triangle</td>
+<td>Something that may need your attention.</td>
+</tr>
+<tr>
+<td>Error</td>
+<td>circle with a cross</td>
+<td>Something failed.</td>
+</tr>
+<tr>
+<td>Critical</td>
+<td>filled circle with a cross</td>
+<td>A serious failure.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The line under the title counts the lines: &quot;Showing 1,204 of 8,910 entries&quot;. A line names the kind of source, trigger or action that wrote it, for example <em>Start Stop Listener</em>, and not one rule in particular. The log says <em>producer</em> for a source, <em>listener</em> for a trigger and <em>handler</em> for an action.</p>
+<h2 id="find-what-you-need">Find what you need</h2>
+<p>The toolbar sits under the title.</p>
+<ul>
+<li><strong>Search messages and senders.</strong> Type a few words. A line shows when it holds every word, in the sender or in the message, in any order. Case and accents do not matter (&quot;cafe&quot; finds &quot;Café&quot;). It is not a pattern: <code>.*</code> looks for those two characters. The list updates a moment after you stop typing. <code>Ctrl+F</code> puts the cursor in the box; <code>Esc</code> empties it.</li>
+<li><strong>Error</strong>, <strong>Warning</strong>, <strong>Information</strong> and <strong>Verbose.</strong> Each button shows or hides those lines. <strong>Error</strong> covers errors and critical lines; <strong>Information</strong> covers information and notifications. Verbose is off at the start.</li>
+<li><strong>Problems only.</strong> Shows warnings, errors and critical lines. Switch it off to get back what was on before.</li>
+<li><strong>All senders.</strong> A menu of everything that wrote to the log. Check one or more.</li>
+<li><strong>Newest first.</strong> Puts the newest line at the top. At the start the newest line is at the bottom.</li>
+<li><strong>Clear filters.</strong> Shows when your filters hide every line (&quot;No entries match&quot;). It switches every severity on, chooses every sender and empties the search.</li>
+</ul>
+<p>Actio remembers the severity buttons, the sender choice and the order for the next start. It does not remember the search text. In a window narrower than 1,400 pixels the severity buttons move to a second row.</p>
+<h2 id="read-pause-and-follow">Read, pause and follow</h2>
+<ul>
+<li>The list follows the newest line while you are at its end. Scroll away and it stops and shows <strong>Jump to latest</strong>. Press it, or scroll back, and it follows again.</li>
+<li><strong>Pause</strong> stops new lines from entering the list so that you can read. The page says &quot;47 new entries have arrived since you paused&quot; (your number) and offers <strong>Resume</strong>. No line is lost.</li>
+<li><strong>Clear</strong> removes every line from the page at once. There is no question and no undo.</li>
+</ul>
+<h2 id="the-details-of-a-line">The details of a line</h2>
+<p>Select a line to open the <strong>Details</strong> pane. It sits at the right of the list in a window wider than 1,100 pixels and below the list in a narrower one. It shows the severity, the exact time, the sender, the type of the sender and the whole message. The cross, or <code>Esc</code> in the list, closes it.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Copy message</strong></td>
+<td>Copies the message.</td>
+</tr>
+<tr>
+<td><strong>Copy line</strong></td>
+<td>Copies the whole line: <code>2030-01-15 12:03:07.123 [Error] OBS Studio: message</code>.</td>
+</tr>
+<tr>
+<td><strong>Filter to this sender</strong></td>
+<td>Shows only the lines of this sender.</td>
+</tr>
+<tr>
+<td><strong>Show rule</strong></td>
+<td>Goes to the Actions page and selects the item that wrote the line.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Show rule</strong> works only when your rules hold exactly one item of that kind, because a line names the kind and not the rule. With more than one, the button is greyed out and its tooltip says so.</p>
+<p>Select several lines (<code>Ctrl+A</code>, or <code>Shift</code> or <code>Ctrl</code> with a click) and <strong>Copy lines</strong> copies them all, one per line. <code>Ctrl+C</code> in the list does the same.</p>
+<h2 id="save-the-log">Save the log</h2>
+<p><strong>Save</strong> writes the lines that the list shows now, in the order it shows them. A file picker asks where, and whether to make a CSV or a JSON file.</p>
+<ul>
+<li><strong>CSV</strong> opens in Excel. The columns are Time, Severity, Sender, Sender type and Message. A text that starts with <code>=</code>, <code>+</code>, <code>-</code> or <code>@</code> gets an apostrophe in front, so that a spreadsheet does not run it as a formula.</li>
+<li><strong>JSON</strong> holds one entry per line, with the fields time, severity, sender, senderType and message.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Ctrl+F</code></td>
+<td>Puts the cursor in the search box (on this page).</td>
+</tr>
+<tr>
+<td><code>Esc</code> in the search box</td>
+<td>Empties it. A second <code>Esc</code> moves to the list.</td>
+</tr>
+<tr>
+<td><code>Ctrl+C</code> in the list</td>
+<td>Copies the selected lines.</td>
+</tr>
+<tr>
+<td><code>Ctrl+A</code>, <code>Shift</code> or <code>Ctrl</code> with a click, arrow keys</td>
+<td>Select lines.</td>
+</tr>
+<tr>
+<td><code>Enter</code> on a line</td>
+<td>Selects it, so that the details open.</td>
+</tr>
+<tr>
+<td><code>Right</code> on a line</td>
+<td>Moves to the button of a long message. <code>Enter</code> or <code>Space</code> there shows all of it, or three lines again.</td>
+</tr>
+<tr>
+<td><code>Left</code> on that button</td>
+<td>Back to the line.</td>
+</tr>
+<tr>
+<td><code>Esc</code> in the list</td>
+<td>Closes the details.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>The page keeps the newest 10,000 lines. Older lines are dropped, and the page says how many.</li>
+<li>The log lives in memory. It is empty again after you close Actio.</li>
+<li>Your changes on the Actions page write lines too, such as &quot;The last change was undone.&quot;</li>
+<li>The page is not the logs folder. The <strong>Open</strong> button next to <strong>Logs folder</strong> in <strong>Settings</strong>, <strong>About</strong> opens a folder with crash logs and Teams logs.</li>
+<li><strong>Home</strong> shows the five newest warnings and errors under <strong>Recent problems</strong>.</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="window-tour.html">A tour of the Actio window</a></li>
+<li><a href="getting-started.html">Get started</a>: find the lines of your first rule.</li>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="window-tour.html" rel="prev">&larr; A tour of the Actio window</a><a href="build-rules.html" rel="next">Build and edit rules &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-a-line-shows">What a line shows</a></li><li><a class="l2" href="#find-what-you-need">Find what you need</a></li><li><a class="l2" href="#read-pause-and-follow">Read, pause and follow</a></li><li><a class="l2" href="#the-details-of-a-line">The details of a line</a></li><li><a class="l2" href="#save-the-log">Save the log</a></li><li><a class="l2" href="#keys">Keys</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notifications, text and messages - Actio manual</title>
+<meta name="description" content="Show a notification on your screen, copy text or files to the clipboard, and make QR code and achievement pictures: settings, limits and examples.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/actions/actions-messages.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details open><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html" aria-current="page">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/actions/">Actions: what a rule does</a></div><h1>Notifications, text and messages</h1><p class="lead">Show a notification on your screen, copy text or files to the clipboard, and make QR code and achievement pictures: settings, limits and examples.</p><p>Four actions put something in front of people or in their hands. <strong>Show a notification on a screen.</strong> shows a banner on your screen. <strong>Copy something to the clipboard.</strong> puts text, a link, a picture or files on the clipboard. <strong>Create a QR Code.</strong> and <strong>Create an achievement.</strong> make a picture file. All four are in the <strong>Actions</strong> group of the Add palette.</p>
+<pre><code>When a new file lands in my Pictures folder -&gt; Show a notification on a screen
+</code></pre>
+<p>Chat messages are in <a href="../teams/teams-getting-started.html">Microsoft Teams</a>, and messages on a stream are on <a href="../presenting/overlay.html">The overlay</a>.</p>
+<h2 id="show-a-notification-on-a-screen">Show a notification on a screen.</h2>
+<p>The action shows a banner window, in the size and at the place you choose. It stays on top of other windows, does not take the focus and has no button in the taskbar.</p>
+<h3 id="set-it-up">Set it up</h3>
+<ol>
+<li>Select the trigger, press <strong>Add</strong>, type <code>notification</code> and press <code>Enter</code>.</li>
+<li>Type the <strong>Text</strong>, choose how long it stays, and set its look and place.</li>
+<li>Press <strong>Test</strong> to see it. The dialog stays open.</li>
+<li>Press <strong>Save</strong>.</li>
+</ol>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Text</strong></td>
+<td>What the notification says. Variables can be used. A new action starts with &quot;Enter your notification text here.&quot;</td>
+</tr>
+<tr>
+<td><strong>Render as HTML</strong></td>
+<td>Off by default. On: the text is HTML (formatting, pictures and so on) and is shown as a small web page instead of as plain text. The preview in the dialog cannot show HTML, so use <strong>Test</strong>.</td>
+</tr>
+<tr>
+<td><strong>Duration (milliseconds)</strong></td>
+<td>How long it stays, from 0 to 60,000. 0 keeps it on the screen until you click it. An empty box means 2,500.</td>
+</tr>
+<tr>
+<td><strong>Font</strong></td>
+<td><strong>Choose font...</strong> opens the Windows font window: the font, its size and style, and the color of the text. A new action uses Segoe UI 14 in black.</td>
+</tr>
+<tr>
+<td><strong>Alignment</strong></td>
+<td>Where the text sits in the notification, from <strong>Top left</strong> to <strong>Bottom right</strong>. A new action uses <strong>Middle center</strong>.</td>
+</tr>
+<tr>
+<td><strong>Background color</strong></td>
+<td><strong>Choose color...</strong> opens a color picker. A new action uses white.</td>
+</tr>
+<tr>
+<td><strong>Size and location</strong></td>
+<td>Shows the width, the height and the place of the top left corner, for example <code>W:900 H:155, X:0 Y:0</code>. <strong>Set...</strong> opens a window that says &quot;Locate the screen and resize it to your likings. Click on it to close it.&quot; Move it, also to another screen, and resize it, then click it. The small button next to <strong>Set...</strong> goes back to the default: 900 by 155 pixels at X 0, Y 0.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Test</strong> shows the notification as it is now. It shows the text as you typed it, so variables are not filled in.</p>
+<h3 id="what-happens-when-the-rule-runs">What happens when the rule runs</h3>
+<ul>
+<li>Actio fills in the variables and shows the text.</li>
+<li>The notification closes when the duration is over, or when you click it.</li>
+<li><strong>At most 25</strong> notifications can be on the screen at once. An extra one is not shown, and the action fails.</li>
+<li>In plain text mode, a text that does not fit is cut off with an ellipsis. Make the notification larger or the text shorter.</li>
+<li>A <strong>When a window event occurs...</strong> trigger does not react to these notifications, so a rule for &quot;a window opens&quot; can show a notification without starting itself.</li>
+<li><strong>Render as HTML</strong> needs the Microsoft Edge WebView2 Runtime. Without it, Actio shows the plain text. The first HTML notification can take a moment to appear.</li>
+<li>With <strong>Render as HTML</strong> on, variables go into the text as they are. HTML in a chat message would be shown as HTML, so leave the switch off when the text comes from other people.</li>
+</ul>
+<h3 id="examples">Examples</h3>
+<pre><code>When a file appears in C:\Pictures -&gt; Show a notification on a screen
+Text: New picture: $(Parent.FileWatcherFileName)
+Duration: 5000
+</code></pre>
+<pre><code>When I press Ctrl+Alt+B -&gt; Show a notification on a screen
+Text: Break time
+Duration: 0 (it stays until you click it)
+Background color: red
+</code></pre>
+<pre><code>Text: &lt;b&gt;Live in 5 minutes&lt;/b&gt;&lt;br&gt;Check your sound
+Render as HTML: On
+</code></pre>
+<h2 id="copy-something-to-the-clipboard">Copy something to the clipboard.</h2>
+<p>The action puts text, a link, a picture or files on the clipboard, so that you can paste them. Select the trigger, press <strong>Add</strong>, type <code>clipboard</code> and press <code>Enter</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Data</strong></td>
+<td>What to copy. Variables can be used. Actio asks &quot;Provide some text, a link or a file name.&quot; when the box is empty.</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>How the data is put on the clipboard. A new action uses <strong>Text</strong>.</td>
+</tr>
+<tr>
+<td><strong>Keep in the clipboard history</strong></td>
+<td>Off by default. Off keeps what a rule copies, such as chat text, out of the clipboard history (<code>Win+V</code>). Windows has to allow the history too.</td>
+</tr>
+<tr>
+<td><strong>Sync to my other devices</strong></td>
+<td>Off by default. Off keeps what a rule copies off your other devices. Windows has to allow it too.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Format</th>
+<th>What goes in <strong>Data</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Text</strong></td>
+<td>Any text.</td>
+</tr>
+<tr>
+<td><strong>HTML format</strong></td>
+<td>A piece of HTML. Programs that read it paste formatted text.</td>
+</tr>
+<tr>
+<td><strong>RTF</strong></td>
+<td>Rich text.</td>
+</tr>
+<tr>
+<td><strong>URI</strong>, <strong>Web link</strong>, <strong>Application link</strong></td>
+<td>A full address, such as <code>https://example.com</code>.</td>
+</tr>
+<tr>
+<td><strong>Bitmap</strong></td>
+<td>The path of a picture file on this PC, or an address that starts with <code>http://</code> or <code>https://</code>. A picture at a web address is fetched when somebody pastes it, not when the rule runs.</td>
+</tr>
+<tr>
+<td><strong>Storage items</strong></td>
+<td>The paths of files or folders, separated by semicolons or line breaks. They paste as if you had copied them in File Explorer.</td>
+</tr>
+</tbody>
+</table></div>
+<p>For <strong>Bitmap</strong> (a file) and <strong>Storage items</strong>, event data cannot choose a whole file. It can only fill in a part of a name, such as <code>C:\Shared\$(Parent.Content).txt</code>. The exceptions are the names that the Files trigger adds (<code>$(Parent.FileWatcherFileFullName)</code>) and the pictures that <strong>Create a QR Code.</strong> and <strong>Create an achievement.</strong> make. They hold the full path.</p>
+<pre><code>When I press Ctrl+Alt+L -&gt; Copy something to the clipboard
+Data: https://example.com/my-talk
+Format: Text
+</code></pre>
+<p>To use the text you copy as a variable, see <a href="actions-files-and-clipboard.html">Files, screenshots and the clipboard</a>.</p>
+<h2 id="create-a-qr-code">Create a QR Code.</h2>
+<p>The action draws a QR code and saves it as a picture. Select the trigger, press <strong>Add</strong>, type <code>qr</code> and press <code>Enter</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Text</strong></td>
+<td>The text or link that the QR code holds. Variables can be used. A new action uses <code>$(Parent.Content)</code>.</td>
+</tr>
+<tr>
+<td><strong>Folder</strong></td>
+<td>Where the picture is saved. The folder has to exist. <strong>Select folder...</strong> picks one. A new action uses the temporary folder of Windows.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The picture is a PNG named <code>QRCode</code> and a long number. Every run makes a new file, and Actio never deletes the old ones.</li>
+<li>The text can be up to 2,900 bytes. A longer text is a failure.</li>
+<li>The actions below <strong>Create a QR Code.</strong> start after the picture is saved. They get <code>$(Parent.QRCodeContent1)</code>, the text, and <code>$(Parent.QRCodeFileName1)</code>, the full path of the picture.</li>
+</ul>
+<p>Show the audience pad to phones: while the Web Endpoints source runs, <code>$(WebEndpoint.PadUrl)</code> holds the address that phones open. Make a code from it and show the picture with the overlay or on a screen. See <a href="../presenting/audience-pad.html">Audience pad</a>.</p>
+<pre><code>When I press Ctrl+Alt+Q -&gt; Create a QR Code
+Text: https://example.com/slides
+Folder: C:\QR
+  Copy something to the clipboard
+  Data: $(Parent.QRCodeFileName1)    Format: Bitmap
+</code></pre>
+<p>You can now paste the picture into a chat.</p>
+<h2 id="create-an-achievement">Create an achievement.</h2>
+<p>The action draws an achievement badge and saves it as a picture. Select the trigger, press <strong>Add</strong>, type <code>achievement</code> and press <code>Enter</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ad-hoc achievement</strong></td>
+<td>Off by default. On: Actio asks for the details each time the action runs, in a window of its own, and the settings below are not used.</td>
+</tr>
+<tr>
+<td><strong>Points</strong></td>
+<td>A whole number, or a variable that gives one.</td>
+</tr>
+<tr>
+<td><strong>Name</strong></td>
+<td>Shown on the picture, after the points.</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>Shown under the name.</td>
+</tr>
+<tr>
+<td><strong>File or folder name</strong></td>
+<td>Select a folder, or type a file name. A folder gets <code>Achievement_</code> and a number.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The badge is a PNG, 200 pixels high: a round trophy at the left and a green bar with the points and the name, such as <code>100 - First stream</code>, and the description under it. The name and the description are cut at 150 characters.</li>
+<li>With a file name, the same file is replaced every time. Actio writes the picture in one step, so a program that reads it, such as OBS Studio, never sees half a picture.</li>
+<li>The actions below it start after the picture is saved. They get <code>$(Parent.AchievementFileName1)</code>, the full path.</li>
+<li>In an ad-hoc achievement, closing the window without an answer creates nothing. At most 5 windows of this kind, polls and wheels included, are open at the same time.</li>
+</ul>
+<pre><code>When I press Ctrl+Alt+A -&gt; Create an achievement
+Points: 100    Name: First stream
+Description: Went live for the first time
+File: C:\Achievements\latest.png
+</code></pre>
+<p>In OBS Studio, show <code>C:\Achievements\latest.png</code> as an image. It changes each time the rule runs.</p>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Message on the Logs page</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;The notification could not be shown: There are already 25 notifications on the screen.&quot;</td>
+<td>Click some away, or give them a duration.</td>
+</tr>
+<tr>
+<td>&quot;The notification could not show its HTML, so it shows the plain text instead: ...&quot;</td>
+<td>The part of Windows that shows web pages could not start. Check that the Microsoft Edge WebView2 Runtime is installed. <strong>Test</strong> shows the same text.</td>
+</tr>
+<tr>
+<td>&quot;Could not copy data to clipboard: ...&quot;</td>
+<td>Another program holds the clipboard, for example a clipboard manager. Actio tries three times. Run the action again.</td>
+</tr>
+<tr>
+<td>&quot;Failed to create data package of type ... with data ...&quot;</td>
+<td>The data does not fit the format. A link needs a full address, a picture a file or an <code>http</code> address, and <strong>Storage items</strong> at least one path.</td>
+</tr>
+<tr>
+<td>&quot;The text ... is empty once its variables are expanded, so no QR code was made.&quot;</td>
+<td>The variable in <strong>Text</strong> has no value at that moment.</td>
+</tr>
+<tr>
+<td>&quot;The folder ... does not exist.&quot;</td>
+<td>Make the folder, or choose another.</td>
+</tr>
+<tr>
+<td>&quot;Could not create the QR code: The content is longer than 2900 bytes ...&quot;</td>
+<td>Shorten the text.</td>
+</tr>
+<tr>
+<td>&quot;The points are not a whole number: ...&quot;</td>
+<td><strong>Points</strong> must be a whole number after the variables are filled in.</td>
+</tr>
+<tr>
+<td>&quot;Could not create Achievement: there is no file or folder name.&quot;</td>
+<td>Fill in <strong>File or folder name</strong>.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="actions-overview.html">Actions: what a rule does</a></li>
+<li><a href="actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li>
+<li><a href="../start/variables.html">Variables</a></li>
+<li><a href="../presenting/overlay.html">The overlay</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="actions-flow.html" rel="prev">&larr; Conditions, switches and waiting</a><a href="actions-programs-and-keys.html" rel="next">Start programs and send keystrokes &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#show-a-notification-on-a-screen">Show a notification on a screen.</a></li><li><a class="l3" href="#set-it-up">Set it up</a></li><li><a class="l3" href="#settings">Settings</a></li><li><a class="l3" href="#what-happens-when-the-rule-runs">What happens when the rule runs</a></li><li><a class="l3" href="#examples">Examples</a></li><li><a class="l2" href="#copy-something-to-the-clipboard">Copy something to the clipboard.</a></li><li><a class="l2" href="#create-a-qr-code">Create a QR Code.</a></li><li><a class="l2" href="#create-an-achievement">Create an achievement.</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

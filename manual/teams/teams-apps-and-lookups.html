@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teams apps, people and lookups - Actio manual</title>
+<meta name="description" content="React to app and tab changes in Teams, add or remove an app in a chat, look up a person, and read your recent reactions and pinned apps.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/teams/teams-apps-and-lookups.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details open><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html" aria-current="page">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/teams/">Microsoft Teams</a></div><h1>Teams apps, people and lookups</h1><p class="lead">React to app and tab changes in Teams, add or remove an app in a chat, look up a person, and read your recent reactions and pinned apps.</p><p>This page covers the part of Teams that is about apps and people. A trigger tells you when an app, a tab or a connector changes. Three actions look something up in Teams, or change the apps of a chat, and hand the answer to the actions below them. Two variables hold lists of your own Teams.</p>
+<p><code>When an app or a tab changes -&gt; Show a notification on a screen</code></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Entry</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>When an app or a tab changes</strong></td>
+<td>Runs when an app is added, removed or updated, or a tab or connector of a channel changes.</td>
+</tr>
+<tr>
+<td><strong>Read the apps of a chat</strong></td>
+<td>Tells which apps a chat has, and whether it has one that you name.</td>
+</tr>
+<tr>
+<td><strong>Add or remove an app in a chat</strong></td>
+<td>Adds an app to a chat, or takes one out.</td>
+</tr>
+<tr>
+<td><strong>Look up a person in Teams</strong></td>
+<td>Reads the name and organization of a person from an ID or a mail address.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Read a setting of a meeting</strong> is another lookup. It is on <a href="teams-meeting-actions.html">Teams meeting actions</a>.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>The Teams source, signed in and <strong>Running</strong>. See <a href="teams-getting-started.html">Microsoft Teams: sign in and connect</a>.</li>
+<li>For the actions, the ID of a chat or a meeting, and for an app its ID.</li>
+<li>Teams can refuse these actions. When Teams does not give Actio the permission that an action needs, the log says so and nothing is sent. Try each action once in a test rule before you rely on it.</li>
+</ul>
+<h2 id="set-it-up">Set it up</h2>
+<ol>
+<li>Select the <strong>Teams</strong> row for the trigger, or a trigger for an action, and press <code>Insert</code>.</li>
+<li>Type a few letters, such as <code>apps</code> or <code>look up a person</code>, and press <code>Enter</code>.</li>
+<li>Fill in the dialog and choose <strong>Save</strong>.</li>
+</ol>
+<h2 id="when-an-app-or-a-tab-changes">When an app or a tab changes</h2>
+<p><strong>Meeting or chat ID</strong> (section <strong>Applies to</strong>) limits the trigger to one chat or channel. Empty, the box says <strong>Any meeting or chat</strong>. A change of the apps of your account is not in one chat, so only a trigger with an empty box runs for <strong>The apps of my account change</strong>.</p>
+<p><strong>Runs when</strong> has twelve choices in three groups. For a new trigger <strong>An app is added</strong> and <strong>An app is removed</strong> are ticked. Pick at least one.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Apps</strong></td>
+<td><strong>An app is added</strong>, <strong>An app is removed</strong>, <strong>An app is updated</strong>, <strong>The apps of my account change</strong>, <strong>Another change of an app</strong></td>
+</tr>
+<tr>
+<td><strong>Tabs</strong></td>
+<td><strong>A tab is added</strong>, <strong>A tab is removed</strong>, <strong>A tab is renamed</strong>, <strong>The tabs of a chat change</strong></td>
+</tr>
+<tr>
+<td><strong>Connectors</strong></td>
+<td><strong>A connector is added</strong>, <strong>A connector is removed</strong>, <strong>A connector is renamed</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The dialog marks <strong>An app is updated</strong> and every choice about tabs (except <strong>The tabs of a chat change</strong>) and connectors as <strong>Not verified</strong>: try the rule in a test chat first. Only a channel lists its tabs and connectors, so for a chat <strong>The tabs of a chat change</strong> is the only tab event, and it cannot say which tab.</p>
+<ul>
+<li>One change is one event. Teams says an app change twice: in a message in the chat, and a moment later in a separate signal to Actio. Actio remembers the chat, the app and the kind for ten seconds and tells the change once.</li>
+<li>For a change that arrives as a separate signal (the source <code>Push</code> below), Actio reads the word that comes with it. When the word does not say what happened, the event is <strong>Another change of an app</strong>.</li>
+<li>The first list of tabs that Actio sees for a channel is only remembered. A tab that is missing from an update is not counted as removed: only a tab that Teams writes empty is.</li>
+<li>Nothing is remembered or read while no trigger of this kind exists. At most 200 chats are remembered.</li>
+</ul>
+<p>What the actions get:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TeamsAppEvent</code></td>
+<td><code>Installed</code>, <code>Removed</code>, <code>Updated</code>, <code>ChangedForMe</code>, <code>Other</code>, <code>TabAdded</code>, <code>TabRemoved</code>, <code>TabRenamed</code>, <code>TabsChanged</code>, <code>ConnectorAdded</code>, <code>ConnectorRemoved</code> or <code>ConnectorRenamed</code>.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeKind</code></td>
+<td><code>App</code>, <code>Tab</code> or <code>Connector</code>.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeId</code></td>
+<td>The ID of the app (a GUID, a long ID with dashes), or for a tab or a connector the key that Teams gives it.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeName</code></td>
+<td>The name of the app, tab or connector. Text that somebody else chose: line breaks become a space and it is cut at 100 characters. Empty for the source <code>Push</code> and for <code>TabsChanged</code>.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeDefinition</code></td>
+<td>For a tab, what Teams made it from. For a connector, its type. Empty for an app.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeInitiatorId</code></td>
+<td>The Teams ID of the person who added, removed or updated the app, when the chat says it.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeScope</code></td>
+<td><code>Chat</code>, or <code>Me</code> for a change of the apps of your account.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeSource</code></td>
+<td>Where Actio saw it: <code>Message</code> (the message in the chat), <code>Push</code> (a separate signal from Teams) or <code>Thread</code> (the properties of a channel).</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeWord</code></td>
+<td>For <code>Push</code>, the word that Teams says it with. Empty for the others.</td>
+</tr>
+<tr>
+<td><code>TeamsAppChangeTime</code></td>
+<td>When it happened, in UTC.</td>
+</tr>
+<tr>
+<td><code>TeamsMeetingId</code>, <code>TeamsMeetingName</code></td>
+<td>The chat or channel and its topic. <code>TeamsMeetingId</code> is empty for <code>ChangedForMe</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The system message of an app also still runs <strong>When a chat message is received</strong>, with <strong>Kind of message</strong> <strong>Add custom app</strong> or <strong>Delete custom app</strong>. The two triggers are independent.</p>
+<h2 id="how-the-three-actions-work">How the three actions work</h2>
+<p>The actions below one of these run after it, and only when it worked. They read the answer as <code>$(Parent.Name)</code>. An answer that finds nothing is an answer, not a failure: the values say so (<code>False</code> or empty) and the actions below still run. A failure is one line in the log, and the actions below do not run. <strong>Variable for ...</strong> keeps the main value in a variable of yours. It is the same as for the actions on <a href="teams-chat-lookups.html">Reading a Teams chat</a>. Teams' own texts are only data, never expanded again.</p>
+<h2 id="read-the-apps-of-a-chat">Read the apps of a chat</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Meeting or chat ID</strong></td>
+<td>The meeting or chat to read the apps of. Actio does not have to have joined the meeting.</td>
+</tr>
+<tr>
+<td><strong>App ID</strong></td>
+<td>The ID that Teams uses for the app to look for. Empty only counts the apps.</td>
+</tr>
+<tr>
+<td><strong>Variable for the number of apps</strong></td>
+<td>Optional. Also keeps the number of apps in a variable of yours. Letters and digits only.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.TeamsChatAppCount)</code></td>
+<td>The number of apps that the chat has.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsChatAppIds)</code></td>
+<td>Their IDs, separated by commas (the first 100).</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsChatHasApp)</code></td>
+<td><code>True</code> or <code>False</code> for the app in <strong>App ID</strong>. Empty when no app is named.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsChatAppState)</code></td>
+<td>The word that Teams gives the app in this chat, for example <code>Installed</code> or <code>InstalledAndPermanent</code>. Empty when the chat does not have it.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A chat lists many apps, and many have the state <code>InstalledAndPermanent</code>: they look like the apps that every chat has, so <code>TeamsChatHasApp</code> can be <code>True</code> for an app that you did not add. To find the ID of an app, run this action in a chat that has it and read <code>TeamsChatAppIds</code>. If Teams does not list the chat in its answer, the action fails: that is not the same as a chat without apps.</p>
+<h2 id="add-or-remove-an-app-in-a-chat">Add or remove an app in a chat</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Meeting or chat ID</strong></td>
+<td>The meeting or chat to act in.</td>
+</tr>
+<tr>
+<td><strong>App ID</strong></td>
+<td>The ID that Teams uses for the app, usually a GUID (a long ID with dashes). You type it.</td>
+</tr>
+<tr>
+<td><strong>What to do</strong></td>
+<td><strong>Add the app to the chat</strong> or <strong>Remove the app from the chat</strong>. Nothing is sent when the chat is as you want it. Teams probably refuses to take out an app that it lists as permanent.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The action reads the apps of the chat first, so it sends nothing that would change nothing.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Add, and the chat has the app</td>
+<td>Nothing is sent: &quot;The app is already in this chat. Nothing was sent.&quot;</td>
+</tr>
+<tr>
+<td>Add, and the chat does not have it</td>
+<td>The app is added: &quot;Added the app to the chat.&quot;</td>
+</tr>
+<tr>
+<td>Remove, and the chat has it</td>
+<td>The app is taken out: &quot;Took the app out of the chat.&quot; If the chat lists it more than once, nothing is removed.</td>
+</tr>
+<tr>
+<td>Remove, and the chat does not have it</td>
+<td>Nothing is sent: &quot;This chat does not have that app. Nothing was removed.&quot;</td>
+</tr>
+</tbody>
+</table></div>
+<p>Take the ID of an app that you added yourself. If Teams accepts the removal of a permanent app, the app leaves the chat.</p>
+<h2 id="look-up-a-person-in-teams">Look up a person in Teams</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Person</strong></td>
+<td>A Teams ID, an object ID or a mail address. Variables are allowed, for example <code>$(Parent.TeamsChatMemberId)</code> or <code>$(Parent.TeamsParticipantId)</code>. Required.</td>
+</tr>
+<tr>
+<td><strong>Variable for the name</strong></td>
+<td>Optional. Also keeps the name of the person in a variable of yours. Letters and digits only.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.TeamsPersonFound)</code></td>
+<td><code>True</code> when Teams knows the person, <code>False</code> when it does not.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsPersonDisplayName)</code></td>
+<td>The name that Teams shows.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsPersonMri)</code></td>
+<td>The Teams ID of the person.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsPersonObjectId)</code></td>
+<td>The object ID in Entra ID.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsPersonTenantId)</code>, <code>$(Parent.TeamsPersonTenantName)</code></td>
+<td>The ID and the name of the organization of the person, when Teams says. Empty for a person of your own organization.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsPersonEmail)</code>, <code>$(Parent.TeamsPersonUserPrincipalName)</code></td>
+<td>The mail address and the user principal name.</td>
+</tr>
+<tr>
+<td><code>$(Parent.TeamsPersonIsFederated)</code></td>
+<td><code>True</code> when the person is from another organization that is federated with yours.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A Teams ID or an object ID is the safest choice. Try a mail address in a test rule first. If Teams does not know the person, <code>TeamsPersonFound</code> is <code>False</code> and the log says &quot;Teams does not know a person like that.&quot;</p>
+<h2 id="variables-of-your-own-teams">Variables of your own Teams</h2>
+<p>Two variables of the group <code>Teams</code> hold lists of your own Teams. There is no trigger and no dialog: read them like any variable.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Teams.RecentReactions)</code></td>
+<td>The reactions that you used last, as Teams writes them (<code>like</code>, <code>heart</code>), separated by commas. At most 100. They come in the order that Teams sends, which should put the one you used last first.</td>
+</tr>
+<tr>
+<td><code>$(Teams.PinnedApps)</code></td>
+<td>The names of the apps pinned to the app bar of Teams, in the order of the bar, separated by commas. At most 100.</td>
+</tr>
+</tbody>
+</table></div>
+<p>They are empty until Teams tells Actio, and they are not saved: after a restart they are empty again. They are also emptied when the Teams source stops. You can use them for a page of Stream Deck keys with the reactions you use most. See <a href="../devices/stream-deck.html">Stream Deck</a>.</p>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><strong>Who joined?</strong> Trigger <strong>When the members of a chat change</strong> with <strong>A member joins</strong>. Action <strong>Look up a person in Teams</strong> with <strong>Person</strong> <code>$(Parent.TeamsChatMemberId)</code>. Below it <strong>Show a notification on a screen</strong> with the text <code>$(Parent.TeamsPersonDisplayName) joined</code>. The members trigger gives only IDs, so the lookup gives the name.</li>
+<li><strong>A new app in a chat.</strong> Trigger <strong>When an app or a tab changes</strong> with <strong>An app is added</strong>. Action <strong>Show a notification on a screen</strong> with the text <code>$(Parent.TeamsAppChangeName) was added</code>.</li>
+<li><strong>Add an app to my meeting from a key.</strong> Trigger <strong>When I press the keys</strong>. Action <strong>Add or remove an app in a chat</strong> with <strong>Meeting or chat ID</strong> <code>$(Teams.ActiveMeetingId)</code>, the <strong>App ID</strong> of the app and <strong>Add the app to the chat</strong>.</li>
+</ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>Some events carry only an ID and never a name. A <code>...Name</code> variable can be empty while the ID is known. <strong>Look up a person in Teams</strong> turns an ID into a name.</li>
+<li><code>TeamsPersonIsFederated</code> is <code>True</code> only for a person from another organization that is federated with yours.</li>
+<li>No name of a person is read by the apps trigger. The name of an app, a tab or a connector is text that somebody else chose.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>The log says</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>No running Teams client found.</code></td>
+<td>The Teams source is not running.</td>
+</tr>
+<tr>
+<td><code>Teams did not give the answer: ... Nothing was read.</code></td>
+<td>A read was refused. The text after the colon is the reason: &quot;Actio could not reach Teams&quot;, &quot;Teams says you are not allowed to do this (status 403)&quot;, &quot;Teams has not given Actio the permission that this needs&quot; or &quot;Teams cannot find what was asked for (status 404)&quot;.</td>
+</tr>
+<tr>
+<td><code>Teams did not do it: ... Nothing else was sent.</code></td>
+<td>Adding or removing an app was refused. The reasons are the same.</td>
+</tr>
+<tr>
+<td><code>No person given. Nothing was read.</code></td>
+<td><strong>Person</strong> is empty, or a variable came out empty.</td>
+</tr>
+<tr>
+<td><code>The person is not a Teams ID, an object ID or a mail address. Nothing was read.</code></td>
+<td>A name or a chat ID is not an ID of a person.</td>
+</tr>
+<tr>
+<td><code>No meeting or chat ID given.</code>, <code>The meeting or chat ID is not valid.</code>, <code>The app ID is not valid.</code> Each ends with &quot;Nothing was sent.&quot; or &quot;Nothing was read.&quot;</td>
+<td>A box is empty, or holds something that is not an ID (an ID can have letters, digits and <code>. _ - : @</code>, and an app ID not <code>:</code> or <code>@</code>).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="teams-chat-lookups.html">Reading a Teams chat</a></li>
+<li><a href="teams-chat-triggers.html">Teams chat triggers</a></li>
+<li><a href="teams-chat-variables.html">The data of a Teams chat event</a></li>
+<li><a href="teams-meeting-actions.html">Teams meeting actions</a>: <strong>Read a setting of a meeting</strong> and <strong>Change a setting of a meeting</strong></li>
+<li><a href="../start/variables.html">Variables</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="teams-chat-variables.html" rel="prev">&larr; The data of a Teams chat event</a><a href="teams-meetings.html" rel="next">Teams meetings: triggers and meeting data &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-it-up">Set it up</a></li><li><a class="l2" href="#when-an-app-or-a-tab-changes">When an app or a tab changes</a></li><li><a class="l2" href="#how-the-three-actions-work">How the three actions work</a></li><li><a class="l2" href="#read-the-apps-of-a-chat">Read the apps of a chat</a></li><li><a class="l2" href="#add-or-remove-an-app-in-a-chat">Add or remove an app in a chat</a></li><li><a class="l2" href="#look-up-a-person-in-teams">Look up a person in Teams</a></li><li><a class="l2" href="#variables-of-your-own-teams">Variables of your own Teams</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

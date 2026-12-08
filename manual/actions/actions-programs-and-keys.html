@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start programs and send keystrokes - Actio manual</title>
+<meta name="description" content="Start a program or open a file, and send keystrokes, alone or in a timed sequence, to a window. Settings, safety notes and what to do when nothing happens.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/actions/actions-programs-and-keys.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details open><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html" aria-current="page">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/actions/">Actions: what a rule does</a></div><h1>Start programs and send keystrokes</h1><p class="lead">Start a program or open a file, and send keystrokes, alone or in a timed sequence, to a window. Settings, safety notes and what to do when nothing happens.</p><p>Three actions start things on your PC and press keys for you. <strong>Start a process.</strong> starts a program or opens a file. <strong>Send keystrokes to a process.</strong> types keys into a window. <strong>Send a sequence of keystrokes with delays.</strong> types several steps of keys, with a pause after each step. All three are in the <strong>Actions</strong> group of the Add palette.</p>
+<pre><code>When I press Ctrl+Alt+N -&gt; Start a process: notepad.exe (Window style: Normal)
+</code></pre>
+<h2 id="before-you-use-them">Before you use them</h2>
+<blockquote class="warning">
+<p><strong>Warning:</strong> These actions act as you. A program that Actio starts runs with your account and your rights, as if you had started it yourself. Keys that Actio sends are typed as if you pressed them. A wrong key in the wrong window can close, delete or send things.</p>
+</blockquote>
+<ul>
+<li>Try a new rule on something harmless first.</li>
+<li>A rules file from another person can contain these actions. <strong>Import</strong> replaces your rules, and everything in the file that is switched on is live at once. Read a rule before you switch it on.</li>
+<li>If you let an AI assistant change your rules, an item of this kind is saved switched off until you also turn on <strong>Let AI agents switch on items that run code</strong> in Settings. See <a href="../start/ai-assistants.html">AI assistants</a>.</li>
+<li>Text from outside, such as a chat message, must not decide what runs. <strong>Start a process.</strong> refuses event data in several places, as explained below. The keys of the two key actions cannot use variables at all.</li>
+</ul>
+<h2 id="start-a-process">Start a process.</h2>
+<p>The action starts a program. It can also open a file, a folder or a web address with the program that Windows uses for it. The rule does not wait for the program to end. The action is done when the program has started.</p>
+<h3 id="set-it-up">Set it up</h3>
+<ol>
+<li>Select the trigger, press <strong>Add</strong>, type <code>process</code> and press <code>Enter</code>.</li>
+<li>Type the program or press <strong>Select file...</strong>. Fill in the other settings you need.</li>
+<li>Press <strong>Save</strong>. Actio asks &quot;Please enter a filename.&quot; when the first box is empty.</li>
+</ol>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Program or file</strong></td>
+<td>The program to start, or a file that Windows opens, for example <code>notepad.exe</code>. <strong>Select file...</strong> picks a file. Required.</td>
+</tr>
+<tr>
+<td><strong>Start in folder</strong></td>
+<td>The working folder of the program. Optional. <strong>Select folder...</strong> picks one.</td>
+</tr>
+<tr>
+<td><strong>Arguments</strong></td>
+<td>Passed to the program. Optional, up to 4,096 characters.</td>
+</tr>
+<tr>
+<td><strong>Window style</strong></td>
+<td>How the window of the program is shown: <strong>Normal</strong>, <strong>Hidden</strong>, <strong>Minimized</strong> or <strong>Maximized</strong>. A new action uses <strong>Hidden</strong>.</td>
+</tr>
+<tr>
+<td><strong>Create no window</strong></td>
+<td>On in a new action.</td>
+</tr>
+<tr>
+<td><strong>Execute in shell</strong></td>
+<td>On in a new action. Needed when the file is not a program, for example a document. Windows then opens the file the way a double-click does. A name that you type in the rule can also be a folder or a web address.</td>
+</tr>
+<tr>
+<td><strong>Use event data ($(Parent.X))</strong></td>
+<td>Off by default. See &quot;Event data&quot; below.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A new action starts programs hidden. If you do not see the window of a program, set <strong>Window style</strong> to <strong>Normal</strong>. The three text boxes can use variables.</p>
+<h3 id="event-data">Event data</h3>
+<p>Event data is text from outside: a chat message, a file name, a message from a web page. Whoever controls it could try to steer what is started, so Actio is strict:</p>
+<ul>
+<li>Event data is only used when <strong>Use event data ($(Parent.X))</strong> is on.</li>
+<li>A variable that was filled from event data, for example by <strong>Change the value of a variable.</strong>, counts as event data too.</li>
+<li>Event data can choose a document, never a program. A program, script, shortcut, installer or package is refused by its extension.</li>
+<li>Event data can only choose the file when <strong>Execute in shell</strong> is on.</li>
+<li>Event data in the <strong>Arguments</strong> is refused for command interpreters and scripts, such as cmd, PowerShell, wscript, Python and node.</li>
+<li>A network path (<code>\\server\share</code>) or a device path must be typed in the rule. It cannot come from a variable.</li>
+<li>When the working folder comes from event data, the program needs its whole path.</li>
+<li>A name that a variable made has to be a file that exists.</li>
+</ul>
+<h3 id="examples">Examples</h3>
+<pre><code>When I press Ctrl+Alt+F -&gt; Start a process
+Program or file: C:\Recordings
+Window style: Normal
+</code></pre>
+<p>This opens the folder in File Explorer.</p>
+<pre><code>When a file appears in C:\Inbox -&gt; Start a process
+Program or file: $(Parent.FileWatcherFileFullName)
+Window style: Normal
+Use event data: On    Execute in shell: On
+</code></pre>
+<p>This opens a new document in its own program. A program or script that lands in the folder is refused.</p>
+<h3 id="if-it-does-not-work">If it does not work</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Message on the Logs page</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;No file name provided.&quot;</td>
+<td>The first box is empty once the variables are filled in.</td>
+</tr>
+<tr>
+<td>&quot;Nothing was started: The command line contains event data ...&quot;</td>
+<td>The text uses event data, but <strong>Use event data ($(Parent.X))</strong> is off. Turn it on if you want that.</td>
+</tr>
+<tr>
+<td>&quot;Nothing was started: Event data can choose a document, but not a program ...&quot;</td>
+<td>The event data named a program or script.</td>
+</tr>
+<tr>
+<td>&quot;Nothing was started: Event data can only choose a document, and a document needs 'Execute in shell' ...&quot;</td>
+<td>Turn on <strong>Execute in shell</strong>, or type the file name in the rule.</td>
+</tr>
+<tr>
+<td>&quot;... is a network or device path that came out of a variable ...&quot;</td>
+<td>Type that path in the rule itself.</td>
+</tr>
+<tr>
+<td>&quot;The file '...' does not exist.&quot;</td>
+<td>A name that came from a variable must be a file that exists.</td>
+</tr>
+<tr>
+<td>&quot;Could not start a process for file '...': ...&quot;</td>
+<td>Windows refused to start it. The rest of the line says why.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="send-keystrokes-to-a-process">Send keystrokes to a process.</h2>
+<p>The action types keys into a window as if you pressed them.</p>
+<h3 id="set-it-up-2">Set it up</h3>
+<ol>
+<li>Select the trigger, press <strong>Add</strong>, type <code>keystrokes</code> and press <code>Enter</code>.</li>
+<li>Type the <strong>Keys to send</strong> and, if the keys must go to one program, its name.</li>
+<li>Press <strong>Save</strong>. Actio asks &quot;Please provide some keystrokes.&quot; when the box is empty.</li>
+</ol>
+<h3 id="settings-2">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Keys to send</strong></td>
+<td>The keys in SendKeys codes: <code>^</code> is Ctrl, <code>+</code> is Shift and <code>%</code> is Alt. For example <code>^M</code> is Ctrl+M, and <code>^{F4}</code> is Ctrl+F4.</td>
+</tr>
+<tr>
+<td><strong>Send as a global shortcut</strong></td>
+<td>Off by default. On: reaches a global shortcut of the target program, wherever the focus is, instead of bringing a window to the front first.</td>
+</tr>
+<tr>
+<td><strong>Process name</strong></td>
+<td>The name of the program without <code>.exe</code>, as in the Details tab of Task Manager. Empty means any.</td>
+</tr>
+<tr>
+<td><strong>Window title</strong></td>
+<td>Part of the title of the window. Empty means any.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The link <strong>How do I define the keys?</strong> opens the list of all codes on <a href="https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.sendkeys" rel="noopener">Microsoft Learn</a>. Variables cannot be used in these fields.</p>
+<h3 id="how-the-keys-are-sent">How the keys are sent</h3>
+<ul>
+<li>With no <strong>Process name</strong> and no <strong>Window title</strong>, the keys go once to the window that has the focus.</li>
+<li>With a filter, Actio looks at the main window of each running program. The name must match, and the title must contain your text. Capitals do not matter.</li>
+<li><strong>Every</strong> matching window comes to the front in turn and gets the keys. A minimized window is restored first. Afterwards the focus goes back to the window that had it.</li>
+<li>If Windows does not bring a window to the front within about half a second, that window does not get the keys.</li>
+<li>Two key actions never type at the same time. One waits for the other.</li>
+<li>The Hotkeys source also hears keys that Actio sends. Do not send the keys that start the same rule. Actio switches off a rule that starts more than 100 times in 5 seconds.</li>
+</ul>
+<p><strong>Send as a global shortcut</strong> sends one combination of modifiers and one key: a letter, a digit, <code>{F1}</code> to <code>{F24}</code>, or <code>{TAB}</code>, <code>{ENTER}</code>, <code>{ESC}</code>, <code>{SPACE}</code>, <code>{HOME}</code>, <code>{END}</code>, <code>{PGUP}</code>, <code>{PGDN}</code>, <code>{INSERT}</code>, <code>{DELETE}</code>, <code>{LEFT}</code>, <code>{UP}</code>, <code>{RIGHT}</code> or <code>{DOWN}</code>. For example <code>^+{F4}</code>. It sends no typed text and no repeat counts. The process name and the window title are not used, and the target program's own setting for global shortcuts (often called &quot;use global shortcut keys&quot;) has to be on.</p>
+<pre><code>When I press Ctrl+Alt+H -&gt; Send keystrokes to a process
+Keys to send: Hello from Actio{ENTER}
+Process name: notepad
+</code></pre>
+<h2 id="send-a-sequence-of-keystrokes-with-delays">Send a sequence of keystrokes with delays.</h2>
+<p>The action sends several steps of keys, one after another, with a pause after each step. Use it for a menu that needs a moment to open, or a program that wants its keys one by one. Select the trigger, press <strong>Add</strong>, type <code>sequence</code> and press <code>Enter</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Steps</strong></td>
+<td>One step on each line. Press <strong>Save</strong>; Actio asks &quot;Please provide at least one step.&quot; when the box is empty.</td>
+</tr>
+<tr>
+<td><strong>Default delay</strong></td>
+<td>How long to wait after a step that has no delay of its own, from 0 to 86,400,000 milliseconds. An empty box means 200.</td>
+</tr>
+<tr>
+<td><strong>Send as a global shortcut</strong></td>
+<td>As above. Every step then has to be one combination of modifiers and one key.</td>
+</tr>
+<tr>
+<td><strong>Process name</strong>, <strong>Window title</strong></td>
+<td>As above.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A step is the keys and, after a <code>|</code>, how many milliseconds to wait after them. A line without a <code>|</code> waits the default delay. Blank lines are skipped. Variables cannot be used.</p>
+<pre><code>%{F10}|300
+{DOWN 3}|150
+{ENTER}
+</code></pre>
+<p>This presses Alt+F10 and waits 300 milliseconds, presses Down three times and waits 150 milliseconds, then presses Enter and waits the default delay.</p>
+<p>Actio checks all lines before it sends anything. When a line is wrong, nothing is sent. With a filter, the whole sequence goes to each matching window in turn, as described above.</p>
+<h3 id="if-it-does-not-work-2">If it does not work</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Message on the Logs page</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;There are no keys to send.&quot; or &quot;There are no steps to send.&quot;</td>
+<td>The box is empty.</td>
+</tr>
+<tr>
+<td>&quot;The keys '...' are not valid: ...&quot;</td>
+<td>SendKeys does not understand a code, for example a brace that is not closed.</td>
+</tr>
+<tr>
+<td>&quot;The steps are not valid: Line 2 has no keys before ...&quot;</td>
+<td>A line starts with the bar character. Put the keys in front of it.</td>
+</tr>
+<tr>
+<td>&quot;The steps are not valid: Line 3: ... is not zero or a positive whole number of milliseconds.&quot;</td>
+<td>The delay after the bar has to be a whole number.</td>
+</tr>
+<tr>
+<td>&quot;No window found for process '...' with '...' in its title, so '...' was not sent.&quot;</td>
+<td>No running program has a main window that fits. Check the name in the Details tab of Task Manager, without <code>.exe</code>.</td>
+</tr>
+<tr>
+<td>&quot;Could not bring the window '...' of process '...' to the foreground, so '...' was not sent to it.&quot;</td>
+<td>Windows refused to move the window forward. Run it again, or use a global shortcut.</td>
+</tr>
+<tr>
+<td>&quot;The keys '...' cannot be sent globally: ...&quot;</td>
+<td>A global shortcut is one combination only: no typed text and no repeat count.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="actions-overview.html">Actions: what a rule does</a></li>
+<li><a href="actions-system.html">Custom code and web requests</a></li>
+<li><a href="../sources/hot-keys.html">Hot keys</a></li>
+<li><a href="../start/safe-mode.html">Safe mode</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="actions-messages.html" rel="prev">&larr; Notifications, text and messages</a><a href="actions-files-and-clipboard.html" rel="next">Files, screenshots and the clipboard &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#before-you-use-them">Before you use them</a></li><li><a class="l2" href="#start-a-process">Start a process.</a></li><li><a class="l3" href="#set-it-up">Set it up</a></li><li><a class="l3" href="#settings">Settings</a></li><li><a class="l3" href="#event-data">Event data</a></li><li><a class="l3" href="#examples">Examples</a></li><li><a class="l3" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#send-keystrokes-to-a-process">Send keystrokes to a process.</a></li><li><a class="l3" href="#set-it-up-2">Set it up</a></li><li><a class="l3" href="#settings-2">Settings</a></li><li><a class="l3" href="#how-the-keys-are-sent">How the keys are sent</a></li><li><a class="l2" href="#send-a-sequence-of-keystrokes-with-delays">Send a sequence of keystrokes with delays.</a></li><li><a class="l3" href="#if-it-does-not-work-2">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

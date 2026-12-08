@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teams calendar - Actio manual</title>
+<meta name="description" content="Run rules before, at and after the meetings in your Teams calendar, or when your calendar changes, and read your next meeting into variables.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/teams/teams-calendar.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details open><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html" aria-current="page">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/teams/">Microsoft Teams</a></div><h1>Teams calendar</h1><p class="lead">Run rules before, at and after the meetings in your Teams calendar, or when your calendar changes, and read your next meeting into variables.</p><p>Actio can read your Teams calendar. A trigger runs a few minutes before a meeting starts, when it starts or ends, and when your calendar changes. An action reads your next meeting into variables. A rule looks like this:</p>
+<pre><code>When a meeting in my calendar starts, ends or changes (starts soon) -&gt; Show a notification on a screen
+</code></pre>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>The Teams source, signed in with your work or school account (<a href="teams-getting-started.html">Getting started with Teams</a>).</li>
+<li>A meeting in your Teams calendar. Actio does not have to be in the meeting.</li>
+</ul>
+<h2 id="when-a-meeting-in-my-calendar-starts-ends-or-changes">When a meeting in my calendar starts, ends or changes</h2>
+<ol>
+<li>On the <strong>Actions</strong> page select the <strong>Teams</strong> source, press <strong>Add</strong>, type <code>calendar</code> and pick <strong>When a meeting in my calendar starts, ends or changes</strong>.</li>
+<li>Fill in the dialog and press <strong>Save</strong>.</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Meeting or chat ID</strong></td>
+<td>Under <strong>Applies to</strong>. Empty means every meeting. A Teams meeting's ID is the ID of its chat, so right-click the box and pick <strong>The meeting I am in now</strong> to wait for the meeting you are in. A meeting without a chat is only told to a trigger with an empty box.</td>
+</tr>
+<tr>
+<td><strong>Runs when</strong></td>
+<td>Group <strong>Meetings</strong>: <strong>A meeting starts soon</strong>, <strong>A meeting starts</strong>, <strong>A meeting ends</strong>. Group <strong>Changes to my calendar</strong>: <strong>A meeting is added</strong>, <strong>A meeting is moved</strong>, <strong>A meeting is changed</strong>, <strong>A meeting is taken away</strong>, <strong>My answer to a meeting changes</strong>. A new trigger starts with <strong>A meeting starts soon</strong>. Save says <strong>Select at least one event.</strong></td>
+</tr>
+<tr>
+<td><strong>Minutes before the start</strong></td>
+<td>For <strong>A meeting starts soon</strong>: how long before the start it runs, 1 to 720. The default is 5.</td>
+</tr>
+<tr>
+<td><strong>Advanced</strong></td>
+<td>Which entries count: <strong>Only Teams meetings</strong> (on), <strong>Leave out meetings that I declined</strong> (on), <strong>Leave out entries of a day or more</strong> (on) and <strong>Only meetings that show me as busy</strong> (off).</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Change</th>
+<th>When it runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A meeting is added</strong></td>
+<td>A meeting that was not in your calendar the last time Actio looked.</td>
+</tr>
+<tr>
+<td><strong>A meeting is moved</strong></td>
+<td>Its start or end is another time.</td>
+</tr>
+<tr>
+<td><strong>A meeting is changed</strong></td>
+<td>Something else changed, such as its title or place, and it is neither a move nor an answer.</td>
+</tr>
+<tr>
+<td><strong>A meeting is taken away</strong></td>
+<td>Cancelled, declined or deleted. Teams does not say which.</td>
+</tr>
+<tr>
+<td><strong>My answer to a meeting changes</strong></td>
+<td>You accept, decline or answer in another way. This runs also for a meeting you declined, even with the filter that leaves those out.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="what-the-actions-get">What the actions get</h3>
+<p>Write each as <code>$(Parent.Name)</code>. Times are in UTC, in the ISO 8601 form.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TeamsCalendarEvent</code></td>
+<td><code>StartsSoon</code>, <code>Started</code>, <code>Ended</code>, <code>Added</code>, <code>Moved</code>, <code>Changed</code>, <code>Removed</code> or <code>ResponseChanged</code>.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarSubject</code>, <code>TeamsCalendarLocation</code>, <code>TeamsCalendarOrganizerName</code></td>
+<td>The title, the place and the name of the organizer. Text that somebody wrote: it is inserted as it is and not expanded again.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarStart</code>, <code>TeamsCalendarEnd</code></td>
+<td>When the meeting starts and ends.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarMinutesToStart</code></td>
+<td>The minutes from now to the start: 5 for a meeting that starts in 5 minutes, 0 at the start, below 0 once it has started.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarIsOnlineMeeting</code>, <code>TeamsCalendarJoinUrl</code></td>
+<td><code>True</code> for a Teams meeting, and the link that joins it (empty when none).</td>
+</tr>
+<tr>
+<td><code>TeamsMeetingId</code></td>
+<td>The ID of the chat of the meeting, so other Teams triggers and actions can use it. Empty without a chat.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarMyResponse</code>, <code>TeamsCalendarShowAs</code></td>
+<td>Your answer and how the meeting shows you (busy, free and so on), as Teams writes them.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarConflicts</code></td>
+<td>How many other entries cover the same time.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarEventType</code>, <code>TeamsCalendarIsRecurring</code></td>
+<td>How the meeting belongs to a series, and <code>True</code> when it repeats.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarOldStart</code>, <code>TeamsCalendarOldEnd</code>, <code>TeamsCalendarOldMyResponse</code></td>
+<td>For a change: what it was before. Empty for the other events.</td>
+</tr>
+<tr>
+<td><code>TeamsCalendarChange</code></td>
+<td>For a change: what differs, in words such as <code>Start, End</code>, <code>MyResponse</code> and <code>Details</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-next-meeting-as-global-variables">The next meeting, as global variables</h3>
+<p>While a trigger for your calendar is on, Actio keeps your next meeting in global variables, so a rule or an overlay can use it without waiting for an event:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Teams.NextMeetingStart)</code>, <code>$(Teams.NextMeetingSubject)</code>, <code>$(Teams.NextMeetingId)</code>, <code>$(Teams.NextMeetingJoinUrl)</code></td>
+<td>The start, the title, the chat ID and the join link of the next meeting. Empty when there is none.</td>
+</tr>
+<tr>
+<td><code>$(Teams.MinutesToNextMeeting)</code></td>
+<td>The whole minutes to the start, counted up: 1 within the last minute, never 0.</td>
+</tr>
+<tr>
+<td><code>$(Teams.CalendarBusyNow)</code></td>
+<td><code>True</code> while a meeting that you did not decline and that shows you as busy covers now.</td>
+</tr>
+</tbody>
+</table></div>
+<p>They are only kept up to date while such a trigger is on; a trigger without actions is enough. A declined meeting and an entry of a day or more never count as next.</p>
+<h2 id="read-my-next-meeting">Read my next meeting</h2>
+<p>An action that asks Teams for your calendar when it runs and gives the answer to the actions <strong>below it</strong>. They run only after a read that worked. It needs no trigger for the calendar.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hours to look ahead</strong></td>
+<td>1 to 168. The default is 24. A meeting that is under way counts until it ends.</td>
+</tr>
+<tr>
+<td><strong>Only Teams meetings</strong></td>
+<td>On by default. Leaves out entries without a link to join.</td>
+</tr>
+<tr>
+<td><strong>Leave out meetings that I declined</strong></td>
+<td>On by default.</td>
+</tr>
+<tr>
+<td><strong>Give the title</strong></td>
+<td>Off by default. The title is private, so <code>TeamsNextMeetingSubject</code> stays empty until you switch this on.</td>
+</tr>
+<tr>
+<td><strong>Variable for the start</strong></td>
+<td>Optional. Also keeps the start in a variable of yours (letters and digits only). Empty when there is no meeting.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The actions below get <code>TeamsNextMeetingFound</code> (<code>True</code> or <code>False</code>), <code>TeamsNextMeetingStart</code>, <code>TeamsNextMeetingEnd</code>, <code>TeamsNextMeetingMinutesUntilStart</code> (counted up; <code>0</code> or below once it has started), <code>TeamsNextMeetingIsOnline</code>, <code>TeamsNextMeetingChatId</code> (the meeting ID for other Teams actions), <code>TeamsNextMeetingJoinUrl</code>, <code>TeamsNextMeetingResponse</code>, <code>TeamsNextMeetingShowAs</code>, <code>TeamsNextMeetingCountInWindow</code> and <code>TeamsNextMeetingSubject</code>, written <code>$(Parent.Name)</code>. With no meeting <code>TeamsNextMeetingFound</code> is <code>False</code> and the actions still run, so a rule can branch on it. The next meeting is the one that starts first; two that start together are told apart by their ID.</p>
+<p>Every run asks Teams once, with no pause. Put the action under a rare trigger or a timer of a minute or more.</p>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><strong>Amber light</strong>: <strong>A meeting starts soon</strong> with 5 minutes, then <strong>Set color, brightness, temperature or hue of your lights</strong>. The recipe <em>On-air light</em> does something like it (<a href="../start/recipes.html">Recipes</a>).</li>
+<li><strong>Reminder with the link</strong>: <strong>A meeting starts soon</strong>, then <strong>Show a notification on a screen</strong> with <code>$(Parent.TeamsCalendarSubject) starts in $(Parent.TeamsCalendarMinutesToStart) minutes</code>.</li>
+<li><strong>A key that tells</strong>: <strong>When I press the keys</strong>, <strong>Read my next meeting</strong>, then a notification with <code>$(Parent.TeamsNextMeetingMinutesUntilStart)</code> minutes.</li>
+<li><strong>Moved</strong>: <strong>A meeting is moved</strong>, then a notification with <code>$(Parent.TeamsCalendarOldStart)</code> and <code>$(Parent.TeamsCalendarStart)</code>.</li>
+</ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>Actio reads the calendar every 5 minutes, for a day back and a day ahead, and only while a trigger of this kind is on. The start and the end are the times of the calendar, by the clock of your PC.</li>
+<li>A moment is told once. <strong>A meeting starts</strong> and <strong>A meeting ends</strong> only run when their time is no older than 2 minutes, so a meeting that ended before Actio looked is not told.</li>
+<li>The first reading is only remembered: nothing is told for the changes that happened before it. A meeting moved out of the two days that Actio looks at is told as taken away, and one moved into them as added.</li>
+<li>Titles, places and organizers are never written to the Logs.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<ul>
+<li>Nothing runs: check <strong>Minutes before the start</strong> and the filters under <strong>Advanced</strong>. A meeting you declined, an entry of a day or more and an entry without a Teams link are left out unless you switch the filter off.</li>
+<li>A Warning in the Logs, at most one an hour, says that Teams did not give Actio your calendar, with the reason and the status (for example 401 or 403 when Teams refuses, 500 for a problem at Teams). The trigger does not run until it does. Each line ends with <em>Nothing was changed in Teams.</em></li>
+<li><code>A meeting in your calendar was seen: StartsSoon.</code> (Information when a rule runs, Verbose when none does) shows that the trigger saw it.</li>
+<li><code>Found no meeting in the period.</code> (Verbose) and <code>Read the next meeting.</code> (Verbose) belong to <strong>Read my next meeting</strong>. <code>Teams did not give the calendar: &lt;reason&gt; (status N). Nothing was read.</code> means the read failed, and the actions below do not run.</li>
+<li><code>Teams listed N entries of the calendar and Actio could not read any of them. Nothing was read.</code>: Teams answered, but not in a form Actio can use.</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="teams-presence.html">Teams presence</a> and <a href="teams-calls.html">Teams calls</a>.</li>
+<li><a href="teams-meetings.html">Teams meetings</a>: what to do when the meeting starts or ends.</li>
+<li><a href="../start/recipes.html">Recipes</a> and <a href="../start/variables.html">Variables</a>.</li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="teams-presence.html" rel="prev">&larr; Teams presence</a><a href="teams-calls.html" rel="next">Teams calls &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#when-a-meeting-in-my-calendar-starts-ends-or-changes">When a meeting in my calendar starts, ends or changes</a></li><li><a class="l3" href="#what-the-actions-get">What the actions get</a></li><li><a class="l3" href="#the-next-meeting-as-global-variables">The next meeting, as global variables</a></li><li><a class="l2" href="#read-my-next-meeting">Read my next meeting</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>

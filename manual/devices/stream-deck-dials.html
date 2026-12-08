@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stream Deck dials and gauges - Actio manual</title>
+<meta name="description" content="Use the dials and touch strip of a Stream Deck +: react to turns and presses, show a title, value and bar, draw gauges, and turn dial clicks into a number.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/devices/stream-deck-dials.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/start/logs-page.html">The Logs page</a></li><li><a href="../../manual/start/build-rules.html">Build and edit rules</a></li><li><a href="../../manual/start/rule-status.html">What the rows tell you</a></li><li><a href="../../manual/start/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/start/variables.html">Variables</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/settings.html">Settings</a></li><li><a href="../../manual/start/safe-mode.html">Safe mode</a></li><li><a href="../../manual/start/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/start/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/start/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li><li><a href="../../manual/start/accessibility.html">Accessibility</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details open><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html" aria-current="page">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/devices/">Devices and lights</a></div><h1>Stream Deck dials and gauges</h1><p class="lead">Use the dials and touch strip of a Stream Deck +: react to turns and presses, show a title, value and bar, draw gauges, and turn dial clicks into a number.</p><p>A Stream Deck + has dials and a touch strip. Actio can start a rule when you turn or press a dial, show a title, a value and a bar on the touch strip, draw a gauge on a key or a dial, and turn the clicks of a dial into a number that other actions can use.</p>
+<p><code>When I turn the dial &quot;volume&quot; -&gt; Turn a number with a dial... -&gt; Show a gauge on a button...</code></p>
+<p>This page covers two triggers, <strong>I turn a dial...</strong> and <strong>I press a dial...</strong>, and three actions: <strong>Change what a dial shows.</strong>, <strong>Show a gauge on a button...</strong> and <strong>Turn a number with a dial...</strong>. The plugin, the source and the keys are on <a href="stream-deck.html">Stream Deck</a>.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>Everything that <a href="stream-deck.html">Stream Deck</a> lists: the plugin and the source <strong>Stream Deck</strong>.</li>
+<li>A Stream Deck + (or + XL) for the touch strip. A gauge also works on the keys of any Stream Deck.</li>
+<li>The plugin action <strong>Send Command</strong> on a <strong>dial</strong>, not on a key, with a command of its own, such as <code>volume</code>.</li>
+</ul>
+<h2 id="triggers-for-a-dial">Triggers for a dial</h2>
+<p>Both triggers are the trigger <strong>I press or release a button...</strong> with the settings of a dial filled in.</p>
+<ul>
+<li><strong>I turn a dial...</strong> ticks <strong>Turned (dial)</strong>.</li>
+<li><strong>I press a dial...</strong> ticks <strong>Pressed</strong>. A tap on the touch strip counts as a press.</li>
+</ul>
+<p>Both open their dialog at once. Type the <strong>Command</strong> of the dial. If you choose <strong>Cancel</strong>, the trigger stays in the rule with an empty command, and an empty command is the command of every key or dial whose <strong>Send Command</strong> has none typed in. Open the trigger and type the command, or delete it.</p>
+<p>A press of a <strong>key</strong> with the same command also starts <strong>I press a dial...</strong>, because the trigger knows commands and not kinds of keys. Give a dial its own command. The row of <strong>I press a dial...</strong> says <em>button</em> for the same reason.</p>
+<p>A dial sends a message for every click, about a hundred a second when you turn it fast. The first click of a turn runs the rule at once. Clicks that follow within 80 milliseconds of each other are added up and run the rule once at the end of that time. A rule therefore runs about twelve times a second at most, and the totals add up to what you turned. Clicks that cancel each other, one to the right and one to the left, run nothing. A press, a release or a tap is never held back.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.StreamDeckTicks)</code></td>
+<td>For a turn: how far the dial turned. Positive is to the right, negative to the left. Because fast clicks are added up, it can be more than 1 or less than -1. <code>0</code> for other events.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckIsPressedWhileRotating)</code></td>
+<td>For a turn: whether the dial was pressed while it turned.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckIsHold)</code></td>
+<td>For a tap on the touch strip: whether it was a long tap.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckTapX)</code>, <code>$(Parent.StreamDeckTapY)</code></td>
+<td>For a tap: where, in pixels from the left and from the top of the part of the touch strip that belongs to the dial. That part is 200 by 100 pixels on a Stream Deck +.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckController)</code></td>
+<td><code>Encoder</code> for a dial or the touch strip.</td>
+</tr>
+<tr>
+<td><code>$(Parent.StreamDeckHeldMilliseconds)</code></td>
+<td>On a release: how long the dial was held, in milliseconds.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="stream-deck.html">Stream Deck</a> lists the other variables of a Stream Deck trigger.</p>
+<h2 id="change-what-a-dial-shows">Change what a dial shows</h2>
+<p>The action <strong>Change what a dial shows.</strong> sets a title, a value and a bar on the touch strip part of a dial. A key has no touch strip: the action skips it and the log says so.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dial</strong></td>
+<td><strong>The one that started this</strong> works under a Stream Deck trigger. <strong>Dials with a command</strong> changes every dial with that command.</td>
+</tr>
+<tr>
+<td><strong>Command</strong></td>
+<td>The command of the dial, as typed in <strong>Send Command</strong>. Case matters.</td>
+</tr>
+<tr>
+<td><strong>Layout</strong></td>
+<td><strong>Keep the layout that it has</strong> (the default), <strong>Title and picture</strong>, <strong>Title, value and bar</strong> or <strong>Title, value and gradient bar</strong>. A bar needs a layout that has one. Actio only sets the layout when the dial does not have it already.</td>
+</tr>
+<tr>
+<td><strong>Title</strong></td>
+<td>The title of the dial. At most 200 characters. Variables work. Empty leaves it as it is.</td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>The text next to the bar. The same rules as the title.</td>
+</tr>
+<tr>
+<td><strong>Bar</strong></td>
+<td>A number from 0 to 100. <code>40%</code> and <code>40.5</code> are read, and a fraction is rounded. A number outside the range becomes 0 or 100. Anything else makes the action fail with an Error before anything is sent. Empty leaves the bar as it is.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Choose at least a layout, a title, a value or a bar. A title that you typed for the dial in the Stream Deck app may be shown instead of the one that Actio sets.</p>
+<h2 id="show-a-gauge-on-a-button">Show a gauge on a button</h2>
+<p>The action <strong>Show a gauge on a button...</strong> shows a value as a ring, a bar, an arc or ten segments on a key, with a color that changes at two thresholds. On a dial it fills the bar of the dial's own layout. It is made for a value that changes while a rule runs: the volume, the level of the microphone, the time that is left, the state of a build.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>A key</th>
+<th>A dial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What you see</td>
+<td>A picture that Actio draws: the shape, the colors, the label and the number.</td>
+<td>The bar of the layout <strong>Title, value and bar</strong>, with a title and a value.</td>
+</tr>
+<tr>
+<td>Shape and colors</td>
+<td>They apply.</td>
+<td>They do not apply: the bar has the color of the layout.</td>
+</tr>
+<tr>
+<td><strong>Label</strong></td>
+<td>At most 12 characters, over the picture.</td>
+<td>The title of the dial, at most 24 characters.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Button or dial</strong></td>
+<td><strong>The one that started this</strong> or <strong>Every one with a command</strong>, with <strong>Command</strong>.</td>
+<td>The one that started this</td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>A number, or a variable that holds one. A point for the decimals. A percent sign is allowed.</td>
+<td>Empty: you must fill it in</td>
+</tr>
+<tr>
+<td><strong>Minimum</strong>, <strong>Maximum</strong></td>
+<td>The values at which the gauge is empty and full. The maximum has to be more than the minimum.</td>
+<td>0 and 100</td>
+</tr>
+<tr>
+<td><strong>Shape</strong></td>
+<td><strong>A ring</strong> (fills clockwise from the top), <strong>A bar</strong>, <strong>An arc</strong> (three quarters of a circle, open at the bottom) or <strong>Segments</strong> (ten blocks).</td>
+<td>A ring</td>
+</tr>
+<tr>
+<td><strong>Label</strong></td>
+<td>A short text. Empty shows none.</td>
+<td>Empty</td>
+</tr>
+<tr>
+<td><strong>Show the number</strong></td>
+<td>Writes the value in the middle, rounded to one decimal. A value outside the range shows as the nearest end.</td>
+<td>On</td>
+</tr>
+<tr>
+<td><strong>Low color</strong>, <strong>Middle value</strong>, <strong>Middle color</strong>, <strong>High value</strong>, <strong>High color</strong></td>
+<td>The color below the middle value, the value from which the middle color is used, the middle color, the value from which the high color is used, and the high color. A value that is exactly a threshold gets the higher color. A color is written <code>#RRGGBB</code>. To turn the scale round, as for a battery, swap the colors.</td>
+<td><code>#4CAF50</code>, 60, <code>#FFC107</code>, 85, <code>#F44336</code></td>
+</tr>
+<tr>
+<td><strong>At the minimum</strong>, <strong>At the maximum</strong></td>
+<td>What happens when the value reaches the end of the range or goes beyond it: <strong>Keep showing the gauge</strong>, <strong>Flash a check mark</strong>, <strong>Flash an alert</strong> or <strong>Show the normal picture</strong>. It happens at every run while the value is at that end.</td>
+<td>Keep showing the gauge</td>
+</tr>
+</tbody>
+</table></div>
+<p>A value that is not a number, a range that is not a range, or a color that is not a color makes the action fail with one sentence in the log. Nothing is sent, and the key stays as it was.</p>
+<p>Actio sends at most ten pictures or values a second to each key or dial. The first one after a quiet time goes at once. What comes in the next 100 milliseconds waits, and the newest replaces the older ones, so the last value always arrives. The action writes a Verbose line for every run. For a value that changes a hundred times a second, update it from a timer.</p>
+<h2 id="turn-a-number-with-a-dial">Turn a number with a dial</h2>
+<p>The action <strong>Turn a number with a dial...</strong> adds a step to a variable for every click of the dial, between a minimum and a maximum. It gives the new number to the actions <strong>below it</strong>, so a rule is two actions: this one, and the one that uses the number.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Variable</strong></td>
+<td>The full name of the variable that holds the number: a group, a point and a name, such as <code>User.Brightness</code>. It is made when it is not there.</td>
+<td><code>User.Knob</code></td>
+</tr>
+<tr>
+<td><strong>Step</strong></td>
+<td>What one click adds. A negative step turns the dial the other way. A step of 0.1 adds exactly: ten clicks make 1.</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Minimum</strong>, <strong>Maximum</strong></td>
+<td>The least and the most that the number can be.</td>
+<td>0 and 100</td>
+</tr>
+<tr>
+<td><strong>At the ends</strong></td>
+<td><strong>Stop at the end</strong>, or <strong>Go round to the other end</strong>: the click after the maximum gives the minimum, and the other way round.</td>
+<td>Stop at the end</td>
+</tr>
+<tr>
+<td><strong>Clicks</strong></td>
+<td>How far the dial turned.</td>
+<td><code>$(Parent.StreamDeckTicks)</code></td>
+</tr>
+<tr>
+<td><strong>Give the number back when the dial is pressed</strong>, <strong>Value to give back</strong></td>
+<td>A press (or a tap on the touch strip) puts the number back to this value. It is also the number to start from when the variable holds none.</td>
+<td>Off, and 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every field takes variables. A text that is not a number makes the action fail with one sentence in the log, and the variable stays as it was.</p>
+<p>The actions below the knob get these variables, next to the ones of the trigger:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$(Parent.KnobValue)</code></td>
+<td>The number after the turn, written with a point and without zeros after the last decimal.</td>
+</tr>
+<tr>
+<td><code>$(Parent.KnobPreviousValue)</code></td>
+<td>The number before. When the variable held none, the value to give back.</td>
+</tr>
+<tr>
+<td><code>$(Parent.KnobVariable)</code></td>
+<td>The full name of the variable.</td>
+</tr>
+<tr>
+<td><code>$(Parent.KnobPercent)</code></td>
+<td>How far the number is in its range, as a whole number from 0 to 100. This is what the bar of a dial takes.</td>
+</tr>
+<tr>
+<td><code>$(Parent.KnobIsReset)</code></td>
+<td><code>true</code> when a press gave the number back, <code>false</code> when the dial turned.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A variable of the group <code>User</code> is saved with your other variables and is there again after a restart. A variable of another group, such as <code>Actio.Speed</code>, is not saved: after a restart the number starts again at the value to give back. A press that comes less than 80 milliseconds after a turn can run first. A knob below a knob gives its own five variables to its own actions.</p>
+<h2 id="examples">Examples</h2>
+<p><strong>A bar that follows the dial.</strong> Source: <strong>Stream Deck</strong>. Trigger: <strong>I turn a dial...</strong> with the command <code>volume</code>. Action: <strong>Turn a number with a dial...</strong> with the variable <code>User.Volume</code>, step 2, from 0 to 100. Below it: <strong>Show a gauge on a button...</strong> for <strong>The one that started this</strong>, with the value <code>$(Parent.KnobValue)</code>. The bar of the dial follows the number. Add a trigger <strong>I press a dial...</strong> with the same command, and a second knob action with <strong>Give the number back when the dial is pressed</strong> on and the value 50, to set the number back with a press.</p>
+<p><strong>The volume of your speakers on a dial.</strong> Source: <strong>Audio Devices</strong>. Trigger: <strong>When the volume of a playback device changes...</strong> Action: <strong>Show a gauge on a button...</strong> for <strong>Every one with a command</strong> <code>volume</code>, with the value <code>$(Parent.AudioVolumePercent)</code>, the range 0 to 100 and the label <code>Volume</code>.</p>
+<p><strong>A number that goes round.</strong> Variable <code>User.Scene</code>, from 1 to 4, <strong>Go round to the other end</strong>. Below the knob add <strong>Switch statement...</strong> with the expression <code>$(Parent.KnobValue)</code>, and a <strong>Case statement...</strong> for each of <code>1</code>, <code>2</code>, <code>3</code> and <code>4</code>. The dial walks through four scenes and starts again.</p>
+<p>For other uses, put <code>$(Parent.KnobValue)</code> in any field of an action that accepts variables. Right-click a field to pick a variable.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>Stream Deck ignores the picture of a gauge for a key whose picture you chose in the Stream Deck app. See <a href="stream-deck.html">Stream Deck</a>.</li>
+<li>A dial of Touch Portal sends the value that it is at, not clicks. Use <code>$(Parent.TouchPortalSliderValue)</code> there: see <a href="touch-portal.html">Touch Portal</a>.</li>
+</ul>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<ul>
+<li><strong>Turning the dial does nothing.</strong> Check that <strong>Send Command</strong> is on a dial, that the command of the trigger is the same (capitals count), and that <strong>Turned (dial)</strong> is ticked.</li>
+<li><strong>The bar does not show.</strong> The layout needs a bar: choose <strong>Title, value and bar</strong>.</li>
+<li><strong>The log says <code>Show a gauge was not done: the Stream Deck plugin is not connected</code>.</strong> The Stream Deck app or its plugin is not running. See <a href="stream-deck.html">Stream Deck</a>.</li>
+<li><strong>An action fails with one sentence.</strong> A number, a color or a range is not valid. The log does not repeat what the text was.</li>
+<li><strong>The dial shows another title.</strong> A title that you typed for the dial in the Stream Deck app may win over the one that Actio sets.</li>
+</ul>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="stream-deck.html">Stream Deck</a></li>
+<li><a href="situations.html">Situations</a></li>
+<li><a href="touch-portal.html">Touch Portal</a></li>
+<li><a href="../start/variables.html">Variables</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="stream-deck.html" rel="prev">&larr; Stream Deck</a><a href="touch-portal.html" rel="next">Touch Portal &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#triggers-for-a-dial">Triggers for a dial</a></li><li><a class="l2" href="#change-what-a-dial-shows">Change what a dial shows</a></li><li><a class="l2" href="#show-a-gauge-on-a-button">Show a gauge on a button</a></li><li><a class="l2" href="#turn-a-number-with-a-dial">Turn a number with a dial</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1593), built 8 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>
