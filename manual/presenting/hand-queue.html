@@ -187,7 +187,7 @@
 <li><strong>The queue on the stream.</strong> The roster rule from the setup, plus a key for <strong>Show the queue numbers on the raised hands.</strong></li>
 <li><strong>Say when the queue is empty.</strong> Below <strong>Call on the first raised hand...</strong> add <strong>If ... Then ... Else ...</strong> on <code>$(Parent.HandRaisedFound)</code>. When it is <code>False</code>, show a toast on the overlay: &quot;No hands up&quot;.</li>
 </ol>
-<p>The recipe <strong>Hand queue</strong> adds the board rules and two keys: <code>recipe-queue-numbers</code> and <code>recipe-next-hand</code>. See <a href="../start/recipes.html">Recipes</a>.</p>
+<p>The recipe <strong>Hand queue</strong> adds the board rules and two keys: <code>recipe-queue-numbers</code> and <code>recipe-next-hand</code>. See <a href="../start/recipes.html">Recipes</a>. To keep the room quiet until you call on somebody, add the recipe <strong>Arrivals cannot unmute themselves</strong> as well: it switches off the microphone of everybody who arrives, and <strong>Call on the first raised hand</strong> lifts that for the person you call on.</p>
 <h2 id="good-to-know">Good to know</h2>
 <ul>
 <li>A step that Teams refuses is one line in the log, such as <code>Failed to perform action 'Spotlight' on the first raised hand. The operation failed.</code> The other steps still run, and the action counts as failed (the actions below it do not run).</li>
@@ -224,6 +224,6 @@
 <li><a href="overlay.html">The overlay</a>, <a href="overlay-messages.html">Overlay effects</a>, <a href="../devices/stream-deck.html">Stream Deck</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="time-box.html" rel="prev">&larr; Time-boxed talks</a><a href="rate-limits.html" rel="next">Not too often: limiting how often a rule runs &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#how-the-order-is-decided">How the order is decided</a></li><li><a class="l2" href="#set-up-the-board">Set up the board</a></li><li><a class="l3" href="#change-how-the-board-looks">Change how the board looks</a></li><li><a class="l2" href="#the-action-call-on-the-first-raised-hand">The action: Call on the first raised hand...</a></li><li><a class="l3" href="#what-the-actions-get">What the actions get</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1606), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1609), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>
