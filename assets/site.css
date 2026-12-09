@@ -40,6 +40,9 @@ nav.pager{display:flex;justify-content:space-between;gap:16px;margin-top:44px;pa
 footer.site{border-top:1px solid var(--line);margin-top:30px;padding:22px 20px 50px;color:var(--muted);font-size:15px;text-align:center}
 .entry-guide{font-size:15px;color:var(--muted)}.count{color:var(--muted);font-weight:400;font-size:16px}
 .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;margin:4px 10px 4px 0}.btn:hover{filter:brightness(1.1)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 22px}.jump a{display:inline-block;padding:4px 13px;border:1px solid var(--line);border-radius:999px;background:var(--soft);text-decoration:none;font-size:15px;color:var(--fg)}.jump a:hover{border-color:var(--accent);color:var(--accent)}
+table.vars{table-layout:fixed}table.vars th:first-child,table.vars td.name{width:40%}table.vars td{overflow-wrap:anywhere}table.vars small{color:var(--muted)}
+aside.side .lookup{margin:6px 0 4px}aside.side .lookup strong{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}aside.side .lookup .jump{margin:4px 0 8px;gap:6px}aside.side .lookup .jump a{padding:2px 10px;font-size:14px}aside.side .lookup .jump a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 @media (max-width:1100px){.layout{grid-template-columns:240px minmax(0,1fr)}aside.toc{display:none}}
 @media (max-width:820px){.layout{grid-template-columns:minmax(0,1fr)}aside.side{display:none;position:static;max-height:none}body.nav-open aside.side{display:block}button.menu{display:inline-block}.search{width:40vw}header.top nav{display:none}h1{font-size:30px}}
 @media print{header.top,aside,nav.pager,footer.site{display:none}.layout{display:block}body{font-size:12pt}}

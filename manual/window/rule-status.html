@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Actions page: what the rows tell you - Actio manual</title>
+<meta name="description" content="Read the rows of the rule tree: the sentence, the second line, the state symbols and warning signs, and the inspector with the details of an item.">
+<link rel="canonical" href="https://tinodo.github.io/Actio/manual/window/rule-status.html">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><button class="menu" id="menu" type="button" aria-label="Show or hide the menu of the manual">Menu</button><a class="brand" href="../../">Actio</a><nav aria-label="Site"><a href="../../manual/" aria-current="page">Manual</a><a href="../../manual/reference/">Reference</a><a href="../../privacy.html">Privacy</a><a href="https://github.com/tinodo/Actio/issues">Questions</a></nav><div class="search"><input id="q" type="search" placeholder="Search the manual (press /)" aria-label="Search the manual" autocomplete="off"><ul id="results" hidden></ul></div></header>
+<div class="layout"><aside class="side" aria-label="Manual"><nav><div class="lookup"><strong>Look up</strong><p class="jump"><a href="settings.html">Settings</a><a href="variables.html">Variables</a><a href="logs-page.html">The Logs page</a><a href="../care/logging.html">Logging</a><a href="command-palette.html">Shortcuts and palette</a></p></div><details><summary>Start here</summary><ul><li><a href="../../manual/start/what-is-actio.html">What Actio is and how rules work</a></li><li><a href="../../manual/start/getting-started.html">Get started: your first rule</a></li><li><a href="../../manual/start/recipes.html">Recipes: ready-made rules</a></li><li><a href="../../manual/start/troubleshooting.html">When something does not work</a></li></ul></details><details open><summary>The Actio window</summary><ul><li><a href="../../manual/window/window-tour.html">A tour of the Actio window</a></li><li><a href="../../manual/window/build-rules.html">The Actions page: build and edit rules</a></li><li><a href="../../manual/window/rule-status.html" aria-current="page">The Actions page: what the rows tell you</a></li><li><a href="../../manual/window/variables.html">Variables</a></li><li><a href="../../manual/window/logs-page.html">The Logs page</a></li><li><a href="../../manual/window/settings.html">Settings</a></li><li><a href="../../manual/window/command-palette.html">The command palette and keyboard shortcuts</a></li><li><a href="../../manual/window/accessibility.html">Accessibility</a></li></ul></details><details><summary>Run and look after Actio</summary><ul><li><a href="../../manual/care/start-and-stop.html">Starting, stopping and the Actio source</a></li><li><a href="../../manual/care/safe-mode.html">Safe mode</a></li><li><a href="../../manual/care/your-data.html">Where Actio keeps your rules, and backups</a></li><li><a href="../../manual/care/logging.html">Logging: where Actio writes things down</a></li><li><a href="../../manual/care/ai-assistants.html">Let an AI assistant work with Actio (MCP server)</a></li></ul></details><details><summary>Sources: what starts a rule</summary><ul><li><a href="../../manual/sources/hot-keys.html">Hot keys</a></li><li><a href="../../manual/sources/computer-events.html">Computer events: lock, sleep, power, network, time</a></li><li><a href="../../manual/sources/timers.html">Timers</a></li><li><a href="../../manual/sources/windows-and-processes.html">Windows and processes</a></li><li><a href="../../manual/sources/files-and-folders.html">Files and folders</a></li><li><a href="../../manual/sources/audio-devices.html">Audio devices, volume and sound</a></li><li><a href="../../manual/sources/microphone.html">Microphone: when you speak or go quiet</a></li><li><a href="../../manual/sources/windows-notifications.html">Windows notifications</a></li><li><a href="../../manual/sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a></li></ul></details><details><summary>Actions: what a rule does</summary><ul><li><a href="../../manual/actions/actions-overview.html">Actions: what a rule does</a></li><li><a href="../../manual/actions/actions-flow.html">Conditions, switches and waiting</a></li><li><a href="../../manual/actions/actions-messages.html">Notifications, text and messages</a></li><li><a href="../../manual/actions/actions-programs-and-keys.html">Start programs and send keystrokes</a></li><li><a href="../../manual/actions/actions-files-and-clipboard.html">Files, screenshots and the clipboard</a></li><li><a href="../../manual/actions/actions-system.html">Custom code and web requests</a></li><li><a href="../../manual/actions/actions-actio.html">Actions about Actio itself</a></li></ul></details><details><summary>Presenting, streaming and the screen</summary><ul><li><a href="../../manual/presenting/obs-studio.html">OBS Studio</a></li><li><a href="../../manual/presenting/obs-studio-presenting.html">OBS Studio for presenting</a></li><li><a href="../../manual/presenting/powerpoint.html">PowerPoint</a></li><li><a href="../../manual/presenting/presenter-mode.html">Presenter mode</a></li><li><a href="../../manual/presenting/screen-tools.html">Screen tools: magnifier lens, pointer, screen scale and screen overlay</a></li><li><a href="../../manual/presenting/pointer-effects.html">Pointer effects: laser, click rings, find my mouse, spotlight and drawing</a></li><li><a href="../../manual/presenting/window-layouts.html">Window layouts</a></li><li><a href="../../manual/presenting/overlay.html">The overlay: effects in OBS or on your screen</a></li><li><a href="../../manual/presenting/overlay-messages.html">Overlay effects: countdown, confetti, polls, quizzes, wheel and more</a></li><li><a href="../../manual/presenting/audience-pad.html">The audience pad: reactions and votes from phones</a></li><li><a href="../../manual/presenting/time-box.html">Time-boxed talks</a></li><li><a href="../../manual/presenting/hand-queue.html">Raised hands and the hand queue</a></li><li><a href="../../manual/presenting/rate-limits.html">Not too often: limiting how often a rule runs</a></li></ul></details><details><summary>Speech</summary><ul><li><a href="../../manual/speech/speech-recognition.html">Speech recognition: rules that start when you say something</a></li><li><a href="../../manual/speech/speech-captions.html">Live captions on the overlay</a></li><li><a href="../../manual/speech/speech-pace.html">Speaking pace and filler words</a></li></ul></details><details><summary>Devices and lights</summary><ul><li><a href="../../manual/devices/stream-deck.html">Stream Deck</a></li><li><a href="../../manual/devices/stream-deck-dials.html">Stream Deck dials and gauges</a></li><li><a href="../../manual/devices/touch-portal.html">Touch Portal</a></li><li><a href="../../manual/devices/yeelight.html">Yeelight lights</a></li><li><a href="../../manual/devices/icons.html">Icons for Stream Deck and Touch Portal</a></li><li><a href="../../manual/devices/situations.html">Situations: a deck that follows what you are doing</a></li></ul></details><details><summary>Microsoft Teams</summary><ul><li><a href="../../manual/teams/teams-getting-started.html">Microsoft Teams: sign in and connect</a></li><li><a href="../../manual/teams/teams-chat-triggers.html">Teams chat triggers</a></li><li><a href="../../manual/teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li><li><a href="../../manual/teams/teams-chat-lookups.html">Reading a Teams chat</a></li><li><a href="../../manual/teams/teams-message-commands.html">Commands in Teams messages</a></li><li><a href="../../manual/teams/teams-chat-variables.html">The data of a Teams chat event</a></li><li><a href="../../manual/teams/teams-apps-and-lookups.html">Teams apps, people and lookups</a></li><li><a href="../../manual/teams/teams-meetings.html">Teams meetings: triggers and meeting data</a></li><li><a href="../../manual/teams/teams-meeting-actions.html">Teams meeting actions</a></li><li><a href="../../manual/teams/teams-roster.html">Teams meeting roster: who joins, leaves or is muted</a></li><li><a href="../../manual/teams/teams-polls-and-reactions.html">Teams polls, reactions and meeting rewards</a></li><li><a href="../../manual/teams/teams-presence.html">Teams presence</a></li><li><a href="../../manual/teams/teams-calendar.html">Teams calendar</a></li><li><a href="../../manual/teams/teams-calls.html">Teams calls</a></li><li><a href="../../manual/teams/teams-activity-feed.html">The Teams activity feed</a></li></ul></details><details><summary>Reference</summary><ul><li><a href="../../manual/reference/sources.html">All sources</a></li><li><a href="../../manual/reference/triggers.html">All triggers</a></li><li><a href="../../manual/reference/actions.html">All actions</a></li><li><a href="../../manual/reference/variables.html">All variables</a></li></ul></details></nav></aside><main id="content"><article><div class="crumbs"><a href="../../manual/">Manual</a> / <a href="../../manual/window/">The Actio window</a></div><h1>The Actions page: what the rows tell you</h1><p class="lead">Read the rows of the rule tree: the sentence, the second line, the state symbols and warning signs, and the inspector with the details of an item.</p><p>Every row of the tree on the Actions page says what the item is, what it has done and whether it does anything now. The inspector next to the tree says the same in more words, and lets you change some settings in place. This page explains both. <a href="build-rules.html">Build and edit rules</a> covers what you can do with the rows.</p>
+<h2 id="a-row">A row</h2>
+<p>A row has a symbol, a title with a second line, and a warning sign and a state symbol at the right.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Symbol</strong></td>
+<td>The kind of item. A source has the symbol of its integration. A trigger has a lightning bolt. An action has a play triangle. An action that decides what else runs, such as <strong>If ... Then ... Else</strong>, <strong>Switch statement</strong> or <strong>Run actions one after the other</strong>, has two arrows. Point at it for &quot;Producer: reports what happens in an app or on this PC&quot;, &quot;Trigger: the event that starts the actions below it&quot; or &quot;Action: what Actio does&quot;.</td>
+</tr>
+<tr>
+<td><strong>Title</strong></td>
+<td>A sentence about the item. The title of a source is bold.</td>
+</tr>
+<tr>
+<td><strong>Second line</strong></td>
+<td>When the item last ran and how often.</td>
+</tr>
+<tr>
+<td><strong>Warning sign</strong></td>
+<td>A triangle while the item is failing.</td>
+</tr>
+<tr>
+<td><strong>State symbol</strong></td>
+<td>A symbol, or a progress ring, with a tooltip. An item that is on and has nothing wrong has none.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-sentence">The sentence</h2>
+<p>The title of a source says what it reports: <strong>When I press the keys...</strong>, <strong>When a timer elapses...</strong>, <strong>When in OBS Studio...</strong>. The title of a trigger says which events it picks, and the title of an action says what it does, for example &quot;Wait for 300 milliseconds.&quot; Read down the tree, a rule reads like a sentence. Change an item and its sentence changes with it. The Home page and the tray menu use a short name for a source instead: <em>Hotkeys</em>, <em>Timer</em>, <em>OBS Studio</em>. A name that you gave with <strong>Rename</strong> replaces the sentence.</p>
+<h2 id="the-second-line">The second line</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>The line says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The item never ran</td>
+<td><code>Never ran</code></td>
+</tr>
+<tr>
+<td>It ran once</td>
+<td><code>Last ran 12:03:07 · 1 run</code></td>
+</tr>
+<tr>
+<td>It ran often</td>
+<td><code>Last ran 12:03:07 · 1,234 runs</code></td>
+</tr>
+<tr>
+<td>Some runs failed</td>
+<td><code>Last ran 12:03:07 · 134 runs · 2 failed</code></td>
+</tr>
+<tr>
+<td>It last ran before today</td>
+<td><code>Last ran</code> with the date and the time, in the format of your Windows settings</td>
+</tr>
+<tr>
+<td>A source</td>
+<td><code>3 rules · Last ran 12:03:07 · 134 runs</code>, <code>3 rules · Never ran</code> or <code>No rules yet</code></td>
+</tr>
+<tr>
+<td>An item that could not be loaded</td>
+<td>The reason</td>
+</tr>
+</tbody>
+</table></div>
+<p>The times are in your time zone. The counts are history: <code>2 failed</code> stays on the line after the item works again. They are kept in memory only. They start again when Actio restarts, and for an item that you change in its dialog or that <strong>Undo</strong>, <strong>Redo</strong> or <strong>Import</strong> brings back. After a restart the lines say <code>Never ran</code> again, the cards on Home say <code>No events yet</code> and <strong>Recently active rules</strong> is empty.</p>
+<h2 id="the-state-symbol">The state symbol</h2>
+<p>The state is never told by colour alone. Every state has its own symbol and a tooltip.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>State</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Circle with a check mark</td>
+<td><strong>Running</strong></td>
+<td>A source that runs.</td>
+</tr>
+<tr>
+<td>Progress ring</td>
+<td><strong>Starting</strong>, <strong>Stopping</strong></td>
+<td>A source is busy.</td>
+</tr>
+<tr>
+<td>Dash</td>
+<td><strong>Stopped</strong></td>
+<td>A source that you switched off. The tooltip says &quot;Press Ctrl+Right to start it.&quot;</td>
+</tr>
+<tr>
+<td>Dash</td>
+<td><strong>Off</strong></td>
+<td>A trigger or an action that you switched off. The tooltip says &quot;Press Ctrl+Right to turn it on.&quot;</td>
+</tr>
+<tr>
+<td>Circle with an exclamation mark</td>
+<td><strong>Failed</strong></td>
+<td>A source failed to start or to stop. The tooltip says &quot;The Logs page says why&quot; and gives the last error.</td>
+</tr>
+<tr>
+<td>Pause sign</td>
+<td><strong>Waiting</strong></td>
+<td>The item is on, but something above it is off or not running.</td>
+</tr>
+<tr>
+<td>Triangle</td>
+<td><strong>Unavailable</strong></td>
+<td>Actio could not load this item from your rules. It does nothing and is kept as it is. The tooltip gives the reason.</td>
+</tr>
+</tbody>
+</table></div>
+<p>An item that does nothing at the moment (stopped, failed, off, waiting or unavailable) is dimmed. The text is not struck through, so you can still read what is off.</p>
+<h2 id="the-warning-sign">The warning sign</h2>
+<p>A triangle shows while the latest run of an item failed, or while something below it fails. The failure is passed up through the rows: the rows above it, up to the source, show the triangle too, also when the failing action sits below an <strong>If</strong>, <strong>Then</strong>, <strong>Else</strong> or <strong>Case</strong>. Point at the triangle to see when it failed and the newest error.</p>
+<p>The triangle goes away by itself the next time the item works. There is no timer. The counts stay. A row that does not run never shows it: an item that is off, one below something that is off or does not run, an item that could not be loaded, and a trigger none of whose actions is on. Switch off an action that failed, directly below its trigger, and the triangles of the action, its trigger and its source go too, unless another action of the trigger is on.</p>
+<blockquote class="note">
+<p><strong>Note:</strong> An action that needs a program that is not running, such as an OBS Studio action while OBS Studio is closed, still runs when its trigger fires. It fails, and the triangle shows, although its state may say <em>Waiting</em>.</p>
+</blockquote>
+<h2 id="the-inspector">The inspector</h2>
+<p>The inspector is the card at the right of the tree. In a window narrower than 1,100 pixels it moves below the tree. It shows the item that you select. With nothing selected it says &quot;Nothing is selected&quot;.</p>
+<ul>
+<li>The kind (<strong>Source</strong>, <strong>Trigger</strong> or <strong>Action</strong>), the name of the item as the Add menus show it with a sentence that says what it does, and below them the sentence of the row. For example: <strong>Action</strong>, <strong>Wait a while</strong>, &quot;Waits for a time you choose before the next action.&quot;, and then &quot;Wait for 300 milliseconds.&quot;</li>
+<li>How it is doing: a symbol and a word, when it last ran and how often. While it is failing, a red line says when it failed and gives the error. Once it works again, a grey line keeps the history, such as &quot;Failed once, at 12:03:07. It has worked since 12:07:41.&quot;</li>
+<li><strong>Enabled</strong>, a switch for the item. For a source it starts or stops the source.</li>
+<li><strong>Settings</strong>. The item's own settings, or the button <strong>Edit settings...</strong>, which opens its dialog. An item without a dialog says &quot;This item has no settings.&quot;</li>
+</ul>
+<p>Only <strong>Wait a while</strong> has its settings in the inspector, in the box <strong>Wait time (milliseconds)</strong> (0 to 86,400,000, which is 24 hours). A valid number counts as soon as you press <code>Enter</code>, leave the box or use the arrows. You can undo the change. Several changes within a second count as one step.</p>
+<h3 id="open-and-close-the-inspector">Open and close the inspector</h3>
+<p>The inspector is on until you close it, and it stays as you left it. Use any of these:</p>
+<ul>
+<li>The <strong>Inspector</strong> button at the top right, next to <strong>Add</strong>. Below 860 pixels it shows only its symbol.</li>
+<li><code>Ctrl+I</code>, while the focus is on the Actions page.</li>
+<li>The cross of the card.</li>
+<li><strong>Show the inspector</strong> or <strong>Hide the inspector</strong> in the <a href="command-palette.html">command palette</a>.</li>
+</ul>
+<p>When you close the inspector with the focus inside it, the focus moves to the <strong>Inspector</strong> button.</p>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="build-rules.html">Build and edit rules</a></li>
+<li><a href="accessibility.html">Accessibility</a>: what a screen reader says for a row.</li>
+<li><a href="window-tour.html">A tour of the Actio window</a></li>
+</ul>
+<nav class="pager" aria-label="Previous and next page"><a href="build-rules.html" rel="prev">&larr; The Actions page: build and edit rules</a><a href="variables.html" rel="next">Variables &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#a-row">A row</a></li><li><a class="l2" href="#the-sentence">The sentence</a></li><li><a class="l2" href="#the-second-line">The second line</a></li><li><a class="l2" href="#the-state-symbol">The state symbol</a></li><li><a class="l2" href="#the-warning-sign">The warning sign</a></li><li><a class="l2" href="#the-inspector">The inspector</a></li><li><a class="l3" href="#open-and-close-the-inspector">Open and close the inspector</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
+<footer class="site">This manual describes Actio 1.0 (build 1598), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<script src="../../assets/manual.js"></script>
+</body></html>
