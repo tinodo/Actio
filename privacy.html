@@ -21,7 +21,7 @@
 <ul>
 <li><b>Your rules, variables and settings.</b> A rule holds what you typed into it: names, file names, program paths, text to say or send, addresses, and secrets such as the password of OBS Studio, the key of an Azure AI Speech resource or the key of the optional MCP server. Secrets are encrypted for your Windows user (Windows data protection, DPAPI); a rules file that is copied to another account or PC loads with its secrets empty. Actio also keeps up to five backup copies of the rules.</li>
 <li><b>A log</b> of what Actio did and what went wrong, and crash details if the app stops unexpectedly. By default the log does not contain what was said to the microphone, and the Teams diagnostics, which can record other people's text, are off; each is a setting that you can switch on.</li>
-<li><b>Your sign-in for Microsoft Teams</b>, only if you use Teams rules: the sign-in tokens, in a file that Windows data protection encrypts for your user.</li>
+<li><b>Your sign-in for Microsoft Teams and for aka.ms short links</b>, only if you use those rules: the sign-in tokens, in a file that Windows data protection encrypts for your user.</li>
 </ul>
 <p>These files are in <code>%LOCALAPPDATA%\Actio</code> in your Windows user profile (the token file is <code>Actio_MSAL.cache</code>, directly in <code>%LOCALAPPDATA%</code>). They are kept outside the app package on purpose, so that uninstalling Actio does not delete your rules.</p>
 
@@ -34,6 +34,7 @@
 <tr><th>Service</th><th>When</th><th>What is sent</th></tr>
 <tr><td>Microsoft Teams and Microsoft Entra ID</td><td>You add Teams rules and sign in with your work or school account.</td><td>The sign-in goes to Microsoft Entra ID. Actio then reads chats, meetings, presence and your calendar, and acts as you (for example sends a chat message) only as your rules say, over HTTPS.</td></tr>
 <tr><td>Azure AI Speech and Translator</td><td>A rule uses those actions and you entered your own key.</td><td>The text to speak or to translate, to the Azure region of your resource.</td></tr>
+<tr><td>aka.ms short links</td><td>A rule uses the action that makes short links, and your work account is allowed to use that service.</td><td>The sign-in goes to Microsoft Entra ID, with your Windows account. Then the name of the link, the address that it points to and the alias of a co-owner go to the aka.ms short link service of Microsoft, over HTTPS.</td></tr>
 <tr><td>Acapela text to speech</td><td>A rule uses that action.</td><td>The text to speak.</td></tr>
 <tr><td>OBS Studio, Touch Portal, Stream Deck, Yeelight lamps</td><td>A rule uses them.</td><td>Commands and events, with programs on your own PC or devices on your own network. Yeelight lamps are searched for on your network only after you switch that on.</td></tr>
 <tr><td>Web addresses</td><td>A rule opens or calls an address, or receives webhooks through a tunnel that you run yourself.</td><td>What the rule says.</td></tr>
@@ -45,7 +46,7 @@
 <p>It does not collect analytics or telemetry, send crash reports by itself, show advertising, have accounts, or sell or share data.</p>
 
 <h2>Removing your data</h2>
-<p>Delete the folder <code>%LOCALAPPDATA%\Actio</code> to remove your rules, variables, settings and logs, and delete <code>%LOCALAPPDATA%\Actio_MSAL.cache</code> to remove the Teams sign-in. Uninstalling Actio leaves them in place, on purpose. Windows asks you before the microphone or the list of notifications can be used, and you can take that permission back in Windows Settings, Privacy and security. A file that you saved or exported stays where you put it until you delete it.</p>
+<p>Delete the folder <code>%LOCALAPPDATA%\Actio</code> to remove your rules, variables, settings and logs, and delete <code>%LOCALAPPDATA%\Actio_MSAL.cache</code> to remove the sign-ins (Teams and short links). Uninstalling Actio leaves them in place, on purpose. Windows asks you before the microphone or the list of notifications can be used, and you can take that permission back in Windows Settings, Privacy and security. A file that you saved or exported stays where you put it until you delete it.</p>
 
 <h2>Other parties</h2>
 <p>Windows, the Microsoft Store and GitHub have their own privacy practices for downloading, installing and updating software; those are separate from the app.</p>
@@ -53,6 +54,6 @@
 <h2>Changes and contact</h2>
 <p>If this policy changes, the new version is published on this page with a new effective date. Questions about privacy can be raised as an issue at <a href="https://github.com/tinodo/Actio/issues">github.com/tinodo/Actio/issues</a>. Issues are public: do not attach private rules, credentials or personal information to them, and ask there for a private way to get in touch before sharing anything sensitive.</p>
 </article></main></div>
-<footer class="site">This manual describes Actio 1.0 (build 1636), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1639), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="assets/manual.js"></script>
 </body></html>
