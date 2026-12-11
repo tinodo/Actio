@@ -20,7 +20,7 @@
 </blockquote>
 <ul>
 <li>Try a new rule on something harmless first.</li>
-<li>A rules file from another person can contain these actions. <strong>Import</strong> replaces your rules, and everything in the file that is switched on is live at once. Read a rule before you switch it on.</li>
+<li>A rules file from another person can contain these actions. <strong>Import</strong> replaces your rules, but imports every item switched off, including custom-code pre-compilation. Read a rule before you switch it on; choosing the file is not a decision to run it.</li>
 <li>If you let an AI assistant change your rules, an item of this kind is saved switched off until you also turn on <strong>Let AI agents switch on items that run code</strong> in Settings. See <a href="../care/ai-assistants.html">AI assistants</a>.</li>
 <li>Text from outside, such as a chat message, must not decide what runs. <strong>Start a process.</strong> refuses event data in several places, as explained below. The keys of the two key actions cannot use variables at all.</li>
 </ul>
@@ -79,7 +79,8 @@
 <li>A variable that was filled from event data, for example by <strong>Change the value of a variable.</strong>, counts as event data too.</li>
 <li>Event data can choose a document, never a program. A program, script, shortcut, installer or package is refused by its extension.</li>
 <li>Event data can only choose the file when <strong>Execute in shell</strong> is on.</li>
-<li>Event data in the <strong>Arguments</strong> is refused for command interpreters and scripts, such as cmd, PowerShell, wscript, Python and node.</li>
+<li>Event data in <strong>Arguments</strong> is refused for command interpreters and scripts, such as cmd, PowerShell, wscript, Python and node, and for installers or project/tool runners, such as <code>msiexec</code>, <code>dotnet</code>, <code>msbuild</code>, package managers and Java. Use a literal argument written in the rule for those programs.</li>
+<li>Event data in <strong>Arguments</strong> cannot contain a URL, a network path (<code>\\server\share</code>), or a Windows device/NT path. The check also sees values after switches such as <code>--file=...</code>.</li>
 <li>A network path (<code>\\server\share</code>) or a device path must be typed in the rule. It cannot come from a variable.</li>
 <li>When the working folder comes from event data, the program needs its whole path.</li>
 <li>A name that a variable made has to be a file that exists.</li>
@@ -267,6 +268,6 @@ Process name: notepad
 <li><a href="../care/safe-mode.html">Safe mode</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="actions-messages.html" rel="prev">&larr; Notifications, text and messages</a><a href="actions-files-and-clipboard.html" rel="next">Files, screenshots and the clipboard &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#before-you-use-them">Before you use them</a></li><li><a class="l2" href="#start-a-process">Start a process.</a></li><li><a class="l3" href="#set-it-up">Set it up</a></li><li><a class="l3" href="#settings">Settings</a></li><li><a class="l3" href="#event-data">Event data</a></li><li><a class="l3" href="#examples">Examples</a></li><li><a class="l3" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#send-keystrokes-to-a-process">Send keystrokes to a process.</a></li><li><a class="l3" href="#set-it-up-2">Set it up</a></li><li><a class="l3" href="#settings-2">Settings</a></li><li><a class="l3" href="#how-the-keys-are-sent">How the keys are sent</a></li><li><a class="l2" href="#send-a-sequence-of-keystrokes-with-delays">Send a sequence of keystrokes with delays.</a></li><li><a class="l3" href="#if-it-does-not-work-2">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1611), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>

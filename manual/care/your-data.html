@@ -83,7 +83,7 @@
 <ol>
 <li>On the old PC, open the Actions page and press <strong>Export</strong>. Choose where to save the file: a <code>.json</code> file with a name like <code>Actio_Actions_&lt;number&gt;.json</code>.</li>
 <li>Copy the file to the new PC, install Actio there, and press <strong>Import</strong> on the Actions page.</li>
-<li>Choose the file. <strong>Import</strong> replaces your rules by the ones in the file. It reads the whole file first, so a file that is not a rules file leaves your rules as they are (&quot;The actions could not be imported&quot;). <strong>Undo</strong> (or <code>Ctrl+Z</code>) takes the import back.</li>
+<li>Choose the file. <strong>Import</strong> replaces your rules by the ones in the file. It reads the whole file first, so a file that is not a rules file leaves your rules as they are (&quot;The actions could not be imported&quot;). Every imported item, including its custom-code pre-compilation, is switched off. Inspect it first, then switch on only what you trust. Nothing from the file is started just because you chose it. <strong>Undo</strong> (or <code>Ctrl+Z</code>) takes the import back.</li>
 </ol>
 <p>A backup is a copy of the rules file, so you can restore one the same way: press <strong>Import</strong> and choose the <code>_backup_</code> file. Variables and settings are not part of an export. To move them too, close Actio on both PCs and copy <code>ActionRuntimeVariables.json</code> and <code>Settings.json</code> into the data folder of the new PC.</p>
 <h3 id="secrets">Secrets</h3>
@@ -134,6 +134,6 @@
 <li><a href="../start/troubleshooting.html">When something does not work</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="safe-mode.html" rel="prev">&larr; Safe mode</a><a href="logging.html" rel="next">Logging: where Actio writes things down &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#the-data-folder">The data folder</a></li><li><a class="l2" href="#how-saving-works">How saving works</a></li><li><a class="l2" href="#backups">Backups</a></li><li><a class="l3" href="#when-a-file-cannot-be-read">When a file cannot be read</a></li><li><a class="l2" href="#move-to-another-pc-or-restore-a-rules-file">Move to another PC, or restore a rules file</a></li><li><a class="l3" href="#secrets">Secrets</a></li><li><a class="l2" href="#uninstall">Uninstall</a></li><li><a class="l2" href="#what-actio-remembers-about-each-item">What Actio remembers about each item</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1611), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>

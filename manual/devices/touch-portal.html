@@ -35,7 +35,7 @@
 <li>Add the actions that must run below the trigger.</li>
 <li>On the <strong>Home</strong> page the card <strong>Touch Portal</strong> says <strong>Running</strong> when Touch Portal has answered.</li>
 </ol>
-<p>For Touch Portal on <strong>another PC</strong>, type its address in <strong>Address</strong>. Add <code>pluginNetworkIp=self</code> to <code>config.properties</code> in the data folder of Touch Portal on that PC, and restart Touch Portal.</p>
+<p>For Touch Portal on <strong>another PC</strong>, type its address in <strong>Address</strong>, then switch on <strong>Trust this network endpoint</strong> only when that PC is yours and the network is trusted. Add <code>pluginNetworkIp=self</code> to <code>config.properties</code> in the data folder of Touch Portal on that PC, and restart Touch Portal. The Touch Portal plug-in protocol does not authenticate its peer, so Actio blocks every non-loopback address by default; keep the normal <code>127.0.0.1</code> address when Touch Portal runs on this PC.</p>
 <h2 id="the-triggers">The triggers</h2>
 <div class="table-wrap"><table>
 <thead>
@@ -273,7 +273,7 @@
 </ul>
 <h2 id="if-it-does-not-work">If it does not work</h2>
 <ul>
-<li><strong>The card says Failed to start.</strong> Touch Portal has not answered. Is Touch Portal running? Are the address and port those of Touch Portal? Is the plugin installed in it? The log says which one it can be. <strong>Test the connection</strong> in the dialog checks the address and port.</li>
+<li><strong>The card says Failed to start.</strong> Touch Portal has not answered. Is Touch Portal running? Are the address and port those of Touch Portal? Is the plugin installed in it? For another PC, <strong>Trust this network endpoint</strong> must be on. The log says which one it can be. <strong>Test the connection</strong> in the dialog checks the address and port.</li>
 <li><strong>A button does nothing.</strong> Switch on <strong>Verbose</strong> on the <strong>Logs</strong> page. <code>No listeners for the button pressed event with command 'x'</code> means that the command, the <strong>Command match</strong> or the <strong>Event</strong> do not fit. <strong>Tap</strong> is the <strong>On Press</strong> tab, and <strong>Down</strong> and <strong>Up</strong> are the <strong>On Hold</strong> tab.</li>
 <li><strong>A state does not show.</strong> Is Actio connected? Did you choose the state of the group <em>Actio</em> in the text of the button? A state only exists in Touch Portal after its first value was sent.</li>
 <li><strong>A slider or dial does not follow the rule.</strong> Is it connected to <strong>Actio slider or dial</strong>, with the same name, capitals and spaces included? A name of more than 100 characters can make the action fail at first.</li>
@@ -290,6 +290,6 @@
 <li><a href="../window/settings.html">Settings</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="stream-deck-dials.html" rel="prev">&larr; Stream Deck dials and gauges</a><a href="yeelight.html" rel="next">Yeelight lights &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#install-the-plugin">Install the plugin</a></li><li><a class="l2" href="#set-it-up-in-actio">Set it up in Actio</a></li><li><a class="l2" href="#the-triggers">The triggers</a></li><li><a class="l2" href="#what-the-actions-get">What the actions get</a></li><li><a class="l2" href="#the-actions">The actions</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1611), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>

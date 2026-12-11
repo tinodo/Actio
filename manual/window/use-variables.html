@@ -87,10 +87,10 @@
 <ul>
 <li><strong>Three levels at most.</strong> A text can use a variable, whose value uses a second one, whose value uses a third one. What the third one holds goes in as it is: a <code>$(...)</code> in it stays as typed. A variable inside a name uses a level too.</li>
 <li><strong>A variable that holds itself</strong> stops. If <code>User.Loop</code> holds <code>$(User.Loop)</code>, the text shows <code>$(User.Loop)</code>.</li>
-<li><strong>Only your own variables are read again.</strong> The value of a variable of any other group (<code>System</code>, <code>Environment</code>, <code>Clipboard</code>, <code>Teams</code> and so on) and all event data go in as they are, even when they look like <code>$(...)</code>.</li>
+<li><strong>Only your own variables are read again.</strong> The value of a variable of any other group (<code>System</code>, <code>Environment</code>, <code>Clipboard</code>, <code>Teams</code> and so on) and all event data go in as they are, even when they look like <code>$(...)</code>. A user variable that a rule or an AI assistant filled from event data or an external source is treated as plain data too; its text is not read as another template.</li>
 </ul>
 <blockquote class="tip">
-<p><strong>Tip:</strong> Text from outside, such as a chat message, can contain <code>$(...)</code>. If you store it in a user variable, it is read as text with variables in it when a later rule uses the variable. To show or send such text exactly as it arrived, use the event data (<code>$(Parent.Content)</code>) and do not store it first.</p>
+<p><strong>Tip:</strong> Text from outside, such as a chat message, can contain <code>$(...)</code>. Actio remembers when a variable was filled from that text, and inserts it literally when a later rule uses it. A value that you type yourself on the Variables page can still be a nested template.</p>
 </blockquote>
 <h2 id="if-it-does-not-work">If it does not work</h2>
 <ul>
@@ -107,6 +107,6 @@
 <li><a href="../teams/teams-chat-actions.html">Teams chat actions: send, react, mark</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="variables.html" rel="prev">&larr; Variables</a><a href="logs-page.html" rel="next">The Logs page &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#how-to-write-a-variable">How to write a variable</a></li><li><a class="l2" href="#where-a-variable-works">Where a variable works</a></li><li><a class="l2" href="#find-the-name-you-need">Find the name you need</a></li><li><a class="l3" href="#the-variable-picker">The variable picker</a></li><li><a class="l2" href="#variables-inside-variables">Variables inside variables</a></li><li><a class="l3" href="#a-variable-inside-a-name">A variable inside a name</a></li><li><a class="l3" href="#a-variable-that-holds-variables">A variable that holds variables</a></li><li><a class="l3" href="#the-limits">The limits</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1611), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>

@@ -65,14 +65,14 @@
 </tr>
 <tr>
 <td><strong>Access token</strong> (under <strong>Advanced</strong>)</td>
-<td>Pages send it as <code>?token=</code> behind the address. Letters and digits only. Needed when the hostname is not this PC.</td>
+<td>Every page sends this secret as <code>?token=</code> behind the address. Actio makes a per-Windows-user token and keeps it encrypted; the copy that Settings saves contains that token in <code>config.js</code>. Keep the copy private.</td>
 </tr>
 </tbody>
 </table></div>
-<p>The dialog also has <strong>Use HTTPS</strong> and three limits (the largest message, the number of pages and messages a second); see <a href="../sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a>. Only programs and pages on this PC can connect, unless you bind the server to a network address, which needs an access token. A page that goes over a limit is disconnected and connects again by itself. A change in the dialog restarts the server.</p>
+<p>The dialog also has <strong>Use HTTPS</strong> and three limits (the largest message, the number of pages and messages a second); see <a href="../sources/web-endpoints.html">Web endpoints, webhooks and the WebSocket server</a>. A listener bound to another PC needs both HTTPS (<code>wss://</code>) and a token. Actio refuses to start an unencrypted network listener. A page that goes over a limit is disconnected and connects again by itself. A change in the dialog restarts the server.</p>
 <h2 id="show-the-overlay-in-obs-studio">Show the overlay in OBS Studio</h2>
 <ol>
-<li>In Actio open <strong>Settings</strong>, section <strong>Integrations</strong>, <strong>Companion files</strong>. Next to <strong>HTML overlay files</strong> choose <strong>Save a copy...</strong> and save <code>Actio_HTML_overlay.zip</code>. Unpack it to a folder that you keep: OBS Studio reads the page from there.</li>
+<li>In Actio open <strong>Settings</strong>, section <strong>Integrations</strong>, <strong>Companion files</strong>. Next to <strong>HTML overlay files</strong> choose <strong>Save a copy...</strong> and save <code>Actio_HTML_overlay.zip</code>. Unpack it to a private folder that you keep: OBS Studio reads the page from there. The copy contains your current access token in <code>config.js</code>; do not publish or share that file.</li>
 <li>In OBS Studio add a <strong>Browser</strong> source. Tick <strong>Local file</strong> and choose <code>index.html</code> from that folder.</li>
 <li>Set the width to <strong>1920</strong> and the height to <strong>1080</strong>. The page is designed for that and scales to any size. Leave the custom CSS as OBS Studio made it.</li>
 <li>Tick <strong>Control audio via OBS</strong> if the sounds must go to the stream, and leave it unticked if they must not.</li>
@@ -167,7 +167,7 @@
 </tr>
 <tr>
 <td><code>token</code></td>
-<td>The access token, when Actio asks for one.</td>
+<td>The access token. The copy that Settings saves has it already; change it only when you typed another token in the dialog of the WebSocket server.</td>
 </tr>
 <tr>
 <td><code>theme</code></td>
@@ -240,6 +240,6 @@
 <li><a href="screen-tools.html">Screen tools</a>, <a href="obs-studio.html">OBS Studio</a>, <a href="../window/variables.html">Variables</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="window-layouts.html" rel="prev">&larr; Window layouts</a><a href="overlay-messages.html" rel="next">Overlay effects: countdown, confetti, polls, quizzes, wheel and more &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-up-the-websocket-server-source">Set up the WebSocket Server source</a></li><li><a class="l2" href="#show-the-overlay-in-obs-studio">Show the overlay in OBS Studio</a></li><li><a class="l2" href="#show-the-overlay-on-a-monitor">Show the overlay on a monitor</a></li><li><a class="l2" href="#how-rules-start-effects">How rules start effects</a></li><li><a class="l2" href="#more-than-one-page">More than one page</a></li><li><a class="l2" href="#your-settings-config-js">Your settings: config.js</a></li><li><a class="l2" href="#when-obs-studio-loads-the-page-again">When OBS Studio loads the page again</a></li><li><a class="l2" href="#a-page-of-your-own">A page of your own</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1611), built 9 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>
