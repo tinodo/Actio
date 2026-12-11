@@ -125,6 +125,10 @@ namespace Actio
 <td>A new event does not run the code, and the action fails.</td>
 </tr>
 <tr>
+<td>8 runs of custom code are going on in Actio, in all your actions together</td>
+<td>A new event waits for a free place. After 5 minutes of waiting it does not run the code, and the action fails.</td>
+</tr>
+<tr>
 <td>The code throws an exception</td>
 <td>Actio logs it, counts a failure and goes on.</td>
 </tr>
@@ -140,7 +144,7 @@ namespace Actio
 <li>It runs inside Actio. A mistake in it can slow Actio down or end it.</li>
 <li>Do not trust event data. A chat message or a file name comes from outside. Check it before you use it in a file name, a command or an address.</li>
 <li>If you let an AI assistant change your rules, an action that runs code is saved switched off until you also turn on <strong>Let AI agents switch on items that run code</strong> in Settings. See <a href="../care/ai-assistants.html">AI assistants</a>.</li>
-<li>A rules file from somebody else can contain custom code. <strong>Import</strong> replaces your rules, and everything that is switched on in the file is live at once. Read the code first.</li>
+<li>A rules file from somebody else can contain custom code. <strong>Import</strong> replaces your rules, but every imported item is switched off and the code is not even compiled until you switch the item on. Read the code first.</li>
 </ul>
 <h2 id="calling-a-web-address">Calling a web address</h2>
 <p>No ready-made action calls a web address. These are the ways to get close:</p>
@@ -195,6 +199,10 @@ namespace Actio
 <td>Earlier runs are still busy. Make the code finish, or run the rule less often.</td>
 </tr>
 <tr>
+<td>&quot;The custom code was not run: every place for a run of custom code in Actio was taken for 300 seconds.&quot;</td>
+<td>8 runs of custom code, in all your actions together, were busy for 5 minutes, so this event did not run its code. Make the code finish, or run the rules less often.</td>
+</tr>
+<tr>
 <td>&quot;The custom code failed: ...&quot;</td>
 <td>The code threw an exception. The rest of the line names it.</td>
 </tr>
@@ -208,6 +216,6 @@ namespace Actio
 <li><a href="../window/variables.html">Variables</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="actions-files-and-clipboard.html" rel="prev">&larr; Files, screenshots and the clipboard</a><a href="actions-actio.html" rel="next">Actions about Actio itself &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-it-up">Set it up</a></li><li><a class="l2" href="#settings">Settings</a></li><li><a class="l2" href="#what-the-code-must-look-like">What the code must look like</a></li><li><a class="l2" href="#limits">Limits</a></li><li><a class="l2" href="#what-the-code-can-reach">What the code can reach</a></li><li><a class="l2" href="#calling-a-web-address">Calling a web address</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1630), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>

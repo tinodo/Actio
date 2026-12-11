@@ -171,7 +171,7 @@
 <li>&quot;The time of the timer '...' has passed without a run. It does not run.&quot; means the time of a one-time timer is past and it did not run (Actio was not running then, or the rule was off). <strong>Run once</strong> under <strong>When the time was missed</strong> makes up for such a run.</li>
 <li>&quot;The timer of '...' was not running at its time. It runs once in 10 seconds.&quot; is a missed run being made up.</li>
 <li>&quot;The timer '...' has run. It does not run again.&quot; is a one-time timer that is done.</li>
-<li>&quot;What the timers remember could not be read&quot; or &quot;could not be saved&quot; are warnings about the small file in which the timers keep their last run. A timer that cannot read it plans as if it had not run before.</li>
+<li>&quot;What the timers remember could not be read&quot; or &quot;could not be saved&quot; are warnings about the small file in which the timers keep their last run. A timer that cannot read it plans as if it had not run before. When the file cannot be saved (a program holds it, the disk is full), Actio keeps what the timers did, tries again every 15 seconds and when it stops, and writes the warning once until saving works again; the line &quot;What the timers remember was saved.&quot; says that it does.</li>
 </ul>
 <h2 id="related">Related</h2>
 <ul>
@@ -181,6 +181,6 @@
 <li><a href="../start/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="computer-events.html" rel="prev">&larr; Computer events: lock, sleep, power, network, time</a><a href="windows-and-processes.html" rel="next">Windows and processes &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-it-up">Set it up</a></li><li><a class="l2" href="#the-three-ways-to-run">The three ways to run</a></li><li><a class="l2" href="#settings">Settings</a></li><li><a class="l2" href="#when-it-runs">When it runs</a></li><li><a class="l2" href="#making-up-for-a-missed-run">Making up for a missed run</a></li><li><a class="l2" href="#what-the-actions-get">What the actions get</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1630), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>

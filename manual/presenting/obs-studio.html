@@ -184,7 +184,7 @@
 <ul>
 <li>Names are the names that you gave things in OBS Studio. A name that OBS Studio does not have makes the action fail.</li>
 <li>Text that you typed in a rule is used as it is. Text that comes with an event, such as a chat message, is treated with more care: <strong>Set URL</strong> accepts only an <code>http</code> or <code>https</code> address that resolves to public addresses and does not redirect; local, private, link-local, metadata and credential-bearing addresses are refused. An event-controlled screenshot must stay in a local directory written in the rule, with a safe file name, and always ends in <code>.png</code>.</li>
-<li>You can add more than one OBS Studio source, for example one for a streaming PC (give each a <strong>Name</strong>). The actions use the first one that is connected.</li>
+<li>You can add more than one OBS Studio source, for example one for a streaming PC (give each a <strong>Name</strong>). A rule that belongs to one of them acts on that OBS Studio, and on no other: if it is not connected, the action does nothing and the log says so. A rule that belongs to any other source (a hot key, a timer, Teams) acts on the first OBS Studio that is connected.</li>
 <li>The actions never start OBS Studio. They work with the scenes, sources and filters that OBS Studio already has.</li>
 </ul>
 <h2 id="if-it-does-not-work">If it does not work</h2>
@@ -225,6 +225,6 @@
 <li><a href="../window/variables.html">Variables</a>, <a href="../window/build-rules.html">Build rules</a>, <a href="../start/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="../actions/actions-actio.html" rel="prev">&larr; Actions about Actio itself</a><a href="obs-studio-presenting.html" rel="next">OBS Studio for presenting &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-you-need">What you need</a></li><li><a class="l2" href="#set-it-up">Set it up</a></li><li><a class="l2" href="#settings-of-the-source">Settings of the source</a></li><li><a class="l2" href="#when-obs-studio-is-not-running">When OBS Studio is not running</a></li><li><a class="l2" href="#the-trigger-when-in-obs-studio">The trigger: When in OBS Studio...</a></li><li><a class="l2" href="#the-actions">The actions</a></li><li><a class="l2" href="#examples">Examples</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#if-it-does-not-work">If it does not work</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1630), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>

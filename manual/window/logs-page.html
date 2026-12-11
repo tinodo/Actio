@@ -57,6 +57,7 @@
 </tbody>
 </table></div>
 <p>The line under the title counts the lines: &quot;Showing 1,204 of 8,910 entries&quot;. A line names the kind of source, trigger or action that wrote it, for example <em>Start Stop Listener</em>, and not one rule in particular. The log says <em>producer</em> for a source, <em>listener</em> for a trigger and <em>handler</em> for an action.</p>
+<p>When an action stops with an error, the trigger that ran it writes one <strong>Error</strong> line, <code>The handler 'Name' failed: ...</code>, with the kind of error and its message. The line never holds the data of the event that started the rule. An action that reports a problem by itself (it could not open a file, a service did not answer) writes its own lines, and there is no second line for it.</p>
 <h2 id="find-what-you-need">Find what you need</h2>
 <p>The toolbar sits under the title.</p>
 <ul>
@@ -104,6 +105,7 @@
 </table></div>
 <p><strong>Show rule</strong> works only when your rules hold exactly one item of that kind, because a line names the kind and not the rule. With more than one, the button is greyed out and its tooltip says so.</p>
 <p>Select several lines (<code>Ctrl+A</code>, or <code>Shift</code> or <code>Ctrl</code> with a click) and <strong>Copy lines</strong> copies them all, one per line. <code>Ctrl+C</code> in the list does the same.</p>
+<p>After a copy, the details pane says <strong>Copied</strong> (and how many lines). If Windows reports that another app has the clipboard busy, the message says so and asks you to try again. A screen reader announces the same message.</p>
 <h2 id="save-the-log">Save the log</h2>
 <p><strong>Save</strong> writes the lines that the list shows now, in the order it shows them. A file picker asks where, and whether to make a CSV or a JSON file.</p>
 <ul>
@@ -168,6 +170,6 @@
 <li><a href="../start/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 <nav class="pager" aria-label="Previous and next page"><a href="use-variables.html" rel="prev">&larr; Use variables in text</a><a href="settings.html" rel="next">Settings &rarr;</a></nav></article></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a class="l2" href="#what-a-line-shows">What a line shows</a></li><li><a class="l2" href="#find-what-you-need">Find what you need</a></li><li><a class="l2" href="#read-pause-and-follow">Read, pause and follow</a></li><li><a class="l2" href="#the-details-of-a-line">The details of a line</a></li><li><a class="l2" href="#save-the-log">Save the log</a></li><li><a class="l2" href="#keys">Keys</a></li><li><a class="l2" href="#good-to-know">Good to know</a></li><li><a class="l2" href="#related">Related</a></li></ul></aside></div>
-<footer class="site">This manual describes Actio 1.0 (build 1624), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
+<footer class="site">This manual describes Actio 1.0 (build 1630), built 11 December 2026. Publisher and maintainer: Tino Donderwinkel. <a href="https://github.com/tinodo/Actio/issues">Questions and corrections</a> &middot; <a href="https://tinodo.github.io/Actio/privacy.html">Privacy policy</a></footer>
 <script src="../../assets/manual.js"></script>
 </body></html>
